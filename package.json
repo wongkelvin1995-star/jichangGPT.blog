@@ -1,0 +1,41 @@
+{
+  "name": "jichanggpt-blog",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "version": "1.0.0",
+  "private": true,
+  "description": "机场 GPT（Airport GPT）jichanggpt.blog — Astro SSG + Cloudflare Pages Functions AI 接口",
+  "scripts": {
+    "import:md": "node scripts/import-md.ts",
+    "build:knowledge": "node scripts/build-knowledge.ts",
+    "data": "npm run import:md && npm run build:knowledge",
+    "dev": "npm run data && astro dev",
+    "build": "npm run data && astro build && node scripts/postbuild.ts",
+    "preview": "astro preview --port 4400",
+    "typecheck": "astro check && tsc -p tsconfig.functions.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "audit:data": "node scripts/audit-data.ts",
+    "audit:seo": "node scripts/audit-seo.ts",
+    "seo:keywords": "node scripts/build-keyword-map.ts",
+    "indexnow": "node scripts/indexnow.ts"
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.14",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "eslint": "^10.16.0",
+    "eslint-plugin-astro": "^3.2.3",
+    "globals": "^17.15.0",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}

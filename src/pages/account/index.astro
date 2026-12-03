@@ -1,0 +1,7 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import Workspace from '../../components/tools/Workspace.astro';
+---
+<ToolPage title="AI个人工作台" description="机场GPT个人工作台：管理本机保存的AI对话历史、选购报告、收藏品牌与提示词、品牌比较记录与偏好设置，数据仅存于浏览器。" h1="AI 个人工作台" summary="你的对话、报告、收藏与对比记录都只保存在本机浏览器；本站没有账号系统，也不提供假登录。" crumbs={[{ name: '个人工作台', href: '/account/' }]} toolId="account" noindex app={false}>
+  <Workspace />
+</ToolPage>

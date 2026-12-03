@@ -1,0 +1,15 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PriceCompare from '../../../components/pricing/PriceCompare.astro';
+import { brands, plansByBrand } from '../../../lib/data';
+const all = brands.flatMap((b) => plansByBrand[b.id].filter((p) => p.trafficType === 'monthly' && p.prices.monthly && !p.prices.monthly.from && p.trafficGB).map((p) => ({ b, p, v: p.prices.monthly!.value, per: Math.round((p.prices.monthly!.value / p.trafficGB!) * 1000) / 1000 })));
+const bands = [[0, 20], [20, 30], [30, 60], [60, 120], [120, 300]];
+---
+<Base title="月付机场套餐比较 - 月付价格与每GB成本" description="AI机场月付套餐比较：20家机场所有月付档位按价格区间分组，列出流量与每GB月成本，帮助按预算挑选月付套餐；价格为未折扣历史公开标价，以结算页为准。" crumbs={[{ name: '价格中心', href: '/pricing/' }, { name: '月付套餐', href: '/pricing/monthly/' }]}>
+  <header class="hero"><h1>月付机场套餐比较</h1><div class="summary-box">月付适合刚开始使用或用量不确定的用户：灵活、可随时换档。本页列出资料库中 {all.length} 个月付档位，按价格区间分组并计算每 GB 月成本。</div></header>
+  <section class="section"><h2>各品牌最低月付</h2><PriceCompare cycle="monthly" /></section>
+  {bands.map(([lo, hi]) => { const rows = all.filter((x) => x.v > lo && x.v <= hi).sort((a, z) => a.per - z.per); return rows.length > 0 && (
+    <section class="section"><h2>¥{lo}–{hi} 区间（{rows.length} 个档位）</h2>
+      <div class="table-wrap"><table><thead><tr><th>品牌</th><th>套餐</th><th>流量</th><th class="num">月付</th><th class="num">每GB</th></tr></thead><tbody>{rows.map((r) => <tr><td><a href={`/brands/${r.b.id}/`}>{r.b.name}</a></td><td>{r.p.name}</td><td>{r.p.trafficText}</td><td class="num">¥{r.v}</td><td class="num">¥{r.per}</td></tr>)}</tbody></table></div>
+    </section>); })}
+</Base>

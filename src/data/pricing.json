@@ -1,0 +1,3153 @@
+{
+  "meta": {
+    "generatedFrom": "source-md",
+    "generatedAt": "2026-12-03",
+    "brandCount": 20
+  },
+  "cycles": {
+    "monthly": 1,
+    "quarterly": 3,
+    "semiannual": 6,
+    "yearly": 12,
+    "biennial": 24,
+    "triennial": 36
+  },
+  "brands": [
+    {
+      "brandId": "lingdongyun",
+      "plans": [
+        {
+          "id": "lingdongyun-1",
+          "name": "拂风",
+          "kind": "cycle",
+          "trafficText": "100 GB/月",
+          "trafficGB": 100,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 20,
+              "from": false
+            },
+            "quarterly": {
+              "value": 57,
+              "from": false
+            },
+            "semiannual": {
+              "value": 108,
+              "from": false
+            },
+            "yearly": {
+              "value": 204,
+              "from": false
+            },
+            "biennial": {
+              "value": 384,
+              "from": false
+            },
+            "triennial": {
+              "value": 540,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-2",
+          "name": "驭浪",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 50,
+              "from": false
+            },
+            "quarterly": {
+              "value": 142.5,
+              "from": false
+            },
+            "semiannual": {
+              "value": 270,
+              "from": false
+            },
+            "yearly": {
+              "value": 510,
+              "from": false
+            },
+            "biennial": {
+              "value": 960,
+              "from": false
+            },
+            "triennial": {
+              "value": 1350,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-3",
+          "name": "破晓",
+          "kind": "cycle",
+          "trafficText": "700 GB/月",
+          "trafficGB": 700,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 100,
+              "from": false
+            },
+            "quarterly": {
+              "value": 285,
+              "from": false
+            },
+            "semiannual": {
+              "value": 540,
+              "from": false
+            },
+            "yearly": {
+              "value": 1020,
+              "from": false
+            },
+            "biennial": {
+              "value": 1920,
+              "from": false
+            },
+            "triennial": {
+              "value": 2700,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-4",
+          "name": "凌霄",
+          "kind": "cycle",
+          "trafficText": "1500 GB/月",
+          "trafficGB": 1500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 180,
+              "from": false
+            },
+            "quarterly": {
+              "value": 513,
+              "from": false
+            },
+            "semiannual": {
+              "value": 972,
+              "from": false
+            },
+            "yearly": {
+              "value": 1836,
+              "from": false
+            },
+            "biennial": {
+              "value": 3456,
+              "from": false
+            },
+            "triennial": {
+              "value": 4860,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-5",
+          "name": "穿云（IPLC 专线）",
+          "kind": "annual-mini",
+          "trafficText": "70 GB/月",
+          "trafficGB": 70,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": "每 30 天刷新"
+        },
+        {
+          "id": "lingdongyun-6",
+          "name": "闲云",
+          "kind": "onetime",
+          "trafficText": "150 GB",
+          "trafficGB": 150,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 199,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-7",
+          "name": "惊云",
+          "kind": "onetime",
+          "trafficText": "400 GB",
+          "trafficGB": 400,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 499,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-8",
+          "name": "飞云",
+          "kind": "onetime",
+          "trafficText": "800 GB",
+          "trafficGB": 800,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 899,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lingdongyun-9",
+          "name": "至尊私人定制",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "独立带宽、专属公网 IP，约 2–3 个工作日交付"
+        }
+      ]
+    },
+    {
+      "brandId": "twilight",
+      "plans": [
+        {
+          "id": "twilight-1",
+          "name": "基础版",
+          "kind": "cycle",
+          "trafficText": "120 GB/月",
+          "trafficGB": 120,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 20,
+              "from": false
+            },
+            "quarterly": {
+              "value": 57,
+              "from": false
+            },
+            "semiannual": {
+              "value": 108,
+              "from": false
+            },
+            "yearly": {
+              "value": 204,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-2",
+          "name": "标准版",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 40,
+              "from": false
+            },
+            "quarterly": {
+              "value": 114,
+              "from": false
+            },
+            "semiannual": {
+              "value": 216,
+              "from": false
+            },
+            "yearly": {
+              "value": 408,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-3",
+          "name": "旗舰版",
+          "kind": "cycle",
+          "trafficText": "700 GB/月",
+          "trafficGB": 700,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 100,
+              "from": false
+            },
+            "quarterly": {
+              "value": 285,
+              "from": false
+            },
+            "semiannual": {
+              "value": 540,
+              "from": false
+            },
+            "yearly": {
+              "value": 1020,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-4",
+          "name": "至尊版",
+          "kind": "cycle",
+          "trafficText": "1500 GB/月",
+          "trafficGB": 1500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 180,
+              "from": false
+            },
+            "quarterly": {
+              "value": 513,
+              "from": false
+            },
+            "semiannual": {
+              "value": 972,
+              "from": false
+            },
+            "yearly": {
+              "value": 1836,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-5",
+          "name": "年付轻量版",
+          "kind": "annual-mini",
+          "trafficText": "70 GB/月",
+          "trafficGB": 70,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 109,
+              "from": false
+            }
+          },
+          "note": "每 30 天刷新"
+        },
+        {
+          "id": "twilight-6",
+          "name": "轻量包",
+          "kind": "onetime",
+          "trafficText": "150 GB",
+          "trafficGB": 150,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 219,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-7",
+          "name": "标准包",
+          "kind": "onetime",
+          "trafficText": "400 GB",
+          "trafficGB": 400,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 529,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-8",
+          "name": "大容量包",
+          "kind": "onetime",
+          "trafficText": "800 GB",
+          "trafficGB": 800,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 959,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "twilight-9",
+          "name": "独享私人定制节点",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "独立带宽、独立公网 IP，需工单咨询"
+        }
+      ]
+    },
+    {
+      "brandId": "breezenet",
+      "plans": [
+        {
+          "id": "breezenet-1",
+          "name": "乘风（Riding）",
+          "kind": "cycle",
+          "trafficText": "200 GB/月",
+          "trafficGB": 200,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 67,
+              "from": false
+            },
+            "semiannual": {
+              "value": 127,
+              "from": false
+            },
+            "yearly": {
+              "value": 240,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "breezenet-2",
+          "name": "破风（Breaking）",
+          "kind": "cycle",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 55,
+              "from": false
+            },
+            "quarterly": {
+              "value": 148,
+              "from": false
+            },
+            "semiannual": {
+              "value": 280,
+              "from": false
+            },
+            "yearly": {
+              "value": 528,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "breezenet-3",
+          "name": "御风（Mastery）",
+          "kind": "cycle",
+          "trafficText": "1200 GB/月",
+          "trafficGB": 1200,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 125,
+              "from": false
+            },
+            "quarterly": {
+              "value": 337,
+              "from": false
+            },
+            "semiannual": {
+              "value": 637,
+              "from": false
+            },
+            "yearly": {
+              "value": 998,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "breezenet-4",
+          "name": "清风（Breeze）",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": "从购买日起每月自动重置"
+        },
+        {
+          "id": "breezenet-5",
+          "name": "微风·不限时",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 100,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "breezenet-6",
+          "name": "信风·不限时",
+          "kind": "onetime",
+          "trafficText": "270 GB",
+          "trafficGB": 270,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 200,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "breezenet-7",
+          "name": "长风·不限时",
+          "kind": "onetime",
+          "trafficText": "570 GB",
+          "trafficGB": 570,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 370,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "flycat",
+      "plans": [
+        {
+          "id": "flycat-1",
+          "name": "星耀版",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 67,
+              "from": false
+            },
+            "semiannual": {
+              "value": 127,
+              "from": false
+            },
+            "yearly": {
+              "value": 240,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flycat-2",
+          "name": "星环版",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 45,
+              "from": false
+            },
+            "quarterly": {
+              "value": 121,
+              "from": false
+            },
+            "semiannual": {
+              "value": 229,
+              "from": false
+            },
+            "yearly": {
+              "value": 432,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flycat-3",
+          "name": "银河版",
+          "kind": "cycle",
+          "trafficText": "600 GB/月",
+          "trafficGB": 600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 85,
+              "from": false
+            },
+            "quarterly": {
+              "value": 229,
+              "from": false
+            },
+            "semiannual": {
+              "value": 433,
+              "from": false
+            },
+            "yearly": {
+              "value": 816,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flycat-4",
+          "name": "宇宙版",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 150,
+              "from": false
+            },
+            "quarterly": {
+              "value": 400,
+              "from": false
+            },
+            "semiannual": {
+              "value": 750,
+              "from": false
+            },
+            "yearly": {
+              "value": 1360,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flycat-5",
+          "name": "学生版",
+          "kind": "annual-mini",
+          "trafficText": "50 GB/月",
+          "trafficGB": 50,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 84,
+              "from": false
+            }
+          },
+          "note": "每月自动刷新"
+        },
+        {
+          "id": "flycat-6",
+          "name": "不限时套餐",
+          "kind": "onetime",
+          "trafficText": "1000 GB",
+          "trafficGB": 1000,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "用完可付费重置，¥612"
+        },
+        {
+          "id": "flycat-7",
+          "name": "定制套餐",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 550,
+              "from": false
+            }
+          },
+          "note": "独享原生 IP、可选地区、独立带宽，细节以客服报价为准"
+        }
+      ]
+    },
+    {
+      "brandId": "dalaoyun",
+      "plans": [
+        {
+          "id": "dalaoyun-1",
+          "name": "初云·福利版",
+          "kind": "cycle",
+          "trafficText": "120 GB/月",
+          "trafficGB": 120,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 19.99,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-2",
+          "name": "初云·进阶版",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-3",
+          "name": "凌云·基础版",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 43,
+              "from": false
+            },
+            "quarterly": {
+              "value": 123,
+              "from": false
+            },
+            "yearly": {
+              "value": 408,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-4",
+          "name": "御云·高级版",
+          "kind": "cycle",
+          "trafficText": "600 GB/月",
+          "trafficGB": 600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 73,
+              "from": false
+            },
+            "quarterly": {
+              "value": 210,
+              "from": false
+            },
+            "yearly": {
+              "value": 696,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-5",
+          "name": "年付活动包",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-6",
+          "name": "闲云·随心包",
+          "kind": "onetime",
+          "trafficText": "78 GB",
+          "trafficGB": 78,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "dalaoyun-7",
+          "name": "悠云·长享包",
+          "kind": "onetime",
+          "trafficText": "160 GB",
+          "trafficGB": 160,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 199,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "flyv",
+      "plans": [
+        {
+          "id": "flyv-1",
+          "name": "入门方案",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-2",
+          "name": "进阶方案",
+          "kind": "cycle",
+          "trafficText": "380 GB/月",
+          "trafficGB": 380,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 50,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-3",
+          "name": "高端方案",
+          "kind": "cycle",
+          "trafficText": "800 GB/月",
+          "trafficGB": 800,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 110,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-4",
+          "name": "商业方案",
+          "kind": "cycle",
+          "trafficText": "1.8 TB/月",
+          "trafficGB": 1843,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 190,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-5",
+          "name": "年付标准轻量版",
+          "kind": "annual-mini",
+          "trafficText": "65 GB/月",
+          "trafficGB": 65,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-6",
+          "name": "单次轻量版 · 小流量包",
+          "kind": "onetime",
+          "trafficText": "130 GB",
+          "trafficGB": 130,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 189,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-7",
+          "name": "单次轻量版 · 标准流量包",
+          "kind": "onetime",
+          "trafficText": "380 GB",
+          "trafficGB": 380,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 479,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-8",
+          "name": "单次轻量版 · 精英流量包",
+          "kind": "onetime",
+          "trafficText": "600 GB",
+          "trafficGB": 600,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 799,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flyv-9",
+          "name": "原生 IP · 独享黄金专线",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "适合 TikTok、跨境电商"
+        }
+      ]
+    },
+    {
+      "brandId": "wavenet",
+      "plans": [
+        {
+          "id": "wavenet-1",
+          "name": "入门",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 30,
+              "from": false
+            },
+            "quarterly": {
+              "value": 85.5,
+              "from": false
+            },
+            "semiannual": {
+              "value": 162,
+              "from": false
+            },
+            "yearly": {
+              "value": 306,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-2",
+          "name": "进阶",
+          "kind": "cycle",
+          "trafficText": "400 GB/月",
+          "trafficGB": 400,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 70,
+              "from": false
+            },
+            "quarterly": {
+              "value": 199.5,
+              "from": false
+            },
+            "semiannual": {
+              "value": 378,
+              "from": false
+            },
+            "yearly": {
+              "value": 714,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-3",
+          "name": "高端",
+          "kind": "cycle",
+          "trafficText": "800 GB/月",
+          "trafficGB": 800,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 120,
+              "from": false
+            },
+            "quarterly": {
+              "value": 342,
+              "from": false
+            },
+            "semiannual": {
+              "value": 648,
+              "from": false
+            },
+            "yearly": {
+              "value": 1224,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-4",
+          "name": "商业",
+          "kind": "cycle",
+          "trafficText": "2000 GB/月",
+          "trafficGB": 2000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 200,
+              "from": false
+            },
+            "quarterly": {
+              "value": 570,
+              "from": false
+            },
+            "semiannual": {
+              "value": 1080,
+              "from": false
+            },
+            "yearly": {
+              "value": 2040,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-5",
+          "name": "年付标准（全 IPLC 专线）",
+          "kind": "annual-mini",
+          "trafficText": "80 GB/月",
+          "trafficGB": 80,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 119,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-6",
+          "name": "小流量包",
+          "kind": "onetime",
+          "trafficText": "180 GB",
+          "trafficGB": 180,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 239,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-7",
+          "name": "标准流量包",
+          "kind": "onetime",
+          "trafficText": "450 GB",
+          "trafficGB": 450,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 569,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-8",
+          "name": "精英流量包",
+          "kind": "onetime",
+          "trafficText": "900 GB",
+          "trafficGB": 900,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 1099,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "wavenet-9",
+          "name": "定制线路包",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 640,
+              "from": false
+            }
+          },
+          "note": "独享专线、独立公网 IP，约 2–3 个工作日交付"
+        }
+      ]
+    },
+    {
+      "brandId": "invisible",
+      "plans": [
+        {
+          "id": "invisible-1",
+          "name": "白银纪元",
+          "kind": "cycle",
+          "trafficText": "144 GB/月",
+          "trafficGB": 144,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 24,
+              "from": false
+            },
+            "quarterly": {
+              "value": 68.4,
+              "from": false
+            },
+            "semiannual": {
+              "value": 129.6,
+              "from": false
+            },
+            "yearly": {
+              "value": 244.8,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "invisible-2",
+          "name": "黄金序列",
+          "kind": "cycle",
+          "trafficText": "360 GB/月",
+          "trafficGB": 360,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 48,
+              "from": false
+            },
+            "quarterly": {
+              "value": 136.8,
+              "from": false
+            },
+            "semiannual": {
+              "value": 259.2,
+              "from": false
+            },
+            "yearly": {
+              "value": 489.6,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "invisible-3",
+          "name": "铂金至臻",
+          "kind": "cycle",
+          "trafficText": "750 GB/月",
+          "trafficGB": 750,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 105,
+              "from": false
+            },
+            "quarterly": {
+              "value": 299.25,
+              "from": false
+            },
+            "semiannual": {
+              "value": 567,
+              "from": false
+            },
+            "yearly": {
+              "value": 1071,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "invisible-4",
+          "name": "钻石穹顶",
+          "kind": "cycle",
+          "trafficText": "1600 GB/月",
+          "trafficGB": 1600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 185,
+              "from": false
+            },
+            "quarterly": {
+              "value": 527.25,
+              "from": false
+            },
+            "semiannual": {
+              "value": 999,
+              "from": false
+            },
+            "yearly": {
+              "value": 1887,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "invisible-5",
+          "name": "星耀风暴",
+          "kind": "annual-mini",
+          "trafficText": "80 GB/月",
+          "trafficGB": 80,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 109,
+              "from": false
+            }
+          },
+          "note": "每 30 天刷新"
+        },
+        {
+          "id": "invisible-6",
+          "name": "小流量包",
+          "kind": "onetime",
+          "trafficText": "160 GB",
+          "trafficGB": 160,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 229,
+              "from": false
+            }
+          },
+          "note": "限 1 台设备"
+        },
+        {
+          "id": "invisible-7",
+          "name": "标准流量包",
+          "kind": "onetime",
+          "trafficText": "420 GB",
+          "trafficGB": 420,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 549,
+              "from": false
+            }
+          },
+          "note": "限 2 台设备"
+        },
+        {
+          "id": "invisible-8",
+          "name": "精英流量包",
+          "kind": "onetime",
+          "trafficText": "1000 GB",
+          "trafficGB": 1000,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 1199,
+              "from": false
+            }
+          },
+          "note": "限 3 台设备"
+        },
+        {
+          "id": "invisible-9",
+          "name": "王者定制版（独享带宽）",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "laddercloud",
+      "plans": [
+        {
+          "id": "laddercloud-1",
+          "name": "初阶网络·基础视界",
+          "kind": "cycle",
+          "trafficText": "125 GB/月",
+          "trafficGB": 125,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 71.25,
+              "from": false
+            },
+            "semiannual": {
+              "value": 135,
+              "from": false
+            },
+            "yearly": {
+              "value": 255,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-2",
+          "name": "中阶加速·极清多线",
+          "kind": "cycle",
+          "trafficText": "350 GB/月",
+          "trafficGB": 350,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 60,
+              "from": false
+            },
+            "quarterly": {
+              "value": 171,
+              "from": false
+            },
+            "semiannual": {
+              "value": 324,
+              "from": false
+            },
+            "yearly": {
+              "value": 612,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-3",
+          "name": "高阶专线·全球智联",
+          "kind": "cycle",
+          "trafficText": "750 GB/月",
+          "trafficGB": 750,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 110,
+              "from": false
+            },
+            "quarterly": {
+              "value": 313.5,
+              "from": false
+            },
+            "semiannual": {
+              "value": 594,
+              "from": false
+            },
+            "yearly": {
+              "value": 1122,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-4",
+          "name": "顶阶商业·全球骨干",
+          "kind": "cycle",
+          "trafficText": "1600 GB/月",
+          "trafficGB": 1600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 190,
+              "from": false
+            },
+            "quarterly": {
+              "value": 541.5,
+              "from": false
+            },
+            "semiannual": {
+              "value": 1026,
+              "from": false
+            },
+            "yearly": {
+              "value": 1938,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-5",
+          "name": "天梯随行·年度保活方案",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 89,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-6",
+          "name": "永不限时轻量包",
+          "kind": "onetime",
+          "trafficText": "120 GB",
+          "trafficGB": 120,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 169,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-7",
+          "name": "永不限时标准包",
+          "kind": "onetime",
+          "trafficText": "350 GB",
+          "trafficGB": 350,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 449,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-8",
+          "name": "永不限时精英包",
+          "kind": "onetime",
+          "trafficText": "700 GB",
+          "trafficGB": 700,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 849,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "laddercloud-9",
+          "name": "云端独享·私人定制专线",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "独享公网 IP、独立带宽，约 2–3 个工作日交付"
+        }
+      ]
+    },
+    {
+      "brandId": "worryfree",
+      "plans": [
+        {
+          "id": "worryfree-1",
+          "name": "舒心链接",
+          "kind": "cycle",
+          "trafficText": "100 GB/月",
+          "trafficGB": 100,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 19,
+              "from": false
+            },
+            "quarterly": {
+              "value": 51,
+              "from": false
+            },
+            "yearly": {
+              "value": 182,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-2",
+          "name": "省心链接",
+          "kind": "cycle",
+          "trafficText": "200 GB/月",
+          "trafficGB": 200,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 33,
+              "from": false
+            },
+            "quarterly": {
+              "value": 89,
+              "from": false
+            },
+            "yearly": {
+              "value": 316,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-3",
+          "name": "随心链接",
+          "kind": "cycle",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 77,
+              "from": false
+            },
+            "quarterly": {
+              "value": 207,
+              "from": false
+            },
+            "yearly": {
+              "value": 739,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-4",
+          "name": "忘忧链接",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 117,
+              "from": false
+            },
+            "quarterly": {
+              "value": 315,
+              "from": false
+            },
+            "yearly": {
+              "value": 1123,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-5",
+          "name": "MINI 链接",
+          "kind": "annual-mini",
+          "trafficText": "40 GB/月",
+          "trafficGB": 40,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 79,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-6",
+          "name": "100G 永久不限时",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 108,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "worryfree-7",
+          "name": "300G 永久不限时",
+          "kind": "onetime",
+          "trafficText": "300 GB",
+          "trafficGB": 300,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 298,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "firefly",
+      "plans": [
+        {
+          "id": "firefly-1",
+          "name": "Lite",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 67,
+              "from": false
+            },
+            "yearly": {
+              "value": 240,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "firefly-2",
+          "name": "Plus",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 45,
+              "from": false
+            },
+            "quarterly": {
+              "value": 121,
+              "from": false
+            },
+            "yearly": {
+              "value": 432,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "firefly-3",
+          "name": "Blaze",
+          "kind": "cycle",
+          "trafficText": "600 GB/月",
+          "trafficGB": 600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 85,
+              "from": false
+            },
+            "quarterly": {
+              "value": 229,
+              "from": false
+            },
+            "yearly": {
+              "value": 816,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "firefly-4",
+          "name": "Nova",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 150,
+              "from": false
+            },
+            "quarterly": {
+              "value": 400,
+              "from": false
+            },
+            "yearly": {
+              "value": 1360,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "firefly-5",
+          "name": "年付版",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "firefly-6",
+          "name": "不限时套餐",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 100,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "globalcloud",
+      "plans": [
+        {
+          "id": "globalcloud-1",
+          "name": "入门方案",
+          "kind": "cycle",
+          "trafficText": "120 GB/月",
+          "trafficGB": 120,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 20,
+              "from": false
+            },
+            "quarterly": {
+              "value": 54,
+              "from": false
+            },
+            "semiannual": {
+              "value": 102,
+              "from": false
+            },
+            "yearly": {
+              "value": 192,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-2",
+          "name": "进阶方案",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 40,
+              "from": false
+            },
+            "quarterly": {
+              "value": 108,
+              "from": false
+            },
+            "semiannual": {
+              "value": 204,
+              "from": false
+            },
+            "yearly": {
+              "value": 384,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-3",
+          "name": "高端方案",
+          "kind": "cycle",
+          "trafficText": "700 GB/月",
+          "trafficGB": 700,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 100,
+              "from": false
+            },
+            "quarterly": {
+              "value": 270,
+              "from": false
+            },
+            "semiannual": {
+              "value": 510,
+              "from": false
+            },
+            "yearly": {
+              "value": 960,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-4",
+          "name": "商业方案",
+          "kind": "cycle",
+          "trafficText": "1500 GB/月",
+          "trafficGB": 1500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 180,
+              "from": false
+            },
+            "quarterly": {
+              "value": 486,
+              "from": false
+            },
+            "semiannual": {
+              "value": 918,
+              "from": false
+            },
+            "yearly": {
+              "value": 1728,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-5",
+          "name": "轻量版（全 IPLC 专线）",
+          "kind": "annual-mini",
+          "trafficText": "59 GB/月",
+          "trafficGB": 59,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-6",
+          "name": "不限时轻量包",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 100,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-7",
+          "name": "不限时标准包",
+          "kind": "onetime",
+          "trafficText": "400 GB",
+          "trafficGB": 400,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 360,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-8",
+          "name": "不限时大容量包",
+          "kind": "onetime",
+          "trafficText": "800 GB",
+          "trafficGB": 800,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 700,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "globalcloud-9",
+          "name": "独享私人专线节点",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "独立带宽、独立公网 IP，约 2–3 个工作日交付"
+        }
+      ]
+    },
+    {
+      "brandId": "v2yun",
+      "plans": [
+        {
+          "id": "v2yun-1",
+          "name": "普通版",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 19.9,
+              "from": false
+            },
+            "quarterly": {
+              "value": 53.9,
+              "from": false
+            },
+            "semiannual": {
+              "value": 101.9,
+              "from": false
+            },
+            "yearly": {
+              "value": 191.9,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-2",
+          "name": "进阶版",
+          "kind": "cycle",
+          "trafficText": "200 GB/月",
+          "trafficGB": 200,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 29.9,
+              "from": false
+            },
+            "quarterly": {
+              "value": 80.9,
+              "from": false
+            },
+            "semiannual": {
+              "value": 152.9,
+              "from": false
+            },
+            "yearly": {
+              "value": 286.9,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-3",
+          "name": "专业版",
+          "kind": "cycle",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 59.9,
+              "from": false
+            },
+            "quarterly": {
+              "value": 161.9,
+              "from": false
+            },
+            "semiannual": {
+              "value": 305.9,
+              "from": false
+            },
+            "yearly": {
+              "value": 547.9,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-4",
+          "name": "至尊版",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 119.9,
+              "from": false
+            },
+            "quarterly": {
+              "value": 323.9,
+              "from": false
+            },
+            "semiannual": {
+              "value": 611.9,
+              "from": false
+            },
+            "yearly": {
+              "value": 1150.9,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-5",
+          "name": "节假日限时",
+          "kind": "cycle",
+          "trafficText": "100 GB/月",
+          "trafficGB": 100,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 14.9,
+              "from": false
+            },
+            "quarterly": {
+              "value": 40.9,
+              "from": false
+            },
+            "semiannual": {
+              "value": 75.9,
+              "from": false
+            },
+            "yearly": {
+              "value": 149.9,
+              "from": false
+            }
+          },
+          "note": "限时开放"
+        },
+        {
+          "id": "v2yun-6",
+          "name": "年付版限量款（全 IPLC 专线）",
+          "kind": "annual-mini",
+          "trafficText": "45 GB/月",
+          "trafficGB": 45,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 79.9,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-7",
+          "name": "年付加强专线（IEPL）",
+          "kind": "annual-mini",
+          "trafficText": "75 GB/月",
+          "trafficGB": 75,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 120,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-8",
+          "name": "永久不限时",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 100,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-9",
+          "name": "永久不限时",
+          "kind": "onetime",
+          "trafficText": "200 GB",
+          "trafficGB": 200,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 160,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "v2yun-10",
+          "name": "永久不限时",
+          "kind": "onetime",
+          "trafficText": "500 GB",
+          "trafficGB": 500,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 340,
+              "from": false
+            }
+          },
+          "note": "续费重置 9 折"
+        }
+      ]
+    },
+    {
+      "brandId": "civet",
+      "plans": [
+        {
+          "id": "civet-1",
+          "name": "Small",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 65,
+              "from": false
+            },
+            "yearly": {
+              "value": 195,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "civet-2",
+          "name": "Big",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 45,
+              "from": false
+            },
+            "quarterly": {
+              "value": 125,
+              "from": false
+            },
+            "yearly": {
+              "value": 295,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "civet-3",
+          "name": "年付小包",
+          "kind": "annual-mini",
+          "trafficText": "45 GB/月",
+          "trafficGB": 45,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 85,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "civet-4",
+          "name": "大流量定制（直播、电商专线）",
+          "kind": "dedicated",
+          "trafficText": "流量按需定制",
+          "trafficGB": null,
+          "trafficType": "custom",
+          "prices": {
+            "monthly": {
+              "value": 999,
+              "from": false
+            }
+          },
+          "note": "细节以客服报价为准"
+        }
+      ]
+    },
+    {
+      "brandId": "kuajie",
+      "plans": [
+        {
+          "id": "kuajie-1",
+          "name": "轻云 Lite",
+          "kind": "cycle",
+          "trafficText": "120 GB/月",
+          "trafficGB": 120,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 20,
+              "from": false
+            },
+            "quarterly": {
+              "value": 54,
+              "from": false
+            },
+            "yearly": {
+              "value": 192,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "kuajie-2",
+          "name": "跃云 Leap",
+          "kind": "cycle",
+          "trafficText": "330 GB/月",
+          "trafficGB": 330,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 40,
+              "from": false
+            },
+            "yearly": {
+              "value": 384,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "kuajie-3",
+          "name": "凌云 Soar",
+          "kind": "cycle",
+          "trafficText": "830 GB/月",
+          "trafficGB": 830,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 90,
+              "from": false
+            },
+            "yearly": {
+              "value": 864,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "kuajie-4",
+          "name": "无界 Infinity",
+          "kind": "cycle",
+          "trafficText": "1800 GB/月",
+          "trafficGB": 1800,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 130,
+              "from": false
+            },
+            "yearly": {
+              "value": 1248,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "kuajie-5",
+          "name": "跨界年付版",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "flashleap",
+      "plans": [
+        {
+          "id": "flashleap-1",
+          "name": "闪动 Flicker",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 24,
+              "from": false
+            },
+            "quarterly": {
+              "value": 64,
+              "from": false
+            },
+            "yearly": {
+              "value": 230,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flashleap-2",
+          "name": "飞跃 Leap",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 44,
+              "from": false
+            },
+            "quarterly": {
+              "value": 118,
+              "from": false
+            },
+            "yearly": {
+              "value": 422,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flashleap-3",
+          "name": "瞬移 Teleport",
+          "kind": "cycle",
+          "trafficText": "600 GB/月",
+          "trafficGB": 600,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 84,
+              "from": false
+            },
+            "quarterly": {
+              "value": 226,
+              "from": false
+            },
+            "yearly": {
+              "value": 806,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flashleap-4",
+          "name": "跃迁 Warp",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 134,
+              "from": false
+            },
+            "quarterly": {
+              "value": 369,
+              "from": false
+            },
+            "yearly": {
+              "value": 1315,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "flashleap-5",
+          "name": "闪跃年付版",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "sogo",
+      "plans": [
+        {
+          "id": "sogo-1",
+          "name": "基础版",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 65,
+              "from": false
+            },
+            "semiannual": {
+              "value": 120,
+              "from": false
+            },
+            "yearly": {
+              "value": 250,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-2",
+          "name": "优选版",
+          "kind": "cycle",
+          "trafficText": "350 GB/月",
+          "trafficGB": 350,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 45,
+              "from": false
+            },
+            "quarterly": {
+              "value": 125,
+              "from": false
+            },
+            "semiannual": {
+              "value": 245,
+              "from": false
+            },
+            "yearly": {
+              "value": 485,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-3",
+          "name": "强化版",
+          "kind": "cycle",
+          "trafficText": "550 GB/月",
+          "trafficGB": 550,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 80,
+              "from": false
+            },
+            "quarterly": {
+              "value": 230,
+              "from": false
+            },
+            "semiannual": {
+              "value": 450,
+              "from": false
+            },
+            "yearly": {
+              "value": 850,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-4",
+          "name": "顶配版",
+          "kind": "cycle",
+          "trafficText": "1100 GB/月",
+          "trafficGB": 1100,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 150,
+              "from": false
+            },
+            "quarterly": {
+              "value": 440,
+              "from": false
+            },
+            "semiannual": {
+              "value": 870,
+              "from": false
+            },
+            "yearly": {
+              "value": 1750,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-5",
+          "name": "小包·年付版",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 98,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-6",
+          "name": "基础餐不限时版",
+          "kind": "onetime",
+          "trafficText": "120 GB",
+          "trafficGB": 120,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 120,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-7",
+          "name": "优选餐不限时版",
+          "kind": "onetime",
+          "trafficText": "250 GB",
+          "trafficGB": 250,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 220,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-8",
+          "name": "强化餐不限时版",
+          "kind": "onetime",
+          "trafficText": "500 GB",
+          "trafficGB": 500,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 450,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "sogo-9",
+          "name": "至尊餐不限时版",
+          "kind": "onetime",
+          "trafficText": "1000 GB",
+          "trafficGB": 1000,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 850,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "stardream",
+      "plans": [
+        {
+          "id": "stardream-1",
+          "name": "超量150G",
+          "kind": "cycle",
+          "trafficText": "150 GB/月",
+          "trafficGB": 150,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 25,
+              "from": false
+            },
+            "quarterly": {
+              "value": 75,
+              "from": false
+            },
+            "semiannual": {
+              "value": 135,
+              "from": false
+            },
+            "yearly": {
+              "value": 240,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-2",
+          "name": "进阶300G",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 50,
+              "from": false
+            },
+            "quarterly": {
+              "value": 145,
+              "from": false
+            },
+            "semiannual": {
+              "value": 270,
+              "from": false
+            },
+            "yearly": {
+              "value": 480,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-3",
+          "name": "闪光500G",
+          "kind": "cycle",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 70,
+              "from": false
+            },
+            "quarterly": {
+              "value": 195,
+              "from": false
+            },
+            "semiannual": {
+              "value": 385,
+              "from": false
+            },
+            "yearly": {
+              "value": 699,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-4",
+          "name": "旗舰1T版",
+          "kind": "cycle",
+          "trafficText": "1000 GB/月",
+          "trafficGB": 1000,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 130,
+              "from": false
+            },
+            "quarterly": {
+              "value": 370,
+              "from": false
+            },
+            "semiannual": {
+              "value": 699,
+              "from": false
+            },
+            "yearly": {
+              "value": 1249,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-5",
+          "name": "贴心小包（全 IPLC 专线）",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-6",
+          "name": "永久不限时 100",
+          "kind": "onetime",
+          "trafficText": "100 GB",
+          "trafficGB": 100,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 100,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-7",
+          "name": "永久不限时 300",
+          "kind": "onetime",
+          "trafficText": "300 GB",
+          "trafficGB": 300,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 300,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "stardream-8",
+          "name": "永久不限时 1TB",
+          "kind": "onetime",
+          "trafficText": "1000 GB",
+          "trafficGB": 1000,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 600,
+              "from": false
+            }
+          },
+          "note": "续费 9 折"
+        },
+        {
+          "id": "stardream-9",
+          "name": "定制套餐",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": "细节以客服报价为准"
+        }
+      ]
+    },
+    {
+      "brandId": "lightspeed",
+      "plans": [
+        {
+          "id": "lightspeed-1",
+          "name": "极速版",
+          "kind": "cycle",
+          "trafficText": "138 GB/月",
+          "trafficGB": 138,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 23,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-2",
+          "name": "流光版",
+          "kind": "cycle",
+          "trafficText": "220 GB/月",
+          "trafficGB": 220,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 34,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-3",
+          "name": "量子版",
+          "kind": "cycle",
+          "trafficText": "450 GB/月",
+          "trafficGB": 450,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 68,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-4",
+          "name": "无界版",
+          "kind": "cycle",
+          "trafficText": "900 GB/月",
+          "trafficGB": 900,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 130,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-5",
+          "name": "轻量版",
+          "kind": "annual-mini",
+          "trafficText": "59 GB/月",
+          "trafficGB": 59,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 99,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-6",
+          "name": "不限时套餐",
+          "kind": "onetime",
+          "trafficText": "1000 GB",
+          "trafficGB": 1000,
+          "trafficType": "total",
+          "prices": {
+            "onetime": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "lightspeed-7",
+          "name": "定制套餐（美国原生家宽 IP，全 IPLC 专线接入）",
+          "kind": "dedicated",
+          "trafficText": "500 GB/月",
+          "trafficGB": 500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 680,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    },
+    {
+      "brandId": "u1s1",
+      "plans": [
+        {
+          "id": "u1s1-1",
+          "name": "普通人真够了包",
+          "kind": "cycle",
+          "trafficText": "120 GB/月",
+          "trafficGB": 120,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 20,
+              "from": false
+            },
+            "quarterly": {
+              "value": 54,
+              "from": false
+            },
+            "semiannual": {
+              "value": 102,
+              "from": false
+            },
+            "yearly": {
+              "value": 192,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "u1s1-2",
+          "name": "你以为用不到包",
+          "kind": "cycle",
+          "trafficText": "300 GB/月",
+          "trafficGB": 300,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 40,
+              "from": false
+            },
+            "quarterly": {
+              "value": 108,
+              "from": false
+            },
+            "semiannual": {
+              "value": 204,
+              "from": false
+            },
+            "yearly": {
+              "value": 384,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "u1s1-3",
+          "name": "瘾大就拉满包",
+          "kind": "cycle",
+          "trafficText": "700 GB/月",
+          "trafficGB": 700,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 100,
+              "from": false
+            },
+            "quarterly": {
+              "value": 270,
+              "from": false
+            },
+            "semiannual": {
+              "value": 510,
+              "from": false
+            },
+            "yearly": {
+              "value": 960,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "u1s1-4",
+          "name": "我全都要包",
+          "kind": "cycle",
+          "trafficText": "1500 GB/月",
+          "trafficGB": 1500,
+          "trafficType": "monthly",
+          "prices": {
+            "monthly": {
+              "value": 180,
+              "from": false
+            },
+            "quarterly": {
+              "value": 486,
+              "from": false
+            },
+            "semiannual": {
+              "value": 918,
+              "from": false
+            },
+            "yearly": {
+              "value": 1728,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "u1s1-5",
+          "name": "就是好用包",
+          "kind": "annual-mini",
+          "trafficText": "60 GB/月",
+          "trafficGB": 60,
+          "trafficType": "monthly",
+          "prices": {
+            "yearly": {
+              "value": 96,
+              "from": false
+            }
+          },
+          "note": null
+        },
+        {
+          "id": "u1s1-6",
+          "name": "定制包",
+          "kind": "dedicated",
+          "trafficText": "流量按需定制",
+          "trafficGB": null,
+          "trafficType": "custom",
+          "prices": {
+            "monthly": {
+              "value": 600,
+              "from": false
+            }
+          },
+          "note": null
+        }
+      ]
+    }
+  ]
+}

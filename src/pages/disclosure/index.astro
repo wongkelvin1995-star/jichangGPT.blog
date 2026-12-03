@@ -1,0 +1,17 @@
+---
+import InfoPage from '../../layouts/InfoPage.astro';
+import { brands, linkByBrand } from '../../lib/data';
+---
+<InfoPage title="推广声明与商业关系披露" description="机场GPT推广声明：站内注册按钮为推广链接并可能产生佣金，灵动云为第一编辑推荐且与本站存在运营关系，编辑顺序不是测速或市场排名，AI匹配结果不受推广影响。" h1="推广声明" path="/disclosure/" name="推广声明" summary="站内所有“注册入口 / 前往”按钮都是推广链接（rel=&quot;sponsored nofollow&quot;），用户通过它们购买时本站可能获得佣金。">
+  <h2>运营关系</h2>
+  <p><strong>灵动云与本站存在运营关系</strong>，因此被设为第一编辑推荐。这一推荐不代表实测性能第一，也不代表其 ChatGPT、Claude 等 AI 服务连接表现最好。</p>
+  <h2>编辑推荐与 AI 结果</h2>
+  <p>编辑展示顺序包含商业考量；AI 需求匹配结果按公开规则计算，不会为了推广修改结果（见 <a href="/methodology/">推荐机制</a>）。</p>
+  <h2>推广入口白名单</h2>
+  <p>推广链接由站长指定，所有页面与 AI 回答中的按钮只从以下白名单生成，模型生成的网址不会被信任。可达性与目的品牌需在发布前核验；下表“入口域名”仅供核对。</p>
+  <div class="table-wrap"><table><thead><tr><th>品牌</th><th>入口域名</th><th>备注</th></tr></thead><tbody>
+    {brands.map((b) => <tr><td>{b.name}</td><td class="mono small">{linkByBrand[b.id].host}</td><td class="small">{linkByBrand[b.id].warning ?? '—'}</td></tr>)}
+  </tbody></table></div>
+  <h2>独立性</h2>
+  <p>本站不属于 OpenAI、Anthropic、Google、DeepSeek、xAI、Perplexity、Microsoft、Quora、Midjourney、GitHub 或任何机场品牌官方；提及的商标归各自所有者。</p>
+</InfoPage>

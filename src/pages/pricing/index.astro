@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import PriceCompare from '../../components/pricing/PriceCompare.astro';
+import PlanTable from '../../components/pricing/PlanTable.astro';
+import { brands, plansByBrand } from '../../lib/data';
+import { SITE } from '../../lib/site';
+const total = Object.values(plansByBrand).reduce((n, p) => n + p.length, 0);
+---
+<Base title="机场套餐价格对比 - 20家机场价格中心" description="AI机场价格中心：20家机场共152个套餐的月付、季付、半年、年付、多年与一次性价格，含年付折合月成本，按品牌查看完整套餐表，价格为未折扣历史公开标价。" crumbs={[{ name: '价格中心', href: '/pricing/' }]}>
+  <header class="hero"><h1>机场套餐价格中心</h1>
+    <div class="summary-box">本页汇总 20家品牌共 {total} 个套餐的全部记录价格（人民币、未折扣标价，核实 {SITE.dataVerified}）。年付折合月成本 = 年付 ÷ 12，但需一次付清；一次性包为总量，不能当作每月流量。</div>
+    <div class="actions"><a class="btn" href="/pricing/monthly/">月付套餐比较</a><a class="btn" href="/pricing/yearly/">年付套餐比较</a><a class="btn" href="/tools/calculator/">套餐计算器</a><a class="btn btn-primary" href="/ai/pricing-analysis/">AI 套餐分析</a></div>
+  </header>
+  <section class="section"><h2>月付最低档对比</h2><PriceCompare cycle="monthly" /></section>
+  <section class="section"><h2>年付最低档对比</h2><PriceCompare cycle="yearly" /></section>
+  <section class="section"><h2>20家完整套餐表</h2>
+    {brands.map((b) => <details class="faq-item"><summary>{String(b.order).padStart(2, '0')} · {b.name}（{plansByBrand[b.id].length} 个档位）</summary><div style="margin-top:10px"><PlanTable plans={plansByBrand[b.id]} /><p class="small"><a href={`/brands/${b.id}/`}>查看{b.name}完整资料 →</a></p></div></details>)}
+  </section>
+</Base>

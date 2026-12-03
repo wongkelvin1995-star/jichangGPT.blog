@@ -1,0 +1,69 @@
+---
+import data from '../../content/prompts/prompts.json';
+const { categories, prompts } = data as { categories: { id: string; name: string; description: string }[]; prompts: { id: string; category: string; title: string; description: string; template: string; variables: { key: string; label: string; placeholder: string }[] }[] };
+---
+<div data-tool="prompts">
+  <div class="card" style="margin-bottom:16px">
+    <div class="form-grid">
+      <div class="field"><label for="p-q">搜索提示词</label><input id="p-q" type="search" placeholder="例如：周报、代码审查、翻译" maxlength="60" /></div>
+      <div class="field"><label for="p-cat">分类</label><select id="p-cat"><option value="">全部（{prompts.length}）</option>{categories.map((c) => <option value={c.id}>{c.name}（{prompts.filter((p) => p.category === c.id).length}）</option>)}<option value="__fav">我的收藏</option></select></div>
+    </div>
+  </div>
+  {categories.map((c) => (
+    <section class="prompt-cat" data-cat={c.id} style="margin-bottom:28px">
+      <h2 id={`cat-${c.id}`} style="font-size:24px">{c.name}</h2>
+      <p class="muted small">{c.description}</p>
+      <div class="grid grid-2">
+        {prompts.filter((p) => p.category === c.id).map((p) => (
+          <article class="card prompt" data-prompt={p.id} data-search={`${p.title} ${p.description} ${p.template}`}>
+            <h3 style="font-size:18px">{p.title}</h3>
+            <p class="small muted">{p.description}</p>
+            <div class="form-grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px">
+              {p.variables.map((v) => <div class="field"><label for={`${p.id}-${v.key}`} class="small">{v.label}</label><input id={`${p.id}-${v.key}`} type="text" data-var={v.key} placeholder={v.placeholder} maxlength="200" /></div>)}
+            </div>
+            <pre class="small" data-tpl={p.template} style="white-space:pre-wrap;background:var(--bg-2);padding:10px;border-radius:10px;margin:10px 0;font-family:var(--font)">{p.template}</pre>
+            <div class="actions">
+              <button type="button" class="btn btn-sm btn-primary" data-pcopy>复制</button>
+              <button type="button" class="btn btn-sm" data-fav={`prompt:${p.id}`} aria-label="收藏提示词">☆</button>
+              <a class="btn btn-sm" data-puse href="/ai/chat/">在 AI 助手中使用</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</div>
+<script>
+  import { $, $$ } from '../../scripts/kb';
+  import { store } from '../../scripts/store';
+  const cards = $$<HTMLElement>('[data-prompt]');
+  function fill(card: HTMLElement) {
+    const pre = $<HTMLElement>('[data-tpl]', card)!;
+    let t = pre.dataset.tpl!;
+    for (const i of $$<HTMLInputElement>('[data-var]', card)) t = t.split(`{{${i.dataset.var}}}`).join(i.value.trim() || `{{${i.dataset.var}}}`);
+    pre.textContent = t;
+    $<HTMLAnchorElement>('[data-puse]', card)!.href = `/ai/chat/?q=${encodeURIComponent(t.slice(0, 500))}`;
+    return t;
+  }
+  for (const c of cards) {
+    c.addEventListener('input', () => fill(c));
+    $('[data-pcopy]', c)!.addEventListener('click', async (e) => {
+      const t = fill(c);
+      await navigator.clipboard?.writeText(t);
+      (e.target as HTMLElement).textContent = '已复制 ✓';
+      setTimeout(() => ((e.target as HTMLElement).textContent = '复制'), 1500);
+    });
+  }
+  const q = $<HTMLInputElement>('#p-q')!, cat = $<HTMLSelectElement>('#p-cat')!;
+  function filter() {
+    const kw = q.value.trim().toLowerCase();
+    const favs = store.favs();
+    for (const c of cards) {
+      const inCat = !cat.value || cat.value === '__fav' ? true : c.closest<HTMLElement>('[data-cat]')!.dataset.cat === cat.value;
+      const fav = cat.value !== '__fav' || favs.includes(`prompt:${c.dataset.prompt}`);
+      c.classList.toggle('hidden', !(inCat && fav && (!kw || c.dataset.search!.toLowerCase().includes(kw))));
+    }
+    for (const s of $$<HTMLElement>('[data-cat]')) s.classList.toggle('hidden', !$$('[data-prompt]:not(.hidden)', s).length);
+  }
+  q.addEventListener('input', filter); cat.addEventListener('change', filter);
+</script>

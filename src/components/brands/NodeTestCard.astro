@@ -1,0 +1,105 @@
+---
+/** 时段节点实测卡片：数据来自 node-tests.json（站长提供的原套餐节点测试图整理），图片来自 src/assets/node-tests/ */
+import { Picture } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
+import type { NodeTest } from '../../lib/types';
+import { getBrand } from '../../lib/data';
+
+interface Props { test: NodeTest; showBrand?: boolean; showImage?: boolean; headingLevel?: 2 | 3 }
+const { test: t, showBrand = false, showImage = true, headingLevel = 3 } = Astro.props;
+const b = getBrand(t.brandId)!;
+const images = import.meta.glob<{ default: ImageMetadata }>('../../assets/node-tests/*.png', { eager: true });
+const img = t.image ? images[`../../assets/node-tests/${t.image}`]?.default : undefined;
+const H = headingLevel === 2 ? 'h2' : 'h3';
+const slot = t.slotStart ? `${t.slotStart}–${t.slotEnd}` : '时段未注明';
+const pct = (ms: number | null) => (ms == null ? 0 : Math.min(100, Math.round((ms / 120) * 100)));
+const dateLabel = t.date && !t.dateText?.includes('至') ? t.date : t.dateText;
+---
+<section class="card nodetest" id={showBrand ? `slot-${t.brandId}` : 'nodetest-card'} aria-labelledby={`nt-${t.brandId}`}>
+  <div class="nt-head">
+    <span class="nt-slot mono">{slot}</span>
+    <div>
+      <H id={`nt-${t.brandId}`} style="margin:0;font-size:20px">
+        {showBrand ? <a href={`/brands/${b.id}/#nodetest`}>{b.name}</a> : '时段节点实测'}<span class="muted small" style="font-weight:400"> · 北京时间 UTC+8 · {t.location}</span>
+      </H>
+      {t.period && <p class="small muted" style="margin:2px 0 0">{t.period}</p>}
+    </div>
+  </div>
+
+  {t.pending ? (
+    <p class="notice warn" style="margin-top:12px">实测数据待补充：站长原图上传后再更新。以下仅为该时段的使用建议，不是测试结果。</p>
+  ) : (
+    <div class="nt-stats" role="list">
+      <div role="listitem"><span class="small muted">节点</span><strong>{t.totalNodes ?? '—'}</strong></div>
+      <div role="listitem"><span class="small muted">响应</span><strong>{t.responded ?? '—'}</strong></div>
+      <div role="listitem"><span class="small muted">响应率</span><strong>{t.responseRate != null ? `${t.responseRate}%` : '—'}</strong></div>
+      <div role="listitem"><span class="small muted">平均延迟</span><strong>{t.avgMs ?? '—'}<small> ms</small></strong></div>
+      <div role="listitem"><span class="small muted">最低 / 最高</span><strong>{t.minMs ?? '—'} / {t.maxMs ?? '—'}<small> ms</small></strong></div>
+    </div>
+  )}
+
+  {t.regions.length > 0 && (
+    <div class="table-wrap" style="margin-top:12px">
+      <table>
+        <caption class="small muted" style="caption-side:bottom;padding:8px;text-align:left">按地区平均延迟由低到高；平均值只统计有读数的节点，不含超时。</caption>
+        <thead><tr><th scope="col">地区</th><th scope="col" class="num">节点</th><th scope="col" class="num">响应</th><th scope="col" class="num">平均</th><th scope="col">范围</th><th scope="col" style="min-width:120px">延迟分布（0–120 ms）</th></tr></thead>
+        <tbody>
+          {t.regions.map((r) => (
+            <tr>
+              <th scope="row">{r.region}</th>
+              <td class="num">{r.nodes ?? '—'}</td>
+              <td class="num">{r.responded ?? '—'}</td>
+              <td class="num">{r.timeout ? <span class="warn-text">超时</span> : `${r.avg} ms`}</td>
+              <td class="small">{r.min != null && r.max != null && r.min !== r.max ? `${r.min}–${r.max} ms` : r.timeout ? '无读数' : '—'}</td>
+              <td class="nt-bar-cell"><span class="nt-bar" aria-hidden="true"><i style={`width:${pct(r.avg)}%`}></i></span><span class="sr-only">{r.timeout ? '超时' : `${r.avg} 毫秒`}</span></td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )}
+
+  <dl class="nt-dl small">
+    {t.abnormal && <><dt>异常节点</dt><dd>{t.abnormal}</dd></>}
+    {t.lowNodes && <><dt>低延迟节点</dt><dd>{t.lowNodes}</dd></>}
+    {t.highNodes && <><dt>高延迟节点</dt><dd>{t.highNodes}</dd></>}
+    {t.helpers && <><dt>辅助策略</dt><dd>{t.helpers}（不计入统计）</dd></>}
+    {t.nodeNote && <><dt>节点说明</dt><dd>{t.nodeNote}</dd></>}
+    {t.hours && <><dt>建议主力时段</dt><dd>{t.hours}</dd></>}
+    {t.audience && <><dt>适合人群</dt><dd>{t.audience}</dd></>}
+    {t.advice && <><dt>使用建议</dt><dd>{t.advice}</dd></>}
+  </dl>
+
+  {showImage && img && (
+    <details class="nt-img">
+      <summary>查看原测试整理图（{b.name} · {slot}）</summary>
+      <a href={img.src} target="_blank" rel="noopener">
+        <Picture src={img} formats={['avif', 'webp']} widths={[480, 900, 1330]} sizes="(max-width: 960px) 100vw, 860px" alt={`${b.name}宽带节点实测图：北京时间 ${slot}，${t.totalNodes ?? ''} 个节点，平均延迟 ${t.avgMs ?? '—'} ms（站长提供）`} loading="lazy" style="width:100%;height:auto;border-radius:12px;margin-top:10px" />
+      </a>
+    </details>
+  )}
+
+  <p class="small muted" style="margin:10px 0 0">
+    数据来源：{t.source ?? '站长提供'}{dateLabel ? `；测试日期 ${dateLabel}` : ''}。客户端延迟（ms）不等于下载速度，也不代表长期在线率或晚高峰固定表现；不同品牌的测试时段不同，不能直接横向比较。本站未独立复测。
+  </p>
+</section>
+
+<style>
+  .nodetest { margin: 16px 0; }
+  .nt-head { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .nt-slot { background: var(--accent-soft, rgba(99, 132, 255, .15)); color: var(--accent, #6b8cff); border-radius: 999px; padding: 6px 12px; font-weight: 700; white-space: nowrap; }
+  .nt-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; margin-top: 12px; }
+  .nt-stats > div { border: 1px solid var(--line, rgba(255, 255, 255, .1)); border-radius: 12px; padding: 10px; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .nt-stats strong { font-size: 22px; line-height: 1.2; }
+  .nt-stats small { font-size: 12px; font-weight: 400; }
+  .nt-bar { display: inline-block; width: 100%; max-width: 160px; height: 8px; border-radius: 99px; background: var(--line, rgba(255, 255, 255, .1)); overflow: hidden; vertical-align: middle; }
+  .nt-bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--emerald, #10b981), var(--warn, #f59e0b)); }
+  .nt-dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 12px; margin: 12px 0 0; }
+  .nt-dl dt { font-weight: 600; white-space: nowrap; }
+  .nt-dl dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+  .nt-img summary { cursor: pointer; margin-top: 12px; }
+  .warn-text { color: var(--warn); font-weight: 600; }
+  .nt-bar-cell { position: relative; }
+  .sr-only { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 520px) { .nt-dl { grid-template-columns: 1fr; } .nt-dl dt { margin-top: 6px; } }
+</style>

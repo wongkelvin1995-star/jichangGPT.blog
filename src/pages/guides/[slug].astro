@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { SITE } from '../../lib/site';
+export async function getStaticPaths() {
+  return (await getCollection('guides')).map((g) => ({ params: { slug: g.id }, props: { g } }));
+}
+const { g } = Astro.props;
+const { Content } = await render(g);
+const others = (await getCollection('guides')).filter((x) => x.id !== g.id).sort((a, b) => a.data.order - b.data.order);
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'Article', headline: g.data.title, description: g.data.description, url: `${SITE.url}/guides/${g.id}/`, dateModified: g.data.updatedAt, datePublished: SITE.published, inLanguage: 'zh-CN', author: { '@type': 'Organization', name: SITE.author }, publisher: { '@type': 'Organization', name: SITE.name } },
+  ...(g.data.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.data.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+];
+---
+<Base title={g.data.title} description={g.data.description} crumbs={[{ name: 'AI知识指南', href: '/guides/' }, { name: g.data.h1, href: `/guides/${g.id}/` }]} jsonld={jsonld} modified={g.data.updatedAt}>
+  <div class="layout-2" style="margin-top:20px">
+    <article class="prose">
+      <h1 style="font-size:clamp(28px,4vw,42px)">{g.data.h1}</h1>
+      <p class="small muted">更新：{g.data.updatedAt} · 作者：{SITE.author}</p>
+      <div class="summary-box"><strong>摘要：</strong>{g.data.summary}</div>
+      <Content />
+      {g.data.faq.length > 0 && <><h2>常见问题</h2>{g.data.faq.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}</>}
+    </article>
+    <aside><div class="card" style="position:sticky;top:84px"><strong class="small">更多专题</strong>{others.map((o) => <div class="small" style="margin-top:6px"><a href={`/guides/${o.id}/`}>{o.data.h1}</a></div>)}
+      <div class="actions" style="margin-top:14px"><a class="btn btn-sm btn-primary" href="/ai/recommend/">AI 推荐</a><a class="btn btn-sm" href="/ai/traffic-advisor/">流量顾问</a></div></div></aside>
+  </div>
+</Base>

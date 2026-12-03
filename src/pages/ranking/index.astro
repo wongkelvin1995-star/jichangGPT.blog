@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { brands, couponByBrand } from '../../lib/data';
+import { SITE } from '../../lib/site';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '机场 GPT 编辑推荐顺序', numberOfItems: 20, itemListOrder: 'https://schema.org/ItemListOrderAscending', itemListElement: brands.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, url: `${SITE.url}/brands/${b.id}/` })) }];
+---
+<Base title="机场编辑推荐榜 2027 - 20家机场编辑展示顺序" description="机场GPT编辑推荐榜：20家机场的固定编辑展示顺序及最低记录价格。该顺序由编辑设定，灵动云为第一编辑推荐且存在运营关系，不是测速、AI实测评分或市场排名。" crumbs={[{ name: '编辑推荐榜', href: '/ranking/' }]} jsonld={jsonld}>
+  <header class="hero"><h1>编辑推荐榜</h1>
+    <div class="summary-box"><strong>这是编辑推荐，不是测速排名。</strong>顺序由本站编辑固定设定；灵动云为第一编辑推荐，并与本站存在运营关系。若想按你的预算与设备获得个性化结果，请使用 <a href="/ai/recommend/">AI 推荐助手</a>——它的结果与本榜单相互独立。</div>
+  </header>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th class="num">顺序</th><th>品牌</th><th>定位</th><th class="num">最低月付</th><th class="num">最低年付</th><th>优惠码</th></tr></thead>
+      <tbody>{brands.map((b) => <tr><td class="num">{b.order}</td><td><a href={`/brands/${b.id}/`}>{b.name}</a>{b.flagship && <span class="tag ai" style="margin-left:6px">第一编辑推荐</span>}</td><td class="small">{b.positioning}</td><td class="num">{b.minMonthly ? `¥${b.minMonthly.value}` : '—'}</td><td class="num">{b.minYearly ? `¥${b.minYearly.value}` : '—'}</td><td class="mono">{couponByBrand[b.id].code}</td></tr>)}</tbody>
+    </table>
+  </div>
+  <section class="section prose"><h2>三种“排序”的区别</h2>
+    <ul><li><strong>编辑推荐顺序</strong>（本页）：编辑固定设定，包含商业与运营关系考量，已披露。</li><li><strong>AI 需求匹配结果</strong>：按你的需求与资料实时计算，见 <a href="/methodology/">推荐机制</a>。</li><li><strong>第三方测试记录</strong>：外部历史报告，各品牌页单独列出，非本站实测。</li></ul>
+  </section>
+</Base>

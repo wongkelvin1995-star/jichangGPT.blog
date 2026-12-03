@@ -1,0 +1,46 @@
+---
+import { brands } from '../../lib/data';
+import { CLIENT_LABELS, STATUS_LABELS, type ClientKey } from '../../lib/types';
+const keys = Object.keys(CLIENT_LABELS) as ClientKey[];
+const tagCls = (s: string) => (s === 'mentioned' ? 'tag ok' : s === 'unclear' ? 'tag warn' : 'tag off');
+---
+<div class="card" data-tool="client">
+  <fieldset style="border:0;padding:0;margin:0"><legend class="small muted">筛选：只显示公开资料提及以下全部平台/客户端的品牌</legend>
+    <div class="checks">{keys.map((k) => <label><input type="checkbox" value={k} data-cf /> {CLIENT_LABELS[k]}</label>)}</div>
+  </fieldset>
+  <p class="small muted" data-cf-count style="margin:10px 0"></p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>品牌</th>{keys.map((k) => <th>{CLIENT_LABELS[k]}</th>)}</tr></thead>
+      <tbody>
+        {brands.map((b) => (
+          <tr data-crow={b.id} data-status={JSON.stringify(Object.fromEntries(keys.map((k) => [k, b.clients[k].status])))}>
+            <th scope="row"><a href={`/brands/${b.id}/`}>{b.name}</a></th>
+            {keys.map((k) => <td><span class={tagCls(b.clients[k].status)} title={b.clients[k].note ?? '公开资料未提及'}>{STATUS_LABELS[b.clients[k].status]}</span></td>)}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="small muted" style="margin-top:8px">“公开资料提及”= 品牌资料或公开教程中出现该平台/客户端，不等于本站验证可用；“资料不明确”= 有冲突或注明需向客服确认；“未确认”= 资料未提及。</p>
+</div>
+<script>
+  import { $$, $ } from '../../scripts/kb';
+  import type { ChatRoot } from '../../scripts/chat';
+  const boxes = $$<HTMLInputElement>('[data-cf]');
+  const rows = $$<HTMLTableRowElement>('[data-crow]');
+  function apply() {
+    const need = boxes.filter((b) => b.checked).map((b) => b.value);
+    let n = 0;
+    for (const r of rows) {
+      const st = JSON.parse(r.dataset.status!);
+      const ok = need.every((k) => st[k] === 'mentioned');
+      r.classList.toggle('hidden', !ok);
+      if (ok) n++;
+    }
+    $('[data-cf-count]')!.textContent = need.length ? `符合条件：${n} / 20 家` : '显示全部 20 家';
+  }
+  boxes.forEach((b) => b.addEventListener('change', apply)); apply();
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ prefix: boxes.some((b) => b.checked) ? `[客户端需求] ${boxes.filter((b) => b.checked).map((b) => b.value).join('、')}` : '' });
+</script>

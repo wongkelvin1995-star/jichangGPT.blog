@@ -1,0 +1,50 @@
+---
+/** 统一 AI 对话组件：不同工具通过 task 使用不同的任务配置与输出格式 */
+interface Props {
+  task: string;
+  placeholder?: string;
+  chips?: string[];
+  sidebar?: boolean;
+  persist?: boolean;
+  autoq?: boolean;
+  id?: string;
+  intro?: string;
+}
+const { task, placeholder = '输入问题，例如：灵动云年付多少钱？', chips = [], sidebar = false, persist = true, autoq = false, id, intro } = Astro.props;
+---
+<section class="chat-root" data-chat data-task={task} data-persist={String(persist)} data-autoq={String(autoq)} id={id} aria-label="AI 对话">
+  <div class:list={['ai-shell', !sidebar && 'side-collapsed']}>
+    {sidebar && (
+      <aside class="ai-side" aria-label="对话历史">
+        <button type="button" class="btn btn-sm btn-primary" data-new>＋ 新建对话</button>
+        <div class="small muted">对话历史（仅本机）</div>
+        <div data-history></div>
+        <slot name="side" />
+      </aside>
+    )}
+    <div class="ai-main">
+      <div class="ai-toolbar">
+        {sidebar && <button type="button" class="icon-btn" data-toggle-side aria-label="展开/收起侧边栏">☰</button>}
+        <label class="small" style="margin:0">模型
+          <select data-model aria-label="选择回答模式或模型"></select>
+        </label>
+        <span data-status></span>
+      </div>
+      <div class="ai-log" role="log" aria-live="polite">
+        <div class="msg bot"><div class="md">
+          <p>{intro ?? '你好，我是机场 GPT 资料助手。默认使用 📚 本地资料查询模式（不调用大模型）；站长配置 API 后可切换 AI 模型。'}</p>
+          {chips.length > 0 && <div class="chips">{chips.map((c) => <button type="button" class="chip" data-ask={c}>{c}</button>)}</div>}
+        </div></div>
+      </div>
+      <div class="ai-input">
+        <label for={`q-${task}`} class="hidden">输入问题</label>
+        <textarea id={`q-${task}`} rows="2" maxlength="2000" placeholder={placeholder} enterkeyhint="send"></textarea>
+        <button type="button" class="btn btn-primary" data-send aria-label="发送">发送</button>
+      </div>
+    </div>
+  </div>
+  <p class="small muted" style="margin-top:8px">回答仅供参考：品牌价格为历史公开标价，以结算页为准；请勿输入账号密码、订阅链接或 API Key。<a href="/ai-policy/">AI 服务说明</a></p>
+</section>
+<script>
+  import '../../scripts/chat';
+</script>

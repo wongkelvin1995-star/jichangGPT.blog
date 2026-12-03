@@ -1,0 +1,17 @@
+---
+import InfoPage from '../../layouts/InfoPage.astro';
+---
+<InfoPage title="AI服务说明 - 模型接入、数据处理与使用限制" description="机场GPT AI服务说明：本地模式与AI模型模式的区别、可配置的OpenAI/Claude/Gemini/DeepSeek官方API、数据发送范围、回答校验、调用额度与限流、禁止输入的敏感信息。" h1="AI 服务说明" path="/ai-policy/" name="AI服务说明" summary="机场 GPT 是独立网站，不是任何 AI 服务商的官方平台。默认使用不调用大模型的本地资料查询；站长配置官方 API 后才提供 AI 模型模式。">
+  <h2>两种模式</h2>
+  <ul><li><strong>本地资料查询</strong>：在你的浏览器内检索本站资料，不发送任何内容到外部 AI 服务，不冒充 GPT、Claude 等模型。</li>
+    <li><strong>AI 模型模式</strong>：你的问题与本站检索到的公开资料片段会经本站服务端发送给你选择的服务商（OpenAI、Anthropic、Google 或 DeepSeek）的官方 API 生成回答。各服务商按其自身隐私政策处理数据。未配置的模型显示“未启用”，无法选择。</li></ul>
+  <h2>数据处理</h2>
+  <ul><li>本站不要求、也不接收账号密码、订阅链接、API Key；服务端检测到疑似订阅链接或密钥时会拒绝发送并提示你删除。</li>
+    <li>服务端日志只记录模型、工具、耗时、估算 Token 与匿名化 IP 哈希，不记录对话正文，并对凭据做脱敏。</li>
+    <li>对话历史只保存在你的浏览器 localStorage，可在 <a href="/account/">工作台</a> 清除；不进入搜索引擎。</li></ul>
+  <h2>成本与滥用控制</h2>
+  <ul><li>单次输入长度上限、最大输出 Token、请求超时与每分钟请求限制。</li><li>每日全站请求数与 Token 预算上限，用完后暂停模型请求并提示切换本地模式。</li><li>可选的机器人验证（Cloudflare Turnstile）。</li><li>打开页面不会自动发起任何付费 AI 请求。</li></ul>
+  <h2>回答可靠性</h2>
+  <ul><li>AI 只能引用检索到的本站资料；价格、优惠码、链接经过白名单校验，未通过的内容会被标记或移除。</li><li>AI 不会执行服务器命令、修改文件、访问任意网址或替你购买套餐。</li><li>AI 回答可能出错，价格以品牌结算页为准；网络连接条件 ≠ AI 账号资格 ≠ 服务地区政策。</li></ul>
+  <p>当前上线状态：模型接入代码与测试已完成，线上是否启用取决于站长是否配置 API 密钥，可在 <a href="/ai/">AI 工具中心</a> 查看实时状态。</p>
+</InfoPage>

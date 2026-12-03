@@ -1,0 +1,33 @@
+---
+import Base from './Base.astro';
+import { SITE, TOOLS } from '../lib/site';
+interface Props {
+  title: string; description: string; h1: string; summary: string; crumbs: { name: string; href: string }[];
+  faq?: { q: string; a: string }[]; app?: boolean; noindex?: boolean; toolId?: string;
+}
+const { title, description, h1, summary, crumbs, faq = [], app = true, noindex = false, toolId } = Astro.props;
+const url = new URL(Astro.url.pathname, SITE.url).href;
+const jsonld: Record<string, unknown>[] = [];
+if (app) jsonld.push({ '@context': 'https://schema.org', '@type': 'WebApplication', name: h1, url, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Web', inLanguage: 'zh-CN', isAccessibleForFree: true, offers: { '@type': 'Offer', price: '0', priceCurrency: 'CNY' }, publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url } });
+if (faq.length) jsonld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+const related = TOOLS.filter((t) => t.id !== toolId).slice(0, 8);
+---
+<Base title={title} description={description} crumbs={crumbs} jsonld={jsonld} noindex={noindex}>
+  <header class="hero" style="padding-bottom:16px">
+    <h1 style="font-size:clamp(28px,4.2vw,46px)">{h1}</h1>
+    <div class="summary-box" style="max-width:900px"><strong>一句话说明：</strong>{summary}</div>
+    <slot name="intro" />
+  </header>
+  <slot />
+  <slot name="content" />
+  {faq.length > 0 && (
+    <section class="section" aria-labelledby="faq-h">
+      <h2 id="faq-h">常见问题</h2>
+      {faq.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </section>
+  )}
+  <section class="section" aria-labelledby="rel-h">
+    <h2 id="rel-h" style="font-size:22px">其他 AI 与实用工具</h2>
+    <div class="chips">{related.map((t) => <a class="chip" href={t.path}>{t.icon} {t.name}</a>)}</div>
+  </section>
+</Base>

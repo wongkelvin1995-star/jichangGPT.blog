@@ -1,0 +1,63 @@
+---
+---
+<div class="bento" data-tool="workspace">
+  <section class="card w-6"><h2 style="font-size:22px">💬 对话历史</h2><div data-ws="convos"></div><a class="btn btn-sm btn-primary" href="/ai/chat/">新建对话</a></section>
+  <section class="card w-6"><h2 style="font-size:22px">📝 AI 选购报告</h2><div data-ws="reports"></div><a class="btn btn-sm" href="/ai/reports/">生成新报告</a></section>
+  <section class="card w-6"><h2 style="font-size:22px">⭐ 收藏品牌</h2><div data-ws="fav-brand"></div></section>
+  <section class="card w-6"><h2 style="font-size:22px">✨ 收藏提示词 / 文章</h2><div data-ws="fav-other"></div></section>
+  <section class="card w-6"><h2 style="font-size:22px">⚖️ 品牌比较记录</h2><div data-ws="cmp"></div></section>
+  <section class="card w-6"><h2 style="font-size:22px">⚙️ 设置与本地数据</h2>
+    <div class="field"><label for="ws-model">默认回答模式</label><select id="ws-model"><option value="local">本地资料查询</option><option value="openai">OpenAI</option><option value="anthropic">Claude</option><option value="gemini">Gemini</option><option value="deepseek">DeepSeek</option></select></div>
+    <p class="small muted">模型是否可用取决于站长是否在服务端配置 API；未启用时会自动使用本地模式。</p>
+    <div class="actions"><button type="button" class="btn btn-sm" data-theme-set="dark">深色主题</button><button type="button" class="btn btn-sm" data-theme-set="light">浅色主题</button></div>
+    <p class="small muted" style="margin-top:12px">以上全部数据只保存在本机浏览器 localStorage：对话、报告、收藏、对比、偏好。本站没有账号系统，不会上传这些数据。</p>
+    <div class="actions"><button type="button" class="btn btn-sm" data-export>导出 JSON</button><button type="button" class="btn btn-sm" data-clear style="border-color:var(--danger)">清除全部本地数据</button></div>
+  </section>
+</div>
+<dialog data-report-view style="max-width:820px;width:92vw;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:16px">
+  <div class="prose" data-report-body style="max-width:none"></div>
+  <form method="dialog"><button class="btn">关闭</button></form>
+</dialog>
+<script>
+  import { $, $$, esc, loadKB } from '../../scripts/kb';
+  import { store } from '../../scripts/store';
+  import { renderMarkdown } from '../../lib/markdown';
+  const box = (k: string) => $(`[data-ws="${k}"]`)!;
+  const empty = '<p class="small muted">暂无。</p>';
+  async function render() {
+    const kb = await loadKB();
+    const conv = store.convos();
+    box('convos').innerHTML = conv.length ? `<ul class="small">${conv.slice(0, 15).map((c) => `<li>${esc(c.title)} <span class="muted">· ${new Date(c.updated).toLocaleString('zh-CN')} · ${c.messages.length} 条</span> <button type="button" class="btn btn-sm btn-ghost" data-del-convo="${c.id}">删除</button></li>`).join('')}</ul>` : empty;
+    const reps = store.reports();
+    box('reports').innerHTML = reps.length ? `<ul class="small">${reps.map((r) => `<li><button type="button" class="btn btn-sm btn-ghost" data-view="${r.id}">${esc(r.title)}</button> <span class="muted">${new Date(r.created).toLocaleDateString('zh-CN')}</span> <button type="button" class="btn btn-sm btn-ghost" data-del-report="${r.id}">删除</button></li>`).join('')}</ul>` : empty;
+    const favs = store.favs();
+    const fb = favs.filter((f) => f.startsWith('brand:')).map((f) => kb.brands.find((b) => b.id === f.slice(6))).filter(Boolean);
+    box('fav-brand').innerHTML = fb.length ? `<div class="chips">${fb.map((b) => `<a class="chip" href="/brands/${b!.id}/">${esc(b!.name)}</a>`).join('')}</div>` : empty;
+    const fo = favs.filter((f) => !f.startsWith('brand:'));
+    box('fav-other').innerHTML = fo.length ? `<div class="chips">${fo.map((f) => f.startsWith('prompt:') ? `<a class="chip" href="/prompts/#cat-${esc(f.slice(7).split('-')[0])}">提示词 ${esc(f.slice(7))}</a>` : `<a class="chip" href="/articles/${esc(f.slice(8))}/">文章 ${esc(f.slice(8))}</a>`).join('')}</div>` : empty;
+    const h = store.compareHistory();
+    box('cmp').innerHTML = h.length ? `<ul class="small">${h.slice(0, 10).map((x) => `<li><a href="/compare/?brands=${x.ids.join(',')}">${x.ids.map((id) => esc(kb.brands.find((b) => b.id === id)?.name || id)).join(' vs ')}</a> <span class="muted">${new Date(x.at).toLocaleDateString('zh-CN')}</span></li>`).join('')}</ul>` : empty;
+  }
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    if (t.dataset.delConvo) { store.deleteConvo(t.dataset.delConvo); render(); }
+    if (t.dataset.delReport) { store.deleteReport(t.dataset.delReport); render(); }
+    if (t.dataset.view) {
+      const r = store.reports().find((x) => x.id === t.dataset.view);
+      if (r) { $('[data-report-body]')!.innerHTML = renderMarkdown(r.markdown); $<HTMLDialogElement>('[data-report-view]')!.showModal(); }
+    }
+    if (t.dataset.themeSet) { document.documentElement.dataset.theme = t.dataset.themeSet; localStorage.setItem('agpt:theme', t.dataset.themeSet); }
+  });
+  const ms = $<HTMLSelectElement>('#ws-model')!;
+  ms.value = store.prefs().provider || 'local';
+  ms.addEventListener('change', () => store.setPrefs({ provider: ms.value }));
+  $('[data-clear]')!.addEventListener('click', () => { if (confirm('确定清除本机保存的全部对话、报告、收藏与偏好？此操作不可恢复。')) { store.clearAll(); render(); } });
+  $('[data-export]')!.addEventListener('click', () => {
+    const data = { convos: store.convos(), reports: store.reports(), favs: store.favs(), compare: store.compareHistory(), prefs: store.prefs() };
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
+    a.download = 'airport-gpt-workspace.json'; a.click();
+  });
+  void $$;
+  render();
+</script>

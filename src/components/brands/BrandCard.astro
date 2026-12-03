@@ -1,0 +1,52 @@
+---
+/** AirportGPTBrandIntelligenceCard —— 20家品牌统一卡片（数据全部来自统一数据源） */
+import type { Brand } from '../../lib/types';
+import { CLIENT_LABELS, type ClientKey } from '../../lib/types';
+import { couponByBrand } from '../../lib/data';
+import { brandColor, isAiRecommended } from '../../lib/site';
+import AffiliateButton from './AffiliateButton.astro';
+interface Props { brand: Brand; headingLevel?: 'h2' | 'h3' }
+const { brand: b, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+const c = couponByBrand[b.id];
+const os: ClientKey[] = ['windows', 'macos', 'android', 'ios'];
+const mentioned = os.filter((k) => b.clients[k].status === 'mentioned');
+const aiRec = isAiRecommended(b.order);
+---
+<article class:list={['card', 'brand-card', b.flagship && 'flagship']} data-brand-card={b.id}>
+  <span class="order" title="编辑展示顺序（非测速排名）">#{String(b.order).padStart(2, '0')}</span>
+  <div class="head">
+    <div class="brand-logo" style={`background:${brandColor(b.order)}`} role="img" aria-label={`${b.name} 文字标识`}>{b.name.slice(0, 1)}</div>
+    <div>
+      <H><a href={`/brands/${b.id}/`} style="color:inherit">{b.name}</a></H>
+      <div class="muted small">{b.nameEn}{b.flagship && <span class="tag ai" style="margin-left:6px">第一编辑推荐</span>}</div>
+    </div>
+  </div>
+  <p class="muted small" style="margin:0">{b.positioning}</p>
+  <div class="price-row">
+    <div><div class="small muted">最低记录月付</div><div class="price">{b.minMonthly ? `¥${b.minMonthly.value}` : '—'}<small> {b.minMonthly?.traffic}</small></div></div>
+    <div><div class="small muted">最低记录年付</div><div class="price">{b.minYearly ? `¥${b.minYearly.value}` : '—'}<small> ≈¥{b.minYearly?.perMonth}/月</small></div></div>
+  </div>
+  <div class="small"><span class="muted">客户端：</span>{mentioned.length ? mentioned.map((k) => CLIENT_LABELS[k]).join(' / ') + '（公开资料提及）' : '公开资料未确认'}</div>
+  {aiRec ? (
+    <div class="small" data-ai-use="recommended"><span class="ai-ok">✅ 支持 AI 使用 · 站长推荐</span><br />可用于 <strong>{(b.aiTools ?? 'ChatGPT').replace(/\s*等$/, '')}</strong> 等主流 AI 工具 <span class="muted">（AI 账号与地区以官方为准）</span></div>
+  ) : (
+    <div class="small" data-ai-use="ask"><span class="ai-ask">⚠ AI 使用：未确认</span> <span class="muted">· 购买前请向客服确认能否使用你需要的 AI 工具</span></div>
+  )}
+  {c && <div class="small">优惠码 <button type="button" class="coupon" data-copy={c.code} aria-label={`复制优惠码 ${c.code}`}>{c.code}</button> <span class="muted">{c.discountRate ? c.discount.replace(/（.*）/, '') : '折扣未确认'}</span></div>}
+  <div class="actions">
+    <a class="btn btn-sm" href={`/ai/brand-assistant/?brand=${b.id}`}>AI问答</a>
+    <a class="btn btn-sm" href={`/ai/pricing-analysis/?brand=${b.id}`}>套餐分析</a>
+    <button type="button" class="btn btn-sm" data-compare-add={b.id}>＋对比</button>
+    <button type="button" class="btn btn-sm" data-fav={`brand:${b.id}`} aria-label={`收藏${b.name}`}>☆</button>
+  </div>
+  <div class="actions">
+    <a class="btn btn-sm btn-ghost" href={`/brands/${b.id}/`}>品牌详情</a>
+    <AffiliateButton brandId={b.id} label="注册入口" />
+  </div>
+</article>
+
+<style>
+  .ai-ok { color: var(--emerald, #10b981); font-weight: 700; }
+  .ai-ask { color: var(--warn, #f59e0b); font-weight: 700; }
+</style>

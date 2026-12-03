@@ -1,0 +1,35 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import AffiliateButton from '../../components/brands/AffiliateButton.astro';
+import { brands, couponByBrand } from '../../lib/data';
+const faq = [
+  { q: '这些优惠码都是 8 折吗？', a: '不是。按站长 2026-12-03 资料库，微风网络、唯兔云、Sogo云、星岛梦为 9 折，其余多为 8 折；隐形人、梯子云、光速云的资料库未写折扣比例，站长已于 2026-12-03 确认为 8 折。具体适用套餐仍以结算页为准。' },
+  { q: '优惠码适用于所有套餐吗？', a: '不一定。多数品牌的年付小包、不限时流量包或独享定制套餐不参与优惠，部分优惠码限新用户首单；详见表中适用说明与品牌页，最终以结算页面为准。' },
+  { q: '唯兔云 ¥14.9 的节假日档还能买到吗？', a: '资料标注为限时开放的节假日档，不保证在售，本站也不把它算作最低记录价。' },
+];
+---
+<ToolPage title="机场优惠码中心 - 20家机场优惠码与折后价" description="机场优惠码中心：20家机场优惠码一键复制，标注折扣确认状态与适用条件，并可输入标价计算折后价；8 折与 9 折按站长资料库标注，适用与不适用套餐逐家列出。" h1="机场优惠码中心" summary="20家品牌优惠码一键复制；输入标价即可计算折后价——仅对折扣已确认的品牌计算，适用套餐以结算为准。" crumbs={[{ name: '优惠码', href: '/coupons/' }]} faq={faq} toolId="coupons" app={false}>
+  <div class="card" style="margin-bottom:16px;max-width:520px">
+    <label for="cp-price">输入任一套餐标价（元），计算各品牌折后价</label>
+    <input id="cp-price" type="number" min="0" step="0.01" value="99" inputmode="decimal" />
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>品牌</th><th>优惠码</th><th>折扣状态</th><th class="num">折后价</th><th>适用说明</th><th>入口</th></tr></thead>
+      <tbody>{brands.map((b) => { const c = couponByBrand[b.id]; return (
+        <tr><td><a href={`/brands/${b.id}/`}>{b.name}</a></td><td><button type="button" class="coupon" data-copy={c.code}>{c.code}</button></td><td><span class:list={['tag', c.discountRate ? 'ok' : 'warn']}>{c.discount}</span></td><td class="num" data-rate={c.discountRate ?? ''}>—</td><td class="small muted">{c.terms.replace(/^折扣：[^；]*；?/, '') || '资料未列适用范围'}</td><td><AffiliateButton brandId={b.id} label="使用" /></td></tr>); })}</tbody>
+    </table>
+  </div>
+  <p class="small muted" style="margin-top:8px">优惠码与折扣来自站长 2026-12-03 资料库，本站未独立现场验券；隐形人、梯子云、光速云的 8 折由站长 2026-12-03 确认。</p>
+  <script>
+    const inp = document.getElementById('cp-price') as HTMLInputElement;
+    function upd() {
+      const v = Number(inp.value);
+      document.querySelectorAll<HTMLElement>('[data-rate]').forEach((td) => {
+        const r = Number(td.dataset.rate);
+        td.textContent = td.dataset.rate && Number.isFinite(v) && v >= 0 ? `¥${Math.round(v * r * 100) / 100}` : '不计算';
+      });
+    }
+    inp.addEventListener('input', upd); upd();
+  </script>
+</ToolPage>

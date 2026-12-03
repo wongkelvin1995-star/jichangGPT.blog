@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "generatedFrom": "source-md",
+    "generatedAt": "2026-12-03",
+    "brandCount": 20
+  },
+  "coupons": [
+    {
+      "brandId": "lingdongyun",
+      "code": "ld888",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：拂风、驭浪、破晓、凌霄四档周期套餐（含长周期）；不适用：穿云、不限时流量包、至尊私人定制",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "twilight",
+      "code": "mm88",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：周期套餐；不适用：年付轻量版",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "breezenet",
+      "code": "weifeng90",
+      "discount": "9折",
+      "discountRate": 0.9,
+      "terms": "折扣：9 折；适用：乘风、破风、御风；不适用：清风、微风·不限时、信风·不限时、长风·不限时",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "flycat",
+      "code": "flycat888",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：季付及以上周期套餐；不适用：月付；限制：新用户专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "dalaoyun",
+      "code": "dly888",
+      "discount": "7折",
+      "discountRate": 0.7,
+      "terms": "折扣：7 折；适用：所有套餐；限制：一次性使用",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "flyv",
+      "code": "fly20",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折（例如入门方案月付折后约 ¥20）；适用：入门、进阶、高端、商业四档周期套餐（含长周期）；不适用：年付标准轻量版、不限时流量包、独享黄金专线；限制：新用户首单专享，每个账号限用一次",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "wavenet",
+      "code": "lw888",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；限制：新用户首单专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "invisible",
+      "code": "yxr888",
+      "discount": "8折（站长 2026-12-03 确认）",
+      "discountRate": 0.8,
+      "terms": "折扣：8折（站长 2026-12-03 确认）",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "laddercloud",
+      "code": "tzy888",
+      "discount": "8折（站长 2026-12-03 确认）",
+      "discountRate": 0.8,
+      "terms": "折扣：8折（站长 2026-12-03 确认）",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "worryfree",
+      "code": "wuyou666",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；不适用：MINI 链接",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "firefly",
+      "code": "firefly",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：Lite、Plus、Blaze、Nova；不适用：年付版；限制：新用户专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "globalcloud",
+      "code": "qq88",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；不适用：独享私人专线节点",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "v2yun",
+      "code": "rabbit",
+      "discount": "9折",
+      "discountRate": 0.9,
+      "terms": "折扣：9 折；适用：普通版、进阶版、专业版、至尊版；不适用：年付版限量款、年付加强专线；限制：新用户专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "civet",
+      "code": "lingmao",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：Small、Big；不适用：年付小包",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "kuajie",
+      "code": "kuajie",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；限制：新用户专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "flashleap",
+      "code": "shanyue",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；适用：闪动、飞跃、瞬移、跃迁；不适用：闪跃年付版",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "sogo",
+      "code": "SOGO10000",
+      "discount": "9折",
+      "discountRate": 0.9,
+      "terms": "折扣：9 折",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "stardream",
+      "code": "nmw888",
+      "discount": "9折",
+      "discountRate": 0.9,
+      "terms": "折扣：9 折；不适用：贴心小包；限制：新用户专享",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "lightspeed",
+      "code": "AMM",
+      "discount": "8折（站长 2026-12-03 确认）",
+      "discountRate": 0.8,
+      "terms": "折扣：8折（站长 2026-12-03 确认）",
+      "verified": "user-confirmed"
+    },
+    {
+      "brandId": "u1s1",
+      "code": "U1S1",
+      "discount": "8折",
+      "discountRate": 0.8,
+      "terms": "折扣：8 折；不适用：就是好用包",
+      "verified": "user-confirmed"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+---
+<form class="card" role="search" data-tool="search">
+  <label for="s-q">搜索品牌、套餐、FAQ、AI 平台、文章</label>
+  <div style="display:flex;gap:10px"><input id="s-q" type="search" name="q" placeholder="例如：iOS 客户端、年付最便宜、灵动云优惠码" autocomplete="off" maxlength="100" /><button class="btn btn-primary" type="submit">搜索</button></div>
+</form>
+<div data-s-out style="margin-top:16px" aria-live="polite"></div>
+<script>
+  import { loadKB, $, esc } from '../../scripts/kb';
+  import { Index, detectBrands } from '../../lib/ai/retrieval/search';
+  const form = $<HTMLFormElement>('[data-tool="search"]')!;
+  const input = $<HTMLInputElement>('#s-q')!;
+  const out = $('[data-s-out]')!;
+  let idx: Index | null = null;
+  let pages: { t: string; u: string; d: string }[] = [];
+  async function run() {
+    const q = input.value.trim().slice(0, 100);
+    const url = new URL(location.href);
+    if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+    if (!q) { out.innerHTML = ''; return; }
+    const kb = await loadKB();
+    if (!pages.length) pages = await fetch('/data/pages.json').then((r) => (r.ok ? r.json() : [])).catch(() => []);
+    idx ??= new Index([...kb.chunks, ...pages.map((p) => ({ id: p.u, b: null, s: p.t, c: p.d }))]);
+    const brandIds = detectBrands(q, kb.brands);
+    const hits = idx.search(q, { k: 12, brandIds });
+    const brandCards = brandIds.map((id) => kb.brands.find((b) => b.id === id)!).map((b) => `<a class="card" href="/brands/${b.id}/" style="display:block"><strong>${esc(b.name)}</strong><div class="small muted">月付 ¥${b.minMonthly?.value ?? '—'} 起 · 年付 ¥${b.minYearly?.value ?? '—'} 起</div></a>`).join('');
+    const link = (id: string, b: string | null) => (id.startsWith('/') ? id : b ? `/brands/${b}/` : '/faq/');
+    out.innerHTML = (brandCards ? `<div class="grid grid-3" style="margin-bottom:16px">${brandCards}</div>` : '') +
+      (hits.length ? hits.map((h) => `<a class="card" href="${esc(link(h.doc.id, h.doc.b))}" style="display:block;margin-bottom:10px;color:inherit"><div class="small" style="color:var(--emerald)">${esc(h.doc.s)}</div><div class="small muted">${esc(h.doc.c.slice(0, 160))}…</div></a>`).join('') : '<p class="muted">没有找到相关结果，试试更短的关键词。</p>');
+  }
+  form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  const init = new URLSearchParams(location.search).get('q');
+  if (init) { input.value = init.slice(0, 100); run(); }
+</script>

@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+const list = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
+---
+<Base title="AI知识指南 - AI办公、编程、创作与安全专题" description="机场GPT AI知识指南：AI办公、AI编程、AI创作流量、AI网络安全、2027年度选购专题，以及ChatGPT、Claude、Gemini与多设备工作环境的网络选购分析。" crumbs={[{ name: 'AI知识指南', href: '/guides/' }]}>
+  <header class="hero"><h1>AI 知识指南</h1><div class="summary-box">按使用场景组织的选购专题：从预算、流量、设备、已知服务条件与使用限制五个角度分析。专题不承诺任何品牌可用于特定 AI 平台。</div></header>
+  <div class="grid grid-3">{list.map((g) => <a class="card" href={`/guides/${g.id}/`} style="color:inherit;display:block"><h2 style="font-size:20px;margin:0 0 6px">{g.data.h1}</h2><p class="small muted" style="margin:0">{g.data.summary}</p></a>)}</div>
+</Base>

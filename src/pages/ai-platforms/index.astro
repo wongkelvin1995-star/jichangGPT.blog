@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../../lib/site';
+const list = (await getCollection('platforms')).sort((a, b) => a.data.order - b.data.order);
+const callable = new Set(['chatgpt', 'claude', 'gemini', 'deepseek']);
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: 'AI 平台知识中心', itemListElement: list.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.name, url: `${SITE.url}/ai-platforms/${p.id}/` })) }];
+---
+<Base title="AI平台知识中心 - ChatGPT、Claude、Gemini等平台使用条件" description="AI Platform Intelligence Ecosystem：ChatGPT、Claude、Gemini、DeepSeek、Grok、Perplexity、Microsoft Copilot、Poe、Midjourney、GitHub Copilot十个平台的功能、适用场景、账号与地区条件、隐私及网络知识。" crumbs={[{ name: 'AI平台', href: '/ai-platforms/' }]} jsonld={jsonld}>
+  <header class="hero"><span class="kicker">AI PLATFORM INTELLIGENCE ECOSYSTEM</span><h1>多元化 AI 平台知识中心</h1>
+    <div class="summary-box">10 个主流 AI 平台的知识页：功能、场景、官方入口、账号与地区条件、隐私说明。<strong>知识页不等于本站已接入该平台</strong>——只有 OpenAI、Claude、Gemini、DeepSeek 有站长可配置的官方 API 适配器；网络连接、账号资格与地区政策需分别判断。</div></header>
+  <div class="grid grid-3">{list.map((p) => (
+    <a class="card" href={`/ai-platforms/${p.id}/`} style="color:inherit;display:block"><h2 style="font-size:21px;margin:0 0 4px">{p.data.name}</h2><div class="small muted">{p.data.vendor}</div><p class="small" style="margin:8px 0">{p.data.summary.slice(0, 80)}…</p><span class:list={['tag', callable.has(p.id) ? 'ai' : 'off']}>{callable.has(p.id) ? '可配置 API 适配器' : '仅知识页 · 本站不可调用'}</span></a>
+  ))}</div>
+</Base>

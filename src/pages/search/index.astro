@@ -1,0 +1,7 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import SearchTool from '../../components/tools/SearchTool.astro';
+---
+<ToolPage title="全站智能搜索" description="机场GPT全站搜索：在浏览器内检索20家机场品牌资料、240条FAQ、文章与AI平台知识，识别品牌名称并优先展示品牌卡片。" h1="全站智能搜索" summary="在本机浏览器内检索品牌资料、FAQ、文章与指南；搜索结果页不被搜索引擎索引。" crumbs={[{ name: '搜索', href: '/search/' }]} toolId="search" noindex app={false}>
+  <SearchTool />
+</ToolPage>

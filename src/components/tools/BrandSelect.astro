@@ -1,0 +1,11 @@
+---
+import { brands } from '../../lib/data';
+interface Props { id: string; label?: string; multiple?: boolean }
+const { id, label = '选择品牌' } = Astro.props;
+---
+<div class="field">
+  <label for={id}>{label}</label>
+  <select id={id} data-brand-select>
+    {brands.map((b) => <option value={b.id}>{String(b.order).padStart(2, '0')} · {b.name}{b.nameEn !== b.name ? ` ${b.nameEn}` : ''}</option>)}
+  </select>
+</div>

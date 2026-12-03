@@ -1,0 +1,46 @@
+---
+import { TRAFFIC_ASSUMPTIONS as A } from '../../lib/calculators';
+const fields = [
+  ['aiChatHours', '每天 AI 对话/办公（小时）', 3, 24, 0.5],
+  ['videoHours', '每天高清视频（小时）', 1, 24, 0.5],
+  ['images', '每天 AI 绘图/上传图片（张）', 10, 1000, 5],
+  ['devGB', '每月代码/依赖/模型下载（GB）', 5, 2000, 5],
+  ['devices', '同时使用设备数', 2, 20, 1],
+] as const;
+---
+<form class="card" data-tool="traffic" novalidate>
+  <div class="form-grid">
+    {fields.map(([k, l, v, max, step]) => <div class="field"><label for={`t-${k}`}>{l}</label><input id={`t-${k}`} name={k} type="number" min="0" max={max} step={step} value={v} inputmode="decimal" /></div>)}
+  </div>
+  <p class="small muted" style="margin-top:10px">规划假设（非实测）：AI 文本约 {A.chatGBPerHour}GB/小时、1080p 视频约 {A.videoGBPerHour}GB/小时、图片约 {A.imageMB}MB/张、每台设备后台约 {A.deviceBackgroundGB}GB/月，再乘 {A.safety} 安全系数。</p>
+</form>
+<div data-t-out style="margin-top:16px" aria-live="polite"></div>
+<script>
+  import { loadKB, $, $$, esc } from '../../scripts/kb';
+  import { estimateMonthlyTraffic } from '../../lib/calculators';
+  import type { ChatRoot } from '../../scripts/chat';
+  const form = $<HTMLFormElement>('[data-tool="traffic"]')!;
+  const out = $('[data-t-out]')!;
+  let last = 0;
+  async function run() {
+    const v: Record<string, number> = {};
+    for (const i of $$<HTMLInputElement>('input', form)) v[i.name] = Math.max(0, Math.min(Number(i.max) || 1e6, Number(i.value) || 0));
+    const r = estimateMonthlyTraffic(v as never);
+    last = r.gb;
+    const kb = await loadKB();
+    const fits = kb.brands.map((b) => {
+      const p = (kb.plans[b.id] || []).filter((x) => x.trafficType === 'monthly' && x.trafficGB && x.trafficGB >= r.gb && x.prices.monthly && !x.prices.monthly.from).sort((a, z) => a.prices.monthly!.value - z.prices.monthly!.value)[0];
+      return p ? { b, p } : null;
+    }).filter(Boolean) as { b: { id: string; name: string }; p: { name: string; trafficText: string; prices: { monthly?: { value: number } | null } } }[];
+    fits.sort((a, z) => a.p.prices.monthly!.value - z.p.prices.monthly!.value);
+    out.innerHTML = `<div class="bento"><div class="card w-6"><div class="small muted">估算每月流量（含安全系数）</div><div class="price" style="font-size:42px">${r.gb}<small> GB/月</small></div><p class="small muted">建议选择 ${Math.ceil(r.gb * 1.0)}–${Math.ceil(r.gb * 1.6)} GB/月 的档位，并在第一个月用客户端统计核对实际用量。</p></div>
+      <div class="card w-6"><div class="table-wrap"><table style="min-width:0"><thead><tr><th>场景</th><th class="num">GB/月</th></tr></thead><tbody>${Object.entries(r.breakdown).map(([k, n]) => `<tr><td>${esc(k)}</td><td class="num">${n}</td></tr>`).join('')}</tbody></table></div></div></div>
+      <h3 style="margin-top:18px">各品牌满足该流量的最低月付档</h3>
+      ${fits.length ? `<div class="table-wrap"><table><thead><tr><th>品牌</th><th>套餐</th><th>流量</th><th class="num">月付</th></tr></thead><tbody>${fits.map((f) => `<tr><td><a href="/brands/${f.b.id}/">${esc(f.b.name)}</a></td><td>${esc(f.p.name)}</td><td>${esc(f.p.trafficText)}</td><td class="num">¥${f.p.prices.monthly!.value}</td></tr>`).join('')}</tbody></table></div>` : '<p class="notice warn">没有月付档覆盖该流量，可考虑定制或一次性包。</p>'}
+      <p class="small muted">标价未含优惠，以结算页为准。下一步：<a href="/ai/recommend/">带入 AI 推荐助手</a>。</p>`;
+  }
+  form.addEventListener('input', run);
+  run();
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ prefix: `[流量估算] 当前表单估算约 ${last}GB/月（规划假设）。` });
+</script>

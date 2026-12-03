@@ -1,0 +1,46 @@
+---
+import BrandSelect from './BrandSelect.astro';
+---
+<div class="card" data-tool="calc">
+  <div class="form-grid">
+    <BrandSelect id="c-brand" />
+    <div class="field"><label for="c-plan">套餐</label><select id="c-plan"></select></div>
+    <div class="field"><label for="c-months">计划使用时长（月）</label><input id="c-months" type="number" min="1" max="60" value="12" inputmode="numeric" /></div>
+    <div class="field"><label for="c-coupon">优惠码</label><select id="c-coupon"><option value="0">不使用</option><option value="1">使用（仅折扣已确认时计算）</option></select></div>
+  </div>
+  <div data-c-out style="margin-top:16px" aria-live="polite"></div>
+</div>
+<script>
+  import { loadKB, $, esc, qs } from '../../scripts/kb';
+  import { CYCLE_LABELS, CYCLE_MONTHS, type Cycle } from '../../lib/types';
+  import { round2, cheapestCycleFor } from '../../lib/calculators';
+  const bs = $<HTMLSelectElement>('#c-brand')!, ps = $<HTMLSelectElement>('#c-plan')!, ms = $<HTMLInputElement>('#c-months')!, cs = $<HTMLSelectElement>('#c-coupon')!;
+  const out = $('[data-c-out]')!;
+  const q = qs('brand'); if (q) bs.value = q;
+  async function fillPlans() {
+    const kb = await loadKB();
+    ps.innerHTML = (kb.plans[bs.value] || []).map((p) => `<option value="${esc(p.id)}">${esc(p.name)}（${esc(p.trafficText)}）</option>`).join('');
+    calc();
+  }
+  async function calc() {
+    const kb = await loadKB();
+    const p = (kb.plans[bs.value] || []).find((x) => x.id === ps.value);
+    if (!p) return;
+    const months = Math.max(1, Math.min(60, Math.round(Number(ms.value) || 1)));
+    const c = kb.coupons[bs.value];
+    const rate = cs.value === '1' && c?.discountRate ? c.discountRate : null;
+    const rows = (Object.keys(p.prices) as Cycle[]).filter((cy) => p.prices[cy]).map((cy) => {
+      const v = p.prices[cy]!;
+      if (cy === 'onetime') return `<tr><td>${CYCLE_LABELS[cy]}</td><td class="num">¥${v.value}</td><td class="num">—</td><td class="num">¥${v.value}（总量 ${esc(p.trafficText)}）</td>${rate ? `<td class="num">¥${round2(v.value * rate)}</td>` : ''}</tr>`;
+      const n = Math.ceil(months / CYCLE_MONTHS[cy as 'monthly']);
+      const total = round2(n * v.value);
+      return `<tr><td>${CYCLE_LABELS[cy]}</td><td class="num">¥${v.value}${v.from ? '起' : ''}</td><td class="num">¥${round2(v.value / CYCLE_MONTHS[cy as 'monthly'])}</td><td class="num">¥${total}（${n} 期）</td>${rate ? `<td class="num">¥${round2(total * rate)}</td>` : ''}</tr>`;
+    });
+    const best = cheapestCycleFor(p, months);
+    out.innerHTML = `<div class="table-wrap"><table><thead><tr><th>周期</th><th class="num">单期价格</th><th class="num">折合月成本</th><th class="num">${months} 个月总成本</th>${rate ? '<th class="num">折后总成本*</th>' : ''}</tr></thead><tbody>${rows.join('')}</tbody></table></div>
+      ${best ? `<p class="notice" style="margin-top:12px">使用 ${months} 个月时，单一周期最省的是 <strong>${CYCLE_LABELS[best.cycle]}</strong>，合计 ¥${best.total}。长周期需提前付清，若中途不再使用，退款以品牌规则为准。</p>` : ''}
+      <p class="small muted">${cs.value === '1' ? (rate ? `*按 ${esc(c!.discount)} 计算，适用套餐以结算为准。` : '*该品牌折扣比例未确认或无优惠码，不计算折后价。') : ''} 数据来源：本站资料库未折扣标价。</p>`;
+  }
+  bs.addEventListener('change', fillPlans); ps.addEventListener('change', calc); ms.addEventListener('input', calc); cs.addEventListener('change', calc);
+  fillPlans();
+</script>

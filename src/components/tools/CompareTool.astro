@@ -1,0 +1,59 @@
+---
+import { brands } from '../../lib/data';
+---
+<div class="card" data-tool="compare">
+  <p class="small muted" style="margin-top:0">选择 2–4 家品牌（也可以在任意品牌卡片点“＋对比”加入）：</p>
+  <div class="checks" data-cmp-boxes>
+    {brands.map((b) => <label><input type="checkbox" value={b.id} /> {b.name}</label>)}
+  </div>
+  <div class="actions" style="margin-top:12px"><button type="button" class="btn btn-ghost btn-sm" data-cmp-clear>清空</button></div>
+  <div data-cmp-out style="margin-top:16px" aria-live="polite"></div>
+</div>
+<script>
+  import { loadKB, $, $$, esc } from '../../scripts/kb';
+  import { store } from '../../scripts/store';
+  import { CLIENT_LABELS, STATUS_LABELS, type ClientKey } from '../../lib/types';
+  import type { ChatRoot } from '../../scripts/chat';
+  const boxes = $$<HTMLInputElement>('[data-cmp-boxes] input');
+  const out = $('[data-cmp-out]')!;
+  const fromUrl = new URLSearchParams(location.search).get('brands')?.split(',') ?? [];
+  const init = (fromUrl.length ? fromUrl : store.compare()).filter((id) => boxes.some((b) => b.value === id)).slice(0, 4);
+  boxes.forEach((b) => { b.checked = init.includes(b.value); });
+  const selected = () => boxes.filter((b) => b.checked).map((b) => b.value);
+  let lastKey = '';
+  async function render() {
+    const ids = selected().slice(0, 4);
+    store.setCompare(ids);
+    if (ids.length < 2) { out.innerHTML = '<p class="muted">请至少选择 2 家品牌。</p>'; return; }
+    const key = ids.join(',');
+    if (key !== lastKey) { store.pushCompareHistory(ids); lastKey = key; }
+    const kb = await loadKB();
+    const sel = ids.map((id) => kb.brands.find((b) => b.id === id)!);
+    const row = (label: string, f: (b: (typeof sel)[number]) => string) => `<tr><th scope="row">${label}</th>${sel.map((b) => `<td>${f(b)}</td>`).join('')}</tr>`;
+    const keys = Object.keys(CLIENT_LABELS) as ClientKey[];
+    out.innerHTML = `<div class="table-wrap"><table><thead><tr><th>项目</th>${sel.map((b) => `<th><a href="/brands/${b.id}/">${esc(b.name)}</a></th>`).join('')}</tr></thead><tbody>
+      ${row('编辑顺序', (b) => `第 ${b.order}${b.flagship ? '（第一编辑推荐）' : ''}`)}
+      ${row('定位', (b) => esc(b.positioning || '—'))}
+      ${row('最低月付', (b) => (b.minMonthly ? `¥${b.minMonthly.value}<br><span class="small muted">${esc(b.minMonthly.plan)} · ${esc(b.minMonthly.traffic)}</span>` : '未记录'))}
+      ${row('最低年付', (b) => (b.minYearly ? `¥${b.minYearly.value}（≈¥${b.minYearly.perMonth}/月）<br><span class="small muted">${esc(b.minYearly.plan)} · ${esc(b.minYearly.traffic)}</span>` : '未记录'))}
+      ${row('套餐数', (b) => String((kb.plans[b.id] || []).length))}
+      ${row('一次性包', (b) => ((kb.plans[b.id] || []).filter((p) => p.prices.onetime).map((p) => `${esc(p.trafficText)} ¥${p.prices.onetime!.value}`).join('<br>') || '—'))}
+      ${row('线路说法', (b) => esc(b.line || '未确认'))}
+      ${row('地区说法', (b) => esc((b.regions || '未确认').slice(0, 60)))}
+      ${keys.map((k) => row(CLIENT_LABELS[k], (b) => STATUS_LABELS[b.clients[k].status])).join('')}
+      ${row('优惠码', (b) => (kb.coupons[b.id] ? `<button type="button" class="coupon" data-copy="${esc(kb.coupons[b.id].code)}">${esc(kb.coupons[b.id].code)}</button><br><span class="small muted">${esc(kb.coupons[b.id].discount)}</span>` : '—'))}
+      ${row('第三方记录', (b) => (b.tests[0] ? `<span class="small">${esc(b.tests[0].slice(0, 90))}…</span>` : '暂无'))}
+      ${row('资料完整度', (b) => `${Math.round(((b as { completeness?: number }).completeness ?? 0) * 100)}%`)}
+      ${row('入口', (b) => `<a class="btn btn-sm btn-sponsored" href="${esc(kb.links[b.id].url)}" rel="sponsored nofollow noopener noreferrer" target="_blank"${kb.links[b.id].warning ? ` title="⚠ ${esc(kb.links[b.id].warning ?? '')}"` : ''}>注册 · 推广${kb.links[b.id].warning ? ' ⚠ 待核实' : ''}</a>`)}
+    </tbody></table></div>
+    <p class="small muted">对比只呈现资料差异，不评判网络质量；价格为未折扣历史标价（核实 ${esc(sel[0].verifiedAt || '')}）。分享链接：<code>/compare/?brands=${esc(key)}</code></p>`;
+  }
+  boxes.forEach((b) => b.addEventListener('change', () => {
+    if (b.checked && selected().length > 4) { b.checked = false; alert('最多同时对比 4 家品牌'); return; }
+    render();
+  }));
+  $('[data-cmp-clear]')!.addEventListener('click', () => { boxes.forEach((b) => (b.checked = false)); render(); });
+  render();
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ brandIds: selected().slice(0, 4) });
+</script>

@@ -1,0 +1,13 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import CompareTool from '../../components/tools/CompareTool.astro';
+import { brands } from '../../lib/data';
+---
+<ToolPage title="机场品牌对比中心 - 2至4家机场并排比较" description="机场品牌对比中心：任选2–4家机场并排比较价格、套餐、一次性包、线路说法、客户端资料与优惠码，附20家品牌基础对照表，可生成分享链接；只对比资料，不评判网络质量。" h1="机场品牌对比中心" summary="选择 2–4 家品牌生成对比表，或浏览下方 20家基础对照；对比结果可通过链接分享，比较记录保存在你的工作台。" crumbs={[{ name: '品牌对比', href: '/compare/' }]} toolId="compare">
+  <CompareTool />
+  <section class="section" slot="content"><h2>20家基础对照表</h2>
+    <div class="table-wrap"><table><thead><tr><th>品牌</th><th class="num">最低月付</th><th>月付流量</th><th class="num">最低年付</th><th>年付流量</th><th class="num">套餐数</th></tr></thead>
+      <tbody>{brands.map((b) => <tr><td><a href={`/brands/${b.id}/`}>{b.name}</a></td><td class="num">{b.minMonthly ? `¥${b.minMonthly.value}` : '—'}</td><td>{b.minMonthly?.traffic ?? '—'}</td><td class="num">{b.minYearly ? `¥${b.minYearly.value}` : '—'}</td><td>{b.minYearly?.traffic ?? '—'}</td><td class="num">{b.fields?.f11_plans?.value ? String(b.fields.f11_plans.value).replace(/\D/g, '') : '—'}</td></tr>)}</tbody></table></div>
+    <p class="small muted">想让 AI 解释差异？使用 <a href="/ai/compare/">AI 品牌对比</a>。</p>
+  </section>
+</ToolPage>

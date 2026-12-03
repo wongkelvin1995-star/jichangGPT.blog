@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import { TOOLS } from '../../lib/site';
+const KIND = { ai: 'AI 模型（需站长启用）', local: '本地运行', hybrid: '本地 + 可选 AI' } as const;
+---
+<Base title="机场实用工具 - 计算器、兼容查询与优惠码等16项" description="机场GPT 16项AI及实用工具：AI推荐、品牌问答、套餐分析、品牌对比、预算与流量顾问、客户端顾问、选购报告、多模型对话、提示词中心、全站搜索、优惠码与套餐计算器。" crumbs={[{ name: '实用工具', href: '/tools/' }]}>
+  <header class="hero"><h1>机场实用工具</h1><div class="summary-box">16 项工具各有独立输入、处理逻辑与输出。标注“本地运行”的工具完全在浏览器内计算，无需任何 AI API；“本地 + 可选 AI”的工具在站长启用模型后可获得 AI 解释。</div></header>
+  <div class="grid grid-4">{TOOLS.map((t) => <a class="card" href={t.path} style="color:inherit;display:block"><div style="font-size:28px">{t.icon}</div><h2 style="font-size:19px;margin:6px 0">{String(t.n).padStart(2, '0')} · {t.name}</h2><p class="small muted" style="margin:0 0 8px">{t.desc}</p><span class:list={['tag', t.kind === 'ai' ? 'ai' : t.kind === 'local' ? 'ok' : '']}>{KIND[t.kind]}</span></a>)}</div>
+</Base>

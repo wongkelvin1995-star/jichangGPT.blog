@@ -1,0 +1,28 @@
+---
+import type { Plan, Cycle, PlanKind } from '../../lib/types';
+import { CYCLE_LABELS, CYCLE_MONTHS } from '../../lib/types';
+interface Props { plans: Plan[]; caption?: string }
+const { plans, caption } = Astro.props;
+const cycles = (['monthly', 'quarterly', 'semiannual', 'yearly', 'biennial', 'triennial', 'onetime'] as Cycle[]).filter((c) => plans.some((p) => p.prices[c]));
+const cell = (p: Plan, c: Cycle) => { const v = p.prices[c]; return v ? `¥${v.value}${v.from ? '起' : ''}` : '—'; };
+const yearlyPm = (p: Plan) => { const v = p.prices.yearly; return v && !v.from ? `¥${Math.round((v.value / CYCLE_MONTHS.yearly) * 100) / 100}` : '—'; };
+const KIND: Record<PlanKind, string> = { cycle: '周期套餐', 'annual-mini': '年付小包', onetime: '不限时流量包', dedicated: '独享 / 定制' };
+---
+<div class="table-wrap">
+  <table>
+    {caption && <caption class="small muted" style="caption-side:bottom;padding:8px;text-align:left">{caption}</caption>}
+    <thead><tr><th scope="col">套餐</th><th scope="col">流量</th>{cycles.map((c) => <th scope="col" class="num">{CYCLE_LABELS[c]}</th>)}{cycles.includes('yearly') && <th scope="col" class="num">年付折月</th>}</tr></thead>
+    <tbody>
+      {plans.map((p) => (
+        <tr>
+          <th scope="row" style="font-weight:600">
+            {p.name}
+            {p.kind && p.kind !== 'cycle' && <span class="tag" style="margin-left:6px">{KIND[p.kind]}</span>}
+            {p.note && <div class="small muted" style="font-weight:400">{p.note}</div>}
+          </th>
+          <td>{p.trafficText}</td>{cycles.map((c) => <td class="num">{cell(p, c)}</td>)}{cycles.includes('yearly') && <td class="num">{yearlyPm(p)}</td>}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

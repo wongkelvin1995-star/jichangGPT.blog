@@ -1,0 +1,20 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+const faq = [
+  { q: '机场 GPT 的多模型对话用的是哪些模型？', a: '服务端预留了 OpenAI、Anthropic Claude、Google Gemini、DeepSeek 的官方 API 接入。只有站长在服务端配置了密钥与模型名称的服务才会显示为可用；其余显示“未启用”，无法切换。' },
+  { q: '没有启用任何模型时还能用吗？', a: '可以。默认的“本地资料查询”模式在浏览器内检索 20家品牌结构化资料与 FAQ，不调用大模型，也不会冒充 GPT 或 Claude。' },
+  { q: '对话记录保存在哪里？', a: '只保存在你的浏览器 localStorage，不上传、不公开、不被搜索引擎收录，可在个人工作台一键清除。使用 AI 模型模式时，当前问题会发送给你选择的服务商以生成回答。' },
+];
+---
+<ToolPage title="AI多模型对话 - 机场GPT聊天与本地资料查询" description="机场GPT多模型对话：可配置接入OpenAI、Claude、Gemini、DeepSeek官方API，回答基于20家机场品牌知识库并经过价格与链接校验；未配置API时自动使用本地资料查询模式。" h1="AI 多模型对话" summary="一个对话窗口同时支持本地资料查询与多模型 AI 回答；AI 回答基于本站知识库检索结果，价格、优惠码与链接会与白名单数据校验。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: 'AI对话', href: '/ai/chat/' }]} faq={faq} toolId="chat">
+  <ChatPanel task="chat" sidebar autoq chips={['灵动云有哪些套餐？', '预算 25 元每月 150GB 推荐', '飞猫云和FLYV对比', 'iOS 能用哪些品牌的客户端？', 'ChatGPT 需要什么网络条件？']} />
+  <section class="section prose" slot="content">
+    <h2>两种运行模式</h2>
+    <div class="table-wrap"><table><thead><tr><th>模式</th><th>何时可用</th><th>能做什么</th></tr></thead><tbody>
+      <tr><td>📚 本地资料查询</td><td>始终可用，无需 API</td><td>品牌搜索、套餐查询、预算推荐、品牌对比、客户端查询、FAQ 检索</td></tr>
+      <tr><td>🤖 AI 模型模式</td><td>站长在服务端配置官方 API 后</td><td>多轮对话、品牌问答、套餐分析、推荐解释、选购报告、流式回答</td></tr>
+    </tbody></table></div>
+    <p>AI 模型模式有每分钟请求限制与每日额度，用完后会提示切换本地模式。详见 <a href="/ai-policy/">AI 服务说明</a> 与 <a href="/knowledge/">知识库介绍</a>。</p>
+  </section>
+</ToolPage>

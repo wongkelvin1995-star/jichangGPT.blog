@@ -1,0 +1,6806 @@
+{
+  "_note": "400 条候选关键词；bing 字段待接入 Bing Webmaster 数据后填写，当前为空，不代表已有排名。",
+  "total": 400,
+  "keywords": [
+    {
+      "no": 1,
+      "keyword": "机场GPT",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 2,
+      "keyword": "机场GPT首页",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 3,
+      "keyword": "GPT机场",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 4,
+      "keyword": "GPT机场推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 5,
+      "keyword": "AI机场",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 6,
+      "keyword": "AI机场推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 7,
+      "keyword": "人工智能机场推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 8,
+      "keyword": "机场AI助手",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 9,
+      "keyword": "AI智能机场推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 10,
+      "keyword": "机场GPT推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 11,
+      "keyword": "AI机场2027",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 12,
+      "keyword": "AI机场推荐2027",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 13,
+      "keyword": "2027AI机场推荐",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 14,
+      "keyword": "GPT机场2027",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 15,
+      "keyword": "GPT机场大全",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 16,
+      "keyword": "AI机场指南",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 17,
+      "keyword": "AI机场导航",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 18,
+      "keyword": "AI机场选购",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 19,
+      "keyword": "AI机场工具",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 20,
+      "keyword": "AI机场推荐平台",
+      "group": "核心词",
+      "priority": "SSS",
+      "intent": "导航/商业调查",
+      "targetUrl": "/",
+      "content": "首页：AI 推荐入口、20家品牌资料与工具矩阵",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 21,
+      "keyword": "AI推荐机场",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 22,
+      "keyword": "AI机场智能推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 23,
+      "keyword": "AI机场怎么选",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 24,
+      "keyword": "AI机场选择工具",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 25,
+      "keyword": "AI机场匹配",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 26,
+      "keyword": "AI机场选购助手",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 27,
+      "keyword": "AI机场顾问",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 28,
+      "keyword": "机场智能匹配助手",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 29,
+      "keyword": "AI机场需求分析",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 30,
+      "keyword": "AI机场购买指南",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 31,
+      "keyword": "AI机场预算推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 32,
+      "keyword": "AI机场套餐推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 33,
+      "keyword": "AI机场流量推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 34,
+      "keyword": "按客户端推荐机场",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 35,
+      "keyword": "AI机场多维度推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 36,
+      "keyword": "AI机场品牌推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 37,
+      "keyword": "AI机场个性化推荐",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 38,
+      "keyword": "AI机场选购分析",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 39,
+      "keyword": "智能机场选择",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 40,
+      "keyword": "智能机场选购",
+      "group": "AI智能选购",
+      "priority": "SSS",
+      "intent": "工具/商业调查",
+      "targetUrl": "/ai/recommend/",
+      "content": "AI 推荐工具：硬性过滤 + 加权评分 + 可解释理由",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 41,
+      "keyword": "ChatGPT机场",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 42,
+      "keyword": "ChatGPT机场推荐",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 43,
+      "keyword": "ChatGPT机场推荐2027",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 44,
+      "keyword": "ChatGPT梯子",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 45,
+      "keyword": "ChatGPT网络需求",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 46,
+      "keyword": "ChatGPT网络服务选择",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 47,
+      "keyword": "ChatGPT机场套餐",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 48,
+      "keyword": "ChatGPT连接条件",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 49,
+      "keyword": "ChatGPT网络知识",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 50,
+      "keyword": "ChatGPT使用注意事项",
+      "group": "ChatGPT相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "ChatGPT 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 51,
+      "keyword": "Claude机场",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 52,
+      "keyword": "Claude机场推荐",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 53,
+      "keyword": "Claude机场推荐2027",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 54,
+      "keyword": "Claude梯子",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 55,
+      "keyword": "Claude网络需求",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 56,
+      "keyword": "Claude网络服务选择",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 57,
+      "keyword": "Claude机场套餐",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 58,
+      "keyword": "Claude连接条件",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 59,
+      "keyword": "Claude网络知识",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 60,
+      "keyword": "Claude使用注意事项",
+      "group": "Claude相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "Claude 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 61,
+      "keyword": "Gemini机场",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 62,
+      "keyword": "Gemini机场推荐",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 63,
+      "keyword": "Gemini机场推荐2027",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 64,
+      "keyword": "Gemini梯子",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 65,
+      "keyword": "Gemini网络需求",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 66,
+      "keyword": "Gemini网络服务选择",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 67,
+      "keyword": "Gemini机场套餐",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 68,
+      "keyword": "Gemini连接条件",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 69,
+      "keyword": "Gemini网络知识",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 70,
+      "keyword": "Gemini使用注意事项",
+      "group": "Gemini相关",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/gemini/",
+      "content": "Gemini 平台页：网络条件、账号与地区政策提示（不承诺可用）",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 71,
+      "keyword": "DeepSeek机场",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/deepseek/",
+      "content": "deepseek 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 72,
+      "keyword": "DeepSeek机场推荐",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/deepseek/",
+      "content": "deepseek 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 73,
+      "keyword": "Grok机场",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/grok/",
+      "content": "grok 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 74,
+      "keyword": "Grok机场推荐",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/grok/",
+      "content": "grok 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 75,
+      "keyword": "Perplexity机场",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/perplexity/",
+      "content": "perplexity 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 76,
+      "keyword": "Perplexity网络需求",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/perplexity/",
+      "content": "perplexity 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 77,
+      "keyword": "Midjourney机场",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/midjourney/",
+      "content": "midjourney 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 78,
+      "keyword": "Midjourney网络需求",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/midjourney/",
+      "content": "midjourney 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 79,
+      "keyword": "Copilot网络需求",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/copilot/",
+      "content": "copilot 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 80,
+      "keyword": "GitHub Copilot网络需求",
+      "group": "其他AI平台",
+      "priority": "SS",
+      "intent": "信息",
+      "targetUrl": "/ai-platforms/github-copilot/",
+      "content": "github-copilot 平台页：使用场景与网络需求说明",
+      "brand": null,
+      "note": "不得宣称任何机场可解锁该平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 81,
+      "keyword": "AI机场价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 82,
+      "keyword": "AI机场套餐",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 83,
+      "keyword": "AI机场套餐价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 84,
+      "keyword": "AI机场价格对比",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 85,
+      "keyword": "GPT机场价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 86,
+      "keyword": "GPT机场套餐",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 87,
+      "keyword": "AI机场月付",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/monthly/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 88,
+      "keyword": "AI机场年付",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/yearly/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 89,
+      "keyword": "AI机场流量",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 90,
+      "keyword": "AI机场流量套餐",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 91,
+      "keyword": "AI机场收费标准",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 92,
+      "keyword": "AI机场月均成本",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 93,
+      "keyword": "AI机场套餐比较",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 94,
+      "keyword": "便宜AI机场",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 95,
+      "keyword": "高性价比AI机场",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 96,
+      "keyword": "AI办公套餐价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 97,
+      "keyword": "AI编程套餐价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 98,
+      "keyword": "AI创作流量需求",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 99,
+      "keyword": "AI机场预算",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 100,
+      "keyword": "AI机场购买价格",
+      "group": "价格及套餐",
+      "priority": "S",
+      "intent": "商业调查",
+      "targetUrl": "/pricing/",
+      "content": "价格中心：152 个资料库套餐档位，按周期/月均/每GB对比",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 101,
+      "keyword": "AI机场分析工具",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/pricing-analysis/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 102,
+      "keyword": "AI机场对比工具",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/compare/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 103,
+      "keyword": "AI机场查询工具",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/tools/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 104,
+      "keyword": "AI机场搜索工具",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/knowledge/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 105,
+      "keyword": "AI机场价格计算器",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/tools/calculator/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 106,
+      "keyword": "AI机场预算计算器",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/budget-advisor/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 107,
+      "keyword": "AI机场流量计算器",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/traffic-advisor/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 108,
+      "keyword": "AI机场套餐分析",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/pricing-analysis/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 109,
+      "keyword": "AI机场品牌比较",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/compare/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 110,
+      "keyword": "AI机场需求匹配工具",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/recommend/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 111,
+      "keyword": "AI机场选购报告",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/reports/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 112,
+      "keyword": "AI机场智能问答",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 113,
+      "keyword": "AI机场知识助手",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/brand-assistant/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 114,
+      "keyword": "AI机场客户端查询",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/clients/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 115,
+      "keyword": "AI网络知识助手",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/network-assistant/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 116,
+      "keyword": "AI品牌问答",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/brand-assistant/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 117,
+      "keyword": "AI套餐分析师",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/pricing-analysis/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 118,
+      "keyword": "AI预算顾问",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/budget-advisor/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 119,
+      "keyword": "AI流量顾问",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/traffic-advisor/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 120,
+      "keyword": "AI客户端顾问",
+      "group": "AI工具",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/client-advisor/",
+      "content": "对应工具页（本地模式可用，AI 模式需站长配置 API）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 121,
+      "keyword": "机场GPT问答",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 122,
+      "keyword": "机场GPT聊天",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 123,
+      "keyword": "机场GPT助手",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 124,
+      "keyword": "机场智能问答",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 125,
+      "keyword": "机场AI知识库",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 126,
+      "keyword": "AI机场资料库",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 127,
+      "keyword": "AI机场品牌百科",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 128,
+      "keyword": "机场品牌知识问答",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 129,
+      "keyword": "AI网络问答",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 130,
+      "keyword": "AI网络助手",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 131,
+      "keyword": "AI机场对话助手",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 132,
+      "keyword": "机场资料智能搜索",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 133,
+      "keyword": "机场套餐智能查询",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 134,
+      "keyword": "多模型AI对话",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 135,
+      "keyword": "GPT品牌问答",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 136,
+      "keyword": "AI机场知识中心",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 137,
+      "keyword": "机场GPT知识库",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 138,
+      "keyword": "AI网络资料中心",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 139,
+      "keyword": "AI机场信息查询",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "信息",
+      "targetUrl": "/knowledge/",
+      "content": "知识库：40 字段品牌资料与来源说明",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 140,
+      "keyword": "AI机场研究助手",
+      "group": "AI对话与知识库",
+      "priority": "S",
+      "intent": "工具",
+      "targetUrl": "/ai/chat/",
+      "content": "AI 对话：本地资料查询 + 多模型（需配置）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 141,
+      "keyword": "AI办公网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 142,
+      "keyword": "AI办公机场",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 143,
+      "keyword": "AI办公机场推荐",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 144,
+      "keyword": "AI编程网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-coding/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 145,
+      "keyword": "AI编程机场",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-coding/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 146,
+      "keyword": "AI创作网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-creation/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 147,
+      "keyword": "AI绘图网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-creation/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 148,
+      "keyword": "AI写作网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-creation/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 149,
+      "keyword": "AI学习网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 150,
+      "keyword": "AI研究网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 151,
+      "keyword": "AI文档处理网络",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 152,
+      "keyword": "AI多设备办公",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/multi-device/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 153,
+      "keyword": "AI工作流网络需求",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 154,
+      "keyword": "AI应用流量需求",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 155,
+      "keyword": "AI工具网络要求",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 156,
+      "keyword": "AI应用网络稳定性",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 157,
+      "keyword": "AI使用网络预算",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 158,
+      "keyword": "AI平台连接问题",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 159,
+      "keyword": "AI网络服务选购",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 160,
+      "keyword": "AI使用场景指南",
+      "group": "AI使用场景",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/ai-work/",
+      "content": "场景专题指南",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 161,
+      "keyword": "AI提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 162,
+      "keyword": "AI提示词大全",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 163,
+      "keyword": "GPT提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 164,
+      "keyword": "Claude提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 165,
+      "keyword": "Gemini提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 166,
+      "keyword": "AI办公提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 167,
+      "keyword": "AI编程提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 168,
+      "keyword": "AI写作提示词",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 169,
+      "keyword": "AI提示词模板",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/prompts/",
+      "content": "提示词中心：8 类 × 10 条，可复制与收藏",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 170,
+      "keyword": "AI工具使用指南",
+      "group": "提示词及知识工具",
+      "priority": "A+",
+      "intent": "信息/工具",
+      "targetUrl": "/ai-platforms/",
+      "content": "AI 平台索引页",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 171,
+      "keyword": "AI工具机场推荐",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-airport/",
+      "content": "AI 工具机场推荐：四项条件清单 + 各品牌 AI 相关资料对照",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 172,
+      "keyword": "用AI用什么机场",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-airport/",
+      "content": "AI 工具机场推荐：四项条件清单 + 各品牌 AI 相关资料对照",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 173,
+      "keyword": "ChatGPT用什么机场",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/chatgpt/",
+      "content": "AI 工具机场推荐：四项条件清单 + 各品牌 AI 相关资料对照",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 174,
+      "keyword": "Claude用什么机场",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/claude/",
+      "content": "AI 工具机场推荐：四项条件清单 + 各品牌 AI 相关资料对照",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 175,
+      "keyword": "使用AI需要什么条件",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-airport/",
+      "content": "AI 工具机场推荐：四项条件清单 + 各品牌 AI 相关资料对照",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 176,
+      "keyword": "AI浏览器机场",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/ai-browser/",
+      "content": "AI 浏览器知识页：网络、流量、账号与隐私条件",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 177,
+      "keyword": "AI浏览器用什么机场",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/ai-browser/",
+      "content": "AI 浏览器知识页：网络、流量、账号与隐私条件",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 178,
+      "keyword": "AI浏览器网络需求",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/ai-browser/",
+      "content": "AI 浏览器知识页：网络、流量、账号与隐私条件",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 179,
+      "keyword": "ChatGPT Atlas网络",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/ai-browser/",
+      "content": "AI 浏览器知识页：网络、流量、账号与隐私条件",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 180,
+      "keyword": "Comet浏览器网络需求",
+      "group": "AI工具机场选择",
+      "priority": "SSS",
+      "intent": "商业调查/信息",
+      "targetUrl": "/ai-platforms/ai-browser/",
+      "content": "AI 浏览器知识页：网络、流量、账号与隐私条件",
+      "brand": null,
+      "note": "不得宣称任何机场解锁或保证可用 AI 平台",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 181,
+      "keyword": "AI机场稳定性",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/methodology/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 182,
+      "keyword": "AI机场客户端",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/clients/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 183,
+      "keyword": "AI机场兼容性",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/compatibility/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 184,
+      "keyword": "AI机场订阅",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/compatibility/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 185,
+      "keyword": "AI机场线路",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/methodology/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 186,
+      "keyword": "AI机场隐私风险",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/security/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 187,
+      "keyword": "AI机场使用限制",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/compatibility/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 188,
+      "keyword": "AI机场连接条件",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/compatibility/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 189,
+      "keyword": "AI API密钥安全",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/guides/security/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 190,
+      "keyword": "AI客户端选择",
+      "group": "网络安全与兼容性",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/clients/",
+      "content": "兼容性/安全/方法说明页（不提供测速结论）",
+      "brand": null,
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 191,
+      "keyword": "机场节点实测",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 192,
+      "keyword": "机场晚高峰测速",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 193,
+      "keyword": "机场延迟测试",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 194,
+      "keyword": "机场节点延迟",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 195,
+      "keyword": "机场响应率",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 196,
+      "keyword": "机场时段测速",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 197,
+      "keyword": "机场凌晨测速",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 198,
+      "keyword": "机场高峰期表现",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 199,
+      "keyword": "机场测速怎么看",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/articles/node-test-timeslots/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 200,
+      "keyword": "机场节点超时",
+      "group": "节点测速",
+      "priority": "A+",
+      "intent": "信息",
+      "targetUrl": "/speedtest/",
+      "content": "时段测速页：站长提供的 7 个时段节点延迟实测（非排名、非下载速度）",
+      "brand": null,
+      "note": "不得把时段实测写成排名或解锁结论",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 201,
+      "keyword": "灵动云机场",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "导航",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌资料页",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 202,
+      "keyword": "灵动云AI使用指南",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-lingdongyun/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 203,
+      "keyword": "灵动云ChatGPT使用条件",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "信息",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "lingdongyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 204,
+      "keyword": "灵动云Claude使用条件",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "信息",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "lingdongyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 205,
+      "keyword": "灵动云Gemini使用条件",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "信息",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "lingdongyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 206,
+      "keyword": "灵动云AI办公套餐",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "商业调查",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 207,
+      "keyword": "灵动云套餐分析",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "商业调查",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 208,
+      "keyword": "灵动云客户端兼容性",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "信息",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 209,
+      "keyword": "灵动云价格及优惠码",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "交易",
+      "targetUrl": "/brands/lingdongyun/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 210,
+      "keyword": "灵动云选购指南",
+      "group": "品牌：灵动云",
+      "priority": "A",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-lingdongyun/",
+      "content": "品牌选购解读文章",
+      "brand": "lingdongyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 211,
+      "keyword": "暮光加速机场",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌资料页",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 212,
+      "keyword": "暮光加速AI使用指南",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-twilight/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 213,
+      "keyword": "暮光加速ChatGPT使用条件",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "twilight",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 214,
+      "keyword": "暮光加速Claude使用条件",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "twilight",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 215,
+      "keyword": "暮光加速Gemini使用条件",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "twilight",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 216,
+      "keyword": "暮光加速AI办公套餐",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 217,
+      "keyword": "暮光加速套餐分析",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 218,
+      "keyword": "暮光加速客户端兼容性",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 219,
+      "keyword": "暮光加速价格及优惠码",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/twilight/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 220,
+      "keyword": "暮光加速选购指南",
+      "group": "品牌：暮光加速",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-twilight/",
+      "content": "品牌选购解读文章",
+      "brand": "twilight",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 221,
+      "keyword": "微风网络机场",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌资料页",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 222,
+      "keyword": "微风网络AI使用指南",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-breezenet/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 223,
+      "keyword": "微风网络ChatGPT使用条件",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "breezenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 224,
+      "keyword": "微风网络Claude使用条件",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "breezenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 225,
+      "keyword": "微风网络Gemini使用条件",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "breezenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 226,
+      "keyword": "微风网络AI办公套餐",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 227,
+      "keyword": "微风网络套餐分析",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 228,
+      "keyword": "微风网络客户端兼容性",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 229,
+      "keyword": "微风网络价格及优惠码",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/breezenet/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 230,
+      "keyword": "微风网络选购指南",
+      "group": "品牌：微风网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-breezenet/",
+      "content": "品牌选购解读文章",
+      "brand": "breezenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 231,
+      "keyword": "飞猫云机场",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌资料页",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 232,
+      "keyword": "飞猫云AI使用指南",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-flycat/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 233,
+      "keyword": "飞猫云ChatGPT使用条件",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "flycat",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 234,
+      "keyword": "飞猫云Claude使用条件",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "flycat",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 235,
+      "keyword": "飞猫云Gemini使用条件",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "flycat",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 236,
+      "keyword": "飞猫云AI办公套餐",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 237,
+      "keyword": "飞猫云套餐分析",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 238,
+      "keyword": "飞猫云客户端兼容性",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 239,
+      "keyword": "飞猫云价格及优惠码",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/flycat/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 240,
+      "keyword": "飞猫云选购指南",
+      "group": "品牌：飞猫云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-flycat/",
+      "content": "品牌选购解读文章",
+      "brand": "flycat",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 241,
+      "keyword": "大佬云机场",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌资料页",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 242,
+      "keyword": "大佬云AI使用指南",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-dalaoyun/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 243,
+      "keyword": "大佬云ChatGPT使用条件",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "dalaoyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 244,
+      "keyword": "大佬云Claude使用条件",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "dalaoyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 245,
+      "keyword": "大佬云Gemini使用条件",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "dalaoyun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 246,
+      "keyword": "大佬云AI办公套餐",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 247,
+      "keyword": "大佬云套餐分析",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 248,
+      "keyword": "大佬云客户端兼容性",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 249,
+      "keyword": "大佬云价格及优惠码",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/dalaoyun/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 250,
+      "keyword": "大佬云选购指南",
+      "group": "品牌：大佬云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-dalaoyun/",
+      "content": "品牌选购解读文章",
+      "brand": "dalaoyun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 251,
+      "keyword": "FLYV机场",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌资料页",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 252,
+      "keyword": "FLYVAI使用指南",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-flyv/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 253,
+      "keyword": "FLYVChatGPT使用条件",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "flyv",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 254,
+      "keyword": "FLYVClaude使用条件",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "flyv",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 255,
+      "keyword": "FLYVGemini使用条件",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "flyv",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 256,
+      "keyword": "FLYVAI办公套餐",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 257,
+      "keyword": "FLYV套餐分析",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 258,
+      "keyword": "FLYV客户端兼容性",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 259,
+      "keyword": "FLYV价格及优惠码",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/flyv/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 260,
+      "keyword": "FLYV选购指南",
+      "group": "品牌：FLYV",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-flyv/",
+      "content": "品牌选购解读文章",
+      "brand": "flyv",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 261,
+      "keyword": "浪网机场",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌资料页",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 262,
+      "keyword": "浪网AI使用指南",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-wavenet/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 263,
+      "keyword": "浪网ChatGPT使用条件",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "wavenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 264,
+      "keyword": "浪网Claude使用条件",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "wavenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 265,
+      "keyword": "浪网Gemini使用条件",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "wavenet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 266,
+      "keyword": "浪网AI办公套餐",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 267,
+      "keyword": "浪网套餐分析",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 268,
+      "keyword": "浪网客户端兼容性",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 269,
+      "keyword": "浪网价格及优惠码",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/wavenet/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 270,
+      "keyword": "浪网选购指南",
+      "group": "品牌：浪网",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-wavenet/",
+      "content": "品牌选购解读文章",
+      "brand": "wavenet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 271,
+      "keyword": "隐形人机场",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌资料页",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 272,
+      "keyword": "隐形人AI使用指南",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-invisible/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 273,
+      "keyword": "隐形人ChatGPT使用条件",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "invisible",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 274,
+      "keyword": "隐形人Claude使用条件",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "invisible",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 275,
+      "keyword": "隐形人Gemini使用条件",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "invisible",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 276,
+      "keyword": "隐形人AI办公套餐",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 277,
+      "keyword": "隐形人套餐分析",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 278,
+      "keyword": "隐形人客户端兼容性",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 279,
+      "keyword": "隐形人价格及优惠码",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/invisible/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 280,
+      "keyword": "隐形人选购指南",
+      "group": "品牌：隐形人",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-invisible/",
+      "content": "品牌选购解读文章",
+      "brand": "invisible",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 281,
+      "keyword": "梯子云机场",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌资料页",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 282,
+      "keyword": "梯子云AI使用指南",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-laddercloud/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 283,
+      "keyword": "梯子云ChatGPT使用条件",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "laddercloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 284,
+      "keyword": "梯子云Claude使用条件",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "laddercloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 285,
+      "keyword": "梯子云Gemini使用条件",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "laddercloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 286,
+      "keyword": "梯子云AI办公套餐",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 287,
+      "keyword": "梯子云套餐分析",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 288,
+      "keyword": "梯子云客户端兼容性",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 289,
+      "keyword": "梯子云价格及优惠码",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/laddercloud/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 290,
+      "keyword": "梯子云选购指南",
+      "group": "品牌：梯子云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-laddercloud/",
+      "content": "品牌选购解读文章",
+      "brand": "laddercloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 291,
+      "keyword": "无忧连接机场",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌资料页",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 292,
+      "keyword": "无忧连接AI使用指南",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-worryfree/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 293,
+      "keyword": "无忧连接ChatGPT使用条件",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "worryfree",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 294,
+      "keyword": "无忧连接Claude使用条件",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "worryfree",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 295,
+      "keyword": "无忧连接Gemini使用条件",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "worryfree",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 296,
+      "keyword": "无忧连接AI办公套餐",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 297,
+      "keyword": "无忧连接套餐分析",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 298,
+      "keyword": "无忧连接客户端兼容性",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 299,
+      "keyword": "无忧连接价格及优惠码",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/worryfree/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 300,
+      "keyword": "无忧连接选购指南",
+      "group": "品牌：无忧连接",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-worryfree/",
+      "content": "品牌选购解读文章",
+      "brand": "worryfree",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 301,
+      "keyword": "Firefly机场",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌资料页",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 302,
+      "keyword": "FireflyAI使用指南",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-firefly/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 303,
+      "keyword": "FireflyChatGPT使用条件",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "firefly",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 304,
+      "keyword": "FireflyClaude使用条件",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "firefly",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 305,
+      "keyword": "FireflyGemini使用条件",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "firefly",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 306,
+      "keyword": "FireflyAI办公套餐",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 307,
+      "keyword": "Firefly套餐分析",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 308,
+      "keyword": "Firefly客户端兼容性",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 309,
+      "keyword": "Firefly价格及优惠码",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/firefly/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 310,
+      "keyword": "Firefly选购指南",
+      "group": "品牌：Firefly",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-firefly/",
+      "content": "品牌选购解读文章",
+      "brand": "firefly",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 311,
+      "keyword": "全球云机场",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌资料页",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 312,
+      "keyword": "全球云AI使用指南",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-globalcloud/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 313,
+      "keyword": "全球云ChatGPT使用条件",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "globalcloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 314,
+      "keyword": "全球云Claude使用条件",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "globalcloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 315,
+      "keyword": "全球云Gemini使用条件",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "globalcloud",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 316,
+      "keyword": "全球云AI办公套餐",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 317,
+      "keyword": "全球云套餐分析",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 318,
+      "keyword": "全球云客户端兼容性",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 319,
+      "keyword": "全球云价格及优惠码",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/globalcloud/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 320,
+      "keyword": "全球云选购指南",
+      "group": "品牌：全球云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-globalcloud/",
+      "content": "品牌选购解读文章",
+      "brand": "globalcloud",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 321,
+      "keyword": "唯兔云机场",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌资料页",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 322,
+      "keyword": "唯兔云AI使用指南",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-v2yun/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 323,
+      "keyword": "唯兔云ChatGPT使用条件",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "v2yun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 324,
+      "keyword": "唯兔云Claude使用条件",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "v2yun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 325,
+      "keyword": "唯兔云Gemini使用条件",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "v2yun",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 326,
+      "keyword": "唯兔云AI办公套餐",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 327,
+      "keyword": "唯兔云套餐分析",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 328,
+      "keyword": "唯兔云客户端兼容性",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 329,
+      "keyword": "唯兔云价格及优惠码",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/v2yun/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 330,
+      "keyword": "唯兔云选购指南",
+      "group": "品牌：唯兔云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-v2yun/",
+      "content": "品牌选购解读文章",
+      "brand": "v2yun",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 331,
+      "keyword": "灵猫网络机场",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌资料页",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 332,
+      "keyword": "灵猫网络AI使用指南",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-civet/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 333,
+      "keyword": "灵猫网络ChatGPT使用条件",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "civet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 334,
+      "keyword": "灵猫网络Claude使用条件",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "civet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 335,
+      "keyword": "灵猫网络Gemini使用条件",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "civet",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 336,
+      "keyword": "灵猫网络AI办公套餐",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 337,
+      "keyword": "灵猫网络套餐分析",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 338,
+      "keyword": "灵猫网络客户端兼容性",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 339,
+      "keyword": "灵猫网络价格及优惠码",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/civet/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 340,
+      "keyword": "灵猫网络选购指南",
+      "group": "品牌：灵猫网络",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-civet/",
+      "content": "品牌选购解读文章",
+      "brand": "civet",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 341,
+      "keyword": "跨界云机场",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌资料页",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 342,
+      "keyword": "跨界云AI使用指南",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-kuajie/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 343,
+      "keyword": "跨界云ChatGPT使用条件",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "kuajie",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 344,
+      "keyword": "跨界云Claude使用条件",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "kuajie",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 345,
+      "keyword": "跨界云Gemini使用条件",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "kuajie",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 346,
+      "keyword": "跨界云AI办公套餐",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 347,
+      "keyword": "跨界云套餐分析",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 348,
+      "keyword": "跨界云客户端兼容性",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 349,
+      "keyword": "跨界云价格及优惠码",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/kuajie/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 350,
+      "keyword": "跨界云选购指南",
+      "group": "品牌：跨界云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-kuajie/",
+      "content": "品牌选购解读文章",
+      "brand": "kuajie",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 351,
+      "keyword": "闪跃机场",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌资料页",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 352,
+      "keyword": "闪跃AI使用指南",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-flashleap/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 353,
+      "keyword": "闪跃ChatGPT使用条件",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "flashleap",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 354,
+      "keyword": "闪跃Claude使用条件",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "flashleap",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 355,
+      "keyword": "闪跃Gemini使用条件",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "flashleap",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 356,
+      "keyword": "闪跃AI办公套餐",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 357,
+      "keyword": "闪跃套餐分析",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 358,
+      "keyword": "闪跃客户端兼容性",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 359,
+      "keyword": "闪跃价格及优惠码",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/flashleap/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 360,
+      "keyword": "闪跃选购指南",
+      "group": "品牌：闪跃",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-flashleap/",
+      "content": "品牌选购解读文章",
+      "brand": "flashleap",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 361,
+      "keyword": "Sogo云机场",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌资料页",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 362,
+      "keyword": "Sogo云AI使用指南",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-sogo/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 363,
+      "keyword": "Sogo云ChatGPT使用条件",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "sogo",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 364,
+      "keyword": "Sogo云Claude使用条件",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "sogo",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 365,
+      "keyword": "Sogo云Gemini使用条件",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "sogo",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 366,
+      "keyword": "Sogo云AI办公套餐",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 367,
+      "keyword": "Sogo云套餐分析",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 368,
+      "keyword": "Sogo云客户端兼容性",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 369,
+      "keyword": "Sogo云价格及优惠码",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/sogo/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 370,
+      "keyword": "Sogo云选购指南",
+      "group": "品牌：Sogo云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-sogo/",
+      "content": "品牌选购解读文章",
+      "brand": "sogo",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 371,
+      "keyword": "星岛梦机场",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌资料页",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 372,
+      "keyword": "星岛梦AI使用指南",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-stardream/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 373,
+      "keyword": "星岛梦ChatGPT使用条件",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "stardream",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 374,
+      "keyword": "星岛梦Claude使用条件",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "stardream",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 375,
+      "keyword": "星岛梦Gemini使用条件",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "stardream",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 376,
+      "keyword": "星岛梦AI办公套餐",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 377,
+      "keyword": "星岛梦套餐分析",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 378,
+      "keyword": "星岛梦客户端兼容性",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 379,
+      "keyword": "星岛梦价格及优惠码",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/stardream/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "stardream",
+      "note": "星岛梦为 9 折，不得写 8 折",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 380,
+      "keyword": "星岛梦选购指南",
+      "group": "品牌：星岛梦",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-stardream/",
+      "content": "品牌选购解读文章",
+      "brand": "stardream",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 381,
+      "keyword": "光速云机场",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌资料页",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 382,
+      "keyword": "光速云AI使用指南",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-lightspeed/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 383,
+      "keyword": "光速云ChatGPT使用条件",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "lightspeed",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 384,
+      "keyword": "光速云Claude使用条件",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "lightspeed",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 385,
+      "keyword": "光速云Gemini使用条件",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "lightspeed",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 386,
+      "keyword": "光速云AI办公套餐",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 387,
+      "keyword": "光速云套餐分析",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 388,
+      "keyword": "光速云客户端兼容性",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 389,
+      "keyword": "光速云价格及优惠码",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/lightspeed/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 390,
+      "keyword": "光速云选购指南",
+      "group": "品牌：光速云",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-lightspeed/",
+      "content": "品牌选购解读文章",
+      "brand": "lightspeed",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 391,
+      "keyword": "U1S1机场",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "导航",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌资料页",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 392,
+      "keyword": "U1S1AI使用指南",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/articles/brand-u1s1/",
+      "content": "品牌 AI 使用资料解读",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 393,
+      "keyword": "U1S1ChatGPT使用条件",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌页 + ChatGPT 平台页交叉说明",
+      "brand": "u1s1",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 394,
+      "keyword": "U1S1Claude使用条件",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌页 + Claude 平台页交叉说明",
+      "brand": "u1s1",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 395,
+      "keyword": "U1S1Gemini使用条件",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌页 + Gemini 平台页交叉说明",
+      "brand": "u1s1",
+      "note": "组合词：仅在有实质内容时使用；不得宣称解锁",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 396,
+      "keyword": "U1S1AI办公套餐",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌套餐表 + AI 办公流量估算",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 397,
+      "keyword": "U1S1套餐分析",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌套餐表（月均/每GB）",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 398,
+      "keyword": "U1S1客户端兼容性",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "信息",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌客户端提及情况（公开资料，非实测）",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 399,
+      "keyword": "U1S1价格及优惠码",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "交易",
+      "targetUrl": "/brands/u1s1/",
+      "content": "品牌价格与白名单优惠码",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    },
+    {
+      "no": 400,
+      "keyword": "U1S1选购指南",
+      "group": "品牌：U1S1",
+      "priority": "B",
+      "intent": "商业调查",
+      "targetUrl": "/articles/brand-u1s1/",
+      "content": "品牌选购解读文章",
+      "brand": "u1s1",
+      "note": "",
+      "bing": {
+        "impressions": null,
+        "clicks": null,
+        "avgPosition": null,
+        "lastChecked": null
+      }
+    }
+  ]
+}

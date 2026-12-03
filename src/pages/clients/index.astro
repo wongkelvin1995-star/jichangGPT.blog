@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { brands } from '../../lib/data';
+const groups = [
+  { k: 'windows', t: 'Windows', d: '多数品牌提供官方客户端或兼容 Clash Verge Rev、v2rayN 等桌面客户端；以品牌后台说明为准。' },
+  { k: 'macos', t: 'macOS', d: '常见为官方客户端或 Clash 类客户端；Apple Silicon 与 Intel 版本可能不同。' },
+  { k: 'android', t: 'Android', d: '常见为官方 App 或 v2rayNG 等兼容客户端；部分品牌只提供官方 App。' },
+  { k: 'ios', t: 'iOS', d: 'iOS 端常见为品牌指定的 App（如资料中提到的 Nextin）或 Shadowrocket 等第三方付费 App，获取方式以品牌官方说明为准。' },
+] as const;
+---
+<Base title="机场客户端中心 - 各平台客户端选择指南" description="AI机场客户端中心：Windows、macOS、Android、iOS四大平台客户端知识，以及20家机场在各平台的公开资料状态，帮助选择客户端并了解第三方订阅政策差异。" crumbs={[{ name: '客户端中心', href: '/clients/' }]}>
+  <header class="hero"><h1>机场客户端中心</h1><div class="summary-box">选机场前先确认你的设备是否有可用客户端。本页按平台汇总知识与各品牌资料状态；第三方订阅（Clash、Shadowrocket 等）政策各品牌差异大，必须以账户后台为准。</div>
+    <div class="actions"><a class="btn btn-primary" href="/compatibility/">兼容性矩阵</a><a class="btn" href="/ai/client-advisor/">AI 客户端顾问</a></div></header>
+  <div class="grid grid-2">
+    {groups.map((g) => { const list = brands.filter((b) => b.clients[g.k].status === 'mentioned'); return (
+      <section class="card"><h2 style="font-size:22px">{g.t}</h2><p class="muted small">{g.d}</p>
+        <p class="small"><strong>公开资料提及（{list.length}）：</strong>{list.map((b, i) => <>{i > 0 && '、'}<a href={`/brands/${b.id}/`}>{b.name}</a></>)}</p>
+        <p class="small muted">其余 {brands.length - list.length} 家资料不明确或未确认。</p></section>); })}
+  </div>
+  <section class="section prose"><h2>官网客户端与订阅链接（资料源公告）</h2>
+    <p>资料源收录了一份 2026-11-06 的公告：因网络攻击和节点安全事件，平台<strong>暂停提供第三方客户端订阅链接</strong>，推荐用户从官网下载官方客户端、登录账号后一键连接。公告同时说明：暂停订阅不代表停止运营；已购买且在有效期内的套餐不会因此失效；恢复时间未定。</p>
+    <p>目前 20家中，资料写明“不提供 / 不支持”第三方订阅的品牌，在兼容表中标为“资料称不支持”；写“不推荐”或“需询问客服”的标为“资料不明确”。具体以各品牌页“设备与客户端”一节和账户后台为准。</p>
+    <h2>选择客户端的注意事项</h2>
+    <ul><li>优先使用品牌官方客户端；客户端只从官网下载，网上出售的订阅链接或网盘分发的客户端均非官方渠道。</li><li>只从应用商店或官方渠道下载，不安装来路不明的安装包。</li><li>订阅链接等同账号凭据，不要发到群聊、论坛或任何 AI 工具中。</li><li>遵守当地法律法规与服务条款。</li></ul>
+  </section>
+</Base>

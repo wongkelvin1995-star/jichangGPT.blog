@@ -1,0 +1,11 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import PromptCenter from '../../components/tools/PromptCenter.astro';
+const faq = [
+  { q: '提示词中心需要 API 吗？', a: '不需要。复制、变量替换、搜索、收藏都在浏览器内完成；“在 AI 助手中使用”会把提示词预填到对话框，是否发送由你决定。' },
+  { q: '可以直接粘贴订阅链接让 AI 分析吗？', a: '不可以。订阅链接、账号密码、API Key 都不应发给任何 AI；本站接口也会拦截疑似订阅链接与密钥。' },
+];
+---
+<ToolPage title="AI提示词大全 - GPT、Claude、Gemini提示词模板" description="机场GPT AI提示词中心：80条原创提示词模板，覆盖AI办公、写作、学习、编程、资料分析、翻译、创意设计与网络知识选购，支持变量替换、一键复制、收藏与分类搜索。" h1="AI 提示词中心" summary="8 大类 80 条原创提示词模板，填入变量即可复制使用，也可一键带到本站 AI 助手；无需 API 也能完整使用。" crumbs={[{ name: 'AI提示词', href: '/prompts/' }]} faq={faq} toolId="prompts" app={false}>
+  <PromptCenter />
+</ToolPage>

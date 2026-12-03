@@ -1,0 +1,16 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import PricingTool from '../../../components/tools/PricingTool.astro';
+const faq = [
+  { q: '年付折合月成本怎么算？', a: '年付总价 ÷ 12。它表示平均每月成本，但年付需要一次付清，不等于可以按月支付。' },
+  { q: '每 GB 成本有什么用？', a: '把不同流量档位放到同一尺度比较：月成本 ÷ 每月流量。一次性包按总价 ÷ 总量计算，不能与月流量直接相加。' },
+  { q: '折后价一定能拿到吗？', a: '不一定。大佬云为 7 折，微风网络、唯兔云、Sogo云、星岛梦为 9 折，其余 15 家为 8 折，但具体适用套餐以结算为准。' },
+];
+---
+<ToolPage title="AI套餐分析师 - 机场套餐月均成本与每GB成本分析" description="AI套餐分析师：自动计算20家机场每个套餐的周期价格、年付折合月成本、每GB成本与已确认优惠码折后价，并可让AI用计算式解释不同档位与周期的取舍。" h1="AI 套餐分析师" summary="选择品牌即可看到全部套餐在各周期下的折合月成本与每 GB 成本；所有数字来自结构化数据并给出计算式。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '套餐分析', href: '/ai/pricing-analysis/' }]} faq={faq} toolId="pricing-analysis">
+  <PricingTool />
+  <section class="section"><h2>让 AI 解读这份套餐表</h2>
+    <ChatPanel task="pricing-analysis" persist={false} chips={['哪个档位每GB最便宜？', '年付比月付省多少？', '一次性包适合我吗？']} placeholder="例如：每月 150GB，选哪个周期最省？" />
+  </section>
+</ToolPage>

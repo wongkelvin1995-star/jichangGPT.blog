@@ -1,0 +1,28 @@
+{
+  "_note": "全站唯一 brandOrder 配置。固定 20 家（站长 2026-12-03 资料库 19 家 + 2026-12-03 单独提供的大佬云资料），顺序为编辑展示顺序，不是测速或市场排名。推广链接与优惠码为站长指定白名单，修改需同步 BRAND_LINK_AUDIT.md。大佬云于 2026-12-03 按站长要求重新收录。前 12 位顺序由站长 2026-12-03 指定：灵动云、暮光加速、微风网络、飞猫云、大佬云、FLYV、浪网、隐形人、梯子云、无忧连接、Firefly、全球云；其余按此前顺序。discountSource：md = 资料 MD 写明折扣；user-confirmed = 资料未写折扣，由站长 2026-12-03 确认（隐形人、梯子云、光速云 8 折）。",
+  "version": "2026-12-03",
+  "flagship": "lingdongyun",
+  "retired": [],
+  "brands": [
+    { "order": 1, "id": "lingdongyun", "mdId": "lingdong", "name": "灵动云", "nameEn": "LingDongYun", "aliases": ["灵动", "LingDong Cloud"], "link": "https://varnexa.lingdongaff.com/#/?code=kvkETGFJ", "coupon": "ld888", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 2, "id": "twilight", "mdId": "twilight", "name": "暮光加速", "nameEn": "Twilight", "aliases": ["暮光", "暮光网络"], "link": "https://varnexa.twilightaff.com/#/?code=8zm4oNsw", "coupon": "mm88", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 3, "id": "breezenet", "mdId": "breezenet", "name": "微风网络", "nameEn": "Breezenet", "aliases": ["微风"], "link": "https://edp01.breezenetaff.com/#/?code=x2GbcDWz", "coupon": "weifeng90", "discount": "9折", "discountRate": 0.9, "discountSource": "md" },
+    { "order": 4, "id": "flycat", "mdId": "flycat", "name": "飞猫云", "nameEn": "FlyCat Cloud", "aliases": ["飞猫", "FlyCat"], "link": "https://flycat1.flycatvipaff.cc/#/?code=N50J15HY", "coupon": "flycat888", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 5, "id": "dalaoyun", "mdId": "dalaoyun", "name": "大佬云", "nameEn": "DalaoYun", "aliases": ["大佬"], "link": "https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj", "coupon": "dly888", "discount": "7折", "discountRate": 0.7, "discountSource": "md" },
+    { "order": 6, "id": "flyv", "mdId": "flyv", "name": "FLYV", "nameEn": "FlyV", "aliases": ["飞V", "FlyV"], "link": "https://varnexa.flyvaff.com/#/?code=l8EXSlJz", "coupon": "fly20", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 7, "id": "wavenet", "mdId": "wavenet", "name": "浪网", "nameEn": "WaveNet", "aliases": [], "link": "https://varnexa.wavenetaff.com/#/?code=FYTbyfNp", "coupon": "lw888", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 8, "id": "invisible", "mdId": "invisible", "name": "隐形人", "nameEn": "Invisible Network", "aliases": ["Invisible"], "link": "https://varnexa.invisibleaff.com/#/?code=ZpUDThgK", "coupon": "yxr888", "discount": "8折（站长 2026-12-03 确认）", "discountRate": 0.8, "discountSource": "user-confirmed" },
+    { "order": 9, "id": "laddercloud", "mdId": "tiziyun", "name": "梯子云", "nameEn": "LadderCloud", "aliases": [], "link": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE", "coupon": "tzy888", "discount": "8折（站长 2026-12-03 确认）", "discountRate": 0.8, "discountSource": "user-confirmed" },
+    { "order": 10, "id": "worryfree", "mdId": "worryfree", "name": "无忧连接", "nameEn": "WorryFree", "aliases": ["无忧"], "link": "https://wep01.worryfreeaff.com/#/?code=PQKobbDW", "coupon": "wuyou666", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 11, "id": "firefly", "mdId": "firefly", "name": "Firefly", "nameEn": "Firefly", "aliases": [], "link": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg", "coupon": "firefly", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 12, "id": "globalcloud", "mdId": "quanqiuyun", "name": "全球云", "nameEn": "GlobalCloud", "aliases": [], "link": "https://n3oplhjnm.quanqiugttt1.club/#/?code=DY5IJGU0", "coupon": "qq88", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 13, "id": "v2yun", "mdId": "v2yun", "name": "唯兔云", "nameEn": "OnlyRabbit", "aliases": ["V2云"], "link": "https://fast.v2yunvipaff.com/#/?code=5K47xDoS", "coupon": "rabbit", "discount": "9折", "discountRate": 0.9, "discountSource": "md" },
+    { "order": 14, "id": "civet", "mdId": "civet", "name": "灵猫网络", "nameEn": "Civet", "aliases": ["灵猫"], "link": "https://vip02.civetaff.com/#/?code=hYsychWj", "coupon": "lingmao", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 15, "id": "kuajie", "mdId": "kuajie", "name": "跨界云", "nameEn": "Kuajie", "aliases": ["跨界"], "link": "https://vip02.kuajieaff.com/#/?code=RRYaGiux", "coupon": "kuajie", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 16, "id": "flashleap", "mdId": "flashleap", "name": "闪跃", "nameEn": "FlashLeap", "aliases": [], "link": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy", "coupon": "shanyue", "discount": "8折", "discountRate": 0.8, "discountSource": "md" },
+    { "order": 17, "id": "sogo", "mdId": "sogo", "name": "Sogo云", "nameEn": "SOGO Cloud", "aliases": ["Sogo"], "link": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM", "coupon": "SOGO10000", "discount": "9折", "discountRate": 0.9, "discountSource": "md" },
+    { "order": 18, "id": "stardream", "mdId": "stardream", "name": "星岛梦", "nameEn": "StarDream", "aliases": ["XDM", "XingDaoMeng"], "link": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe", "coupon": "nmw888", "discount": "9折", "discountRate": 0.9, "discountSource": "md" },
+    { "order": 19, "id": "lightspeed", "mdId": "lightspeed", "name": "光速云", "nameEn": "LightSpeed", "aliases": [], "link": "https://eszqd.guangzssytt.cyou/#/?code=nnRRD56A", "coupon": "AMM", "discount": "8折（站长 2026-12-03 确认）", "discountRate": 0.8, "discountSource": "user-confirmed" },
+    { "order": 20, "id": "u1s1", "mdId": "u1s1", "name": "U1S1", "nameEn": "U1S1", "aliases": ["有一说一"], "link": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg", "coupon": "U1S1", "discount": "8折", "discountRate": 0.8, "discountSource": "md" }
+  ]
+}

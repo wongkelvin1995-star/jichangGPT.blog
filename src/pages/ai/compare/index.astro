@@ -1,0 +1,11 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import CompareTool from '../../../components/tools/CompareTool.astro';
+---
+<ToolPage title="AI品牌对比 - 让AI解读多家机场的差异" description="AI机场品牌对比工具：选择2–4家机场，并排比较最低月付、年付、套餐数量、一次性包、线路说法、客户端资料状态、优惠码与第三方记录，AI只呈现资料差异不评判网络质量。" h1="AI 多品牌对比" summary="勾选 2–4 家品牌即可生成并排对比表，AI 可以进一步解释差异；对比只呈现资料，不给出“谁网络更好”的结论。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: 'AI对比', href: '/ai/compare/' }]} toolId="compare">
+  <CompareTool />
+  <section class="section"><h2>AI 解读对比结果</h2>
+    <ChatPanel task="compare" persist={false} chips={['这几家各适合什么需求？', '它们的资料缺口有哪些？', '价格结构有什么不同？']} placeholder="例如：如果我主要用 iPhone，该关注哪些差异？" />
+  </section>
+</ToolPage>

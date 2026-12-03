@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+import { SITE } from '../../lib/site';
+export async function getStaticPaths() {
+  return (await getCollection('platforms')).map((p) => ({ params: { id: p.id }, props: { p } }));
+}
+const { p } = Astro.props;
+const { Content } = await render(p);
+const others = (await getCollection('platforms')).filter((x) => x.id !== p.id).sort((a, b) => a.data.order - b.data.order);
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'TechArticle', headline: p.data.title, description: p.data.description, url: `${SITE.url}/ai-platforms/${p.id}/`, dateModified: p.data.checkedAt, inLanguage: 'zh-CN', about: { '@type': 'SoftwareApplication', name: p.data.name, applicationCategory: 'AI', publisher: { '@type': 'Organization', name: p.data.vendor } }, author: { '@type': 'Organization', name: SITE.author } },
+  ...(p.data.faq.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.data.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : []),
+];
+---
+<Base title={p.data.title} description={p.data.description} crumbs={[{ name: 'AI平台', href: '/ai-platforms/' }, { name: p.data.name, href: `/ai-platforms/${p.id}/` }]} jsonld={jsonld} modified={p.data.checkedAt}>
+  <div class="layout-2" style="margin-top:20px">
+    <article class="prose">
+      <span class="kicker">AI PLATFORM · {p.data.vendor}</span>
+      <h1 style="font-size:clamp(28px,4vw,42px)">{p.data.title}</h1>
+      <p class="small muted">最新核查：{p.data.checkedAt} · 官方入口：<a href={p.data.officialUrl} rel="noopener noreferrer nofollow" target="_blank">{p.data.officialUrl}</a></p>
+      <div class="summary-box"><strong>摘要：</strong>{p.data.summary}</div>
+      <p class="notice">本页是平台知识页，不代表本站已接入或获得 {p.data.vendor} 授权；本站不是 {p.data.name} 官方平台。本站未对任何机场品牌进行 {p.data.name} 可用性测试。</p>
+      <Content />
+      {p.data.faq.length > 0 && <><h2>常见问题</h2>{p.data.faq.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}</>}
+    </article>
+    <aside><div class="card" style="position:sticky;top:84px">
+      <strong class="small">其他 AI 平台</strong>
+      <div class="chips" style="margin-top:8px">{others.map((o) => <a class="chip" href={`/ai-platforms/${o.id}/`}>{o.data.name}</a>)}</div>
+      <div class="actions" style="margin-top:14px"><a class="btn btn-sm btn-primary" href="/ai/recommend/">按需求匹配网络服务</a><a class="btn btn-sm" href="/guides/ai-work/">AI 办公专题</a></div>
+    </div></aside>
+  </div>
+</Base>

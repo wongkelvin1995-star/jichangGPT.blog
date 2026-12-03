@@ -1,0 +1,11 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import CalculatorTool from '../../../components/tools/CalculatorTool.astro';
+const faq = [
+  { q: '计算器的价格从哪里来？', a: '全部来自本站结构化套餐数据（未折扣历史公开标价），与品牌卡片、价格表使用同一数据源。' },
+  { q: '为什么一次性包没有“折合月成本”？', a: '一次性包是总量计费，使用时长取决于你的用量，因此不能直接换算成每月成本。' },
+];
+---
+<ToolPage title="机场套餐计算器 - 多周期月均与折后价计算" description="AI机场套餐计算器：选择品牌与套餐，输入计划使用月数，自动计算各计费周期总成本、折合月成本、最省周期与已确认优惠码折后价，数据来自统一套餐数据源。" h1="套餐计算器" summary="选择品牌和套餐，输入使用月数，即可看到每种计费周期的总成本与最省方案。" crumbs={[{ name: '实用工具', href: '/tools/' }, { name: '套餐计算器', href: '/tools/calculator/' }]} faq={faq} toolId="calculator">
+  <CalculatorTool />
+</ToolPage>

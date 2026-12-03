@@ -1,0 +1,18 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../../lib/site';
+const all = (await getCollection('articles')).sort((a, b) => a.data.number - b.data.number);
+const groups = [['A', 'AI 机场推荐专题'], ['B', '20家品牌独立专题'], ['C', 'AI 技术与工具专题'], ['D', '安全及实用选购专题']] as const;
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'Blog', name: '机场 GPT 原创文章', url: `${SITE.url}/articles/`, inLanguage: 'zh-CN', publisher: { '@type': 'Organization', name: SITE.name }, blogPost: all.map((a) => ({ '@type': 'BlogPosting', headline: a.data.title, url: `${SITE.url}/articles/${a.id}/`, datePublished: a.data.publishedAt })) }];
+---
+<Base title="原创文章 - AI机场选购与AI技术研究" description="机场GPT原创文章：50篇覆盖2027 AI机场推荐、20家品牌独立专题、RAG与多模型AI技术、AI办公预算与隐私安全等主题，全部基于本站品牌资料并注明来源与核查说明。" crumbs={[{ name: '原创文章', href: '/articles/' }]} jsonld={jsonld}>
+  <header class="hero"><h1>原创阅读与技术研究中心</h1><div class="summary-box">共 {all.length} 篇原创文章，分为 4 个专题。文章中的品牌数据全部来自本站资料库并注明核实日期，不包含虚构测试或体验。<a href="/rss.xml">RSS 订阅</a></div></header>
+  {groups.map(([g, name]) => (
+    <section class="section" style="padding-top:10px"><h2>{name}</h2>
+      <div class="grid grid-3">{all.filter((a) => a.data.group === g).map((a) => (
+        <a class="card" href={`/articles/${a.id}/`} style="color:inherit;display:block"><span class="small muted">#{String(a.data.number).padStart(2, '0')} · {a.data.publishedAt}</span><h3 style="font-size:18px;margin:6px 0">{a.data.title}</h3><p class="small muted" style="margin:0">{a.data.description.slice(0, 70)}…</p></a>
+      ))}</div>
+    </section>
+  ))}
+</Base>

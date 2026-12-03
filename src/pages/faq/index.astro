@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import general from '../../data/faq-general.json';
+import brandFaq from '../../data/faq-brands.json';
+import { brands } from '../../lib/data';
+const g = general as { id: string; category: string; q: string; a: string }[];
+const bf = brandFaq as { id: string; brandId: string; q: string; a: string }[];
+const cats = [...new Set(g.map((x) => x.category))];
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: g.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
+---
+<Base title="AI机场FAQ中心 - 250条机场与AI问答" description="机场GPT FAQ中心：50条通用问答覆盖AI推荐机制、知识库、回答准确性、API费用、AI平台使用条件、套餐计算、节点测速解读、客户端与订阅及隐私安全，另含20家品牌各10条差异化FAQ。" crumbs={[{ name: 'FAQ', href: '/faq/' }]} jsonld={jsonld}>
+  <header class="hero"><h1>FAQ 中心</h1><div class="summary-box">共 {g.length + bf.length} 条问答：{g.length} 条通用 FAQ + 20家品牌各 10 条（{bf.length} 条）。品牌 FAQ 由结构化资料生成，资料不足时如实说明“未确认”。</div>
+    <div class="chips">{cats.map((c) => <a class="chip" href={`#c-${c}`}>{c}</a>)}<a class="chip" href="#brands">品牌 FAQ</a></div></header>
+  {cats.map((c) => (
+    <section class="section" style="padding-top:10px" id={`c-${c}`}><h2>{c}</h2>
+      {g.filter((x) => x.category === c).map((f) => <details class="faq-item" id={f.id}><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    </section>
+  ))}
+  <section class="section" id="brands"><h2>20家品牌 FAQ</h2>
+    {brands.map((b) => (
+      <details class="faq-item"><summary>{b.name}（10 条）</summary>
+        <div style="margin-top:8px">{bf.filter((f) => f.brandId === b.id).map((f) => <div style="margin:10px 0"><strong class="small">{f.q}</strong><p class="small muted" style="margin:4px 0 0">{f.a}</p></div>)}
+        <a class="small" href={`/brands/${b.id}/#faq`}>在品牌页查看 →</a></div>
+      </details>
+    ))}
+  </section>
+</Base>

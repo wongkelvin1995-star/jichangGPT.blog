@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PriceCompare from '../../../components/pricing/PriceCompare.astro';
+import { brands, plansByBrand } from '../../../lib/data';
+import { round2 } from '../../../lib/calculators';
+const all = brands.flatMap((b) => plansByBrand[b.id].filter((p) => p.trafficType === 'monthly' && p.prices.yearly && !p.prices.yearly.from).map((p) => ({ b, p, v: p.prices.yearly!.value, m: p.prices.monthly?.value ?? null }))).sort((a, z) => a.v - z.v);
+---
+<Base title="年付机场套餐比较 - 年付价格与月均成本" description="AI机场年付套餐比较：20家机场全部年付档位的总价、折合月成本与同档月付对比，区分专门的轻量年付包与常规档年付，帮助评估一次付清的成本与风险。" crumbs={[{ name: '价格中心', href: '/pricing/' }, { name: '年付套餐', href: '/pricing/yearly/' }]}>
+  <header class="hero"><h1>年付机场套餐比较</h1><div class="summary-box">年付通常折合月成本更低，但需一次付清全年费用，中途不用时能否退款取决于品牌规则。很多品牌的最低年付是专门的轻量年包，流量比月付档少，不能直接按价格比较。</div></header>
+  <section class="section"><h2>各品牌最低年付</h2><PriceCompare cycle="yearly" /></section>
+  <section class="section"><h2>全部年付档位（{all.length}）</h2>
+    <div class="table-wrap"><table><thead><tr><th>品牌</th><th>套餐</th><th>流量</th><th class="num">年付</th><th class="num">折合每月</th><th class="num">同档月付</th><th class="num">相当于月付</th></tr></thead>
+      <tbody>{all.map((r) => <tr><td><a href={`/brands/${r.b.id}/`}>{r.b.name}</a></td><td>{r.p.name}</td><td>{r.p.trafficText}</td><td class="num">¥{r.v}</td><td class="num">¥{round2(r.v / 12)}</td><td class="num">{r.m != null ? `¥${r.m}` : '—（专属年包）'}</td><td class="num">{r.m != null ? `${Math.round((r.v / 12 / r.m) * 100)}%` : '—'}</td></tr>)}</tbody></table></div>
+    <p class="small muted">折合每月为计算值；未折扣标价，以结算页为准。</p>
+  </section>
+</Base>

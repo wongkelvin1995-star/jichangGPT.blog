@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import BrandCard from '../../components/brands/BrandCard.astro';
+import { brands } from '../../lib/data';
+import { SITE } from '../../lib/site';
+const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: '机场 GPT 20家机场品牌资料库', itemListOrder: 'https://schema.org/ItemListUnordered', numberOfItems: brands.length, itemListElement: brands.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, url: `${SITE.url}/brands/${b.id}/` })) }];
+---
+<Base title="机场品牌库 - 20家机场套餐、优惠码与客户端资料" description="机场GPT品牌资料库：20家机场的套餐价格、优惠码、客户端资料状态、第三方记录与资料来源，按编辑展示顺序排列，可一键AI问答、套餐分析与加入对比。" crumbs={[{ name: '品牌库', href: '/brands/' }]} jsonld={jsonld}>
+  <header class="hero" style="padding-bottom:10px">
+    <h1>机场品牌库：20 家机场资料</h1>
+    <div class="summary-box">本站固定收录 20家机场品牌，按编辑展示顺序排列（灵动云为第一编辑推荐，存在运营关系）；顺序不是测速或市场排名。所有价格为历史公开标价，核实日期 {SITE.dataVerified}。</div>
+    <div class="actions"><a class="btn" href="/ranking/">编辑推荐榜说明</a><a class="btn" href="/compare/">品牌对比</a><a class="btn" href="/pricing/">价格中心</a><a class="btn btn-primary" href="/ai/recommend/">按需求 AI 匹配</a></div>
+  </header>
+  <section class="grid grid-4" aria-label="品牌卡片">
+    {brands.map((b) => <BrandCard brand={b} headingLevel="h2" />)}
+  </section>
+</Base>

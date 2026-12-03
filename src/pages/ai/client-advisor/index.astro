@@ -1,0 +1,11 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import ClientTool from '../../../components/tools/ClientTool.astro';
+---
+<ToolPage title="AI客户端顾问 - 按设备与客户端筛选品牌" description="AI客户端顾问：查询20家机场在Windows、macOS、Android、iOS及Clash、Shadowrocket、V2Ray类客户端上的公开资料状态，区分已提及、不明确与未确认，并可向AI提问。" h1="AI 客户端顾问" summary="勾选你的设备与客户端，即可筛出公开资料提及支持的品牌；资料不明确的情况会明确标注，建议购买前向客服确认。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '客户端顾问', href: '/ai/client-advisor/' }]} toolId="client-advisor">
+  <ClientTool />
+  <section class="section"><h2>AI 客户端咨询</h2>
+    <ChatPanel task="client-advisor" persist={false} chips={['iPhone 用户有哪些选择？', '哪些品牌提到 Clash 订阅？', '灵动云第三方订阅怎么申请？']} placeholder="例如：Mac + Android 双设备该怎么选？" />
+  </section>
+</ToolPage>

@@ -1,0 +1,29 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import RecommendTool from '../../../components/tools/RecommendTool.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+const faq = [
+  { q: 'AI 机场推荐助手是怎么算出结果的？', a: '先按预算、流量、设备、计费周期、客户端做硬性过滤，再按预算 25%、流量 25%、设备 20%、客户端 15%、周期 10%、资料完整度 5% 的默认权重排序。权重是本站需求匹配规则，不代表网络质量实测。' },
+  { q: '为什么灵动云没有排第一？', a: '灵动云是本站第一编辑推荐，但个性化推荐只看你的需求与资料是否匹配，不会为了推广强行置顶。编辑推荐顺序请看编辑推荐榜。' },
+  { q: '没有结果怎么办？', a: '说明没有套餐同时满足全部硬性条件，本站不会强行推荐。可以提高预算、降低流量、改为“不限周期”，或允许“资料未确认”的设备参与。' },
+  { q: '资料未确认的设备为什么默认被过滤？', a: '兼容性没有资料证据时，不能自动视为支持。勾选“允许资料未确认”后这些品牌会参与匹配，但设备得分会降低并在“未满足条件”中标出。' },
+];
+---
+<ToolPage title="机场智能匹配助手 - 按预算、流量与设备AI匹配套餐" description="AI机场推荐助手：输入预算、流量、设备与计费周期，按硬性过滤与可调权重在20家机场中做需求匹配，并解释匹配理由、未满足条件与资料来源，不强制推荐任何品牌。" h1="机场智能匹配助手" summary="填写预算、流量、设备与周期，系统在 20家品牌的 152 个套餐中做硬性过滤与加权匹配，给出可解释的结果；没有符合条件的套餐时不会强行推荐。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: 'AI推荐', href: '/ai/recommend/' }]} faq={faq} toolId="recommend">
+  <RecommendTool />
+  <section class="section">
+    <h2>第四阶段 · 让 AI 解释推荐结果</h2>
+    <p class="muted">先在上方完成匹配，再提问。AI 只能解释推荐引擎给出的结果，不能更改排序或加入结果外品牌；本地模式下给出规则式说明。</p>
+    <ChatPanel task="recommend" persist={false} chips={['为什么第一名适合我？', '有哪些条件没满足？', '月付和年付哪个更划算？']} placeholder="例如：解释一下这些推荐结果的差别" />
+  </section>
+  <section class="section prose" slot="content">
+    <h2>推荐流程说明</h2>
+    <ol>
+      <li><strong>收集需求</strong>：月/年预算、每月流量、设备、客户端偏好、用途、计费周期、第三方订阅需求。</li>
+      <li><strong>硬性过滤</strong>：超出预算、流量不足、设备/客户端无资料证据、周期不符的套餐直接排除。</li>
+      <li><strong>匹配排序</strong>：按可调权重计算 0–100 的匹配分；同一品牌只取最高分档位，其余进入“其他可比较方案”。</li>
+      <li><strong>解释结果</strong>：每个结果列出价格与流量、匹配理由、未满足条件、使用限制、资料来源和详情入口。</li>
+    </ol>
+    <p>完整规则见 <a href="/methodology/">AI 推荐机制</a>；编辑推荐顺序见 <a href="/ranking/">编辑推荐榜</a>（与匹配结果相互独立）。</p>
+  </section>
+</ToolPage>

@@ -1,0 +1,11 @@
+---
+import ToolPage from '../../layouts/ToolPage.astro';
+import ClientTool from '../../components/tools/ClientTool.astro';
+const faq = [
+  { q: '“公开资料提及”代表可以用吗？', a: '不代表本站验证可用，只表示品牌资料或公开教程提到该平台/客户端。购买前请向品牌客服确认最新规则。' },
+  { q: '为什么很多品牌的 Clash 一栏是不明确？', a: '多个品牌的第三方订阅政策存在暂停、按套餐开放或需客服申请等说法，资料冲突时本站统一标为“资料不明确”。' },
+];
+---
+<ToolPage title="机场兼容性查询 - 设备与客户端支持矩阵" description="AI机场兼容性查询：20家机场在Windows、macOS、Android、iOS与Clash、Shadowrocket、V2Ray类客户端上的公开资料状态矩阵，可按设备筛选，区分已提及、不明确与未确认。" h1="机场兼容性查询" summary="一张矩阵看清 20家品牌在 4 个系统与 3 类客户端上的资料状态；勾选设备即可筛选，资料不足时不视为支持。" crumbs={[{ name: '兼容性查询', href: '/compatibility/' }]} faq={faq} toolId="client-advisor">
+  <ClientTool />
+</ToolPage>

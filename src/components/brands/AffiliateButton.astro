@@ -1,0 +1,13 @@
+---
+// 推广入口按钮：URL 只来自 brand-links.json 白名单，统一 rel 属性与推广标识
+import { linkByBrand, getBrand } from '../../lib/data';
+interface Props { brandId: string; label?: string; size?: 'sm' | 'md' }
+const { brandId, label, size = 'sm' } = Astro.props;
+const link = linkByBrand[brandId];
+const b = getBrand(brandId);
+---
+{link && b && (
+  <a class:list={['btn', 'btn-sponsored', size === 'sm' && 'btn-sm']} href={link.url} rel="sponsored nofollow noopener noreferrer" target="_blank" data-brand={brandId} title={link.warning ? `⚠ ${link.warning}` : `${b.name} 指定推广入口（推广链接）`}>
+    {label ?? `前往${b.name}`}<span class="small" aria-label="推广">· 推广</span>{link.warning && <span class="small" aria-label="入口目的品牌待核实"> ⚠ 待核实</span>}
+  </a>
+)}

@@ -1,0 +1,48 @@
+---
+---
+<form class="card" data-tool="budget" novalidate>
+  <div class="form-grid">
+    <div class="field"><label for="b-m">每月可接受预算（元）</label><input id="b-m" type="number" min="0" value="25" inputmode="decimal" /></div>
+    <div class="field"><label for="b-y">一次最多可付（元，用于年付/长周期）</label><input id="b-y" type="number" min="0" value="120" inputmode="decimal" /></div>
+    <div class="field"><label for="b-min">每月至少需要流量（GB）</label><input id="b-min" type="number" min="0" value="50" inputmode="numeric" /></div>
+  </div>
+  <div class="actions" style="margin-top:12px"><button class="btn btn-primary" type="submit">列出预算内档位</button></div>
+  <p class="small" data-err role="alert" style="color:var(--warn)"></p>
+</form>
+<div data-b-out style="margin-top:16px" aria-live="polite"></div>
+<script>
+  import { loadKB, $, esc } from '../../scripts/kb';
+  import { CYCLE_LABELS, CYCLE_MONTHS, type Cycle } from '../../lib/types';
+  import { round2 } from '../../lib/calculators';
+  import type { ChatRoot } from '../../scripts/chat';
+  const form = $<HTMLFormElement>('[data-tool="budget"]')!;
+  const out = $('[data-b-out]')!;
+  const val = (id: string) => Number(($<HTMLInputElement>(id)!).value);
+  async function run() {
+    const m = val('#b-m'), y = val('#b-y'), need = val('#b-min');
+    const err = $('[data-err]', form)!;
+    if (![m, y, need].every((x) => Number.isFinite(x) && x >= 0)) { err.textContent = '请输入非负数字'; return; }
+    err.textContent = '';
+    const kb = await loadKB();
+    const rows: { b: string; id: string; plan: string; traffic: string; gb: number; cy: Cycle; price: number; pm: number }[] = [];
+    for (const b of kb.brands) for (const p of kb.plans[b.id] || []) {
+      if (p.trafficType !== 'monthly' || !p.trafficGB || p.trafficGB < need) continue;
+      for (const cy of ['monthly', 'quarterly', 'semiannual', 'yearly'] as Cycle[]) {
+        const v = p.prices[cy];
+        if (!v || v.from) continue;
+        const pm = round2(v.value / CYCLE_MONTHS[cy as 'monthly']);
+        if (pm > m || v.value > Math.max(m, y)) continue;
+        rows.push({ b: b.name, id: b.id, plan: p.name, traffic: p.trafficText, gb: p.trafficGB, cy, price: v.value, pm });
+      }
+    }
+    rows.sort((a, z) => a.pm / a.gb - z.pm / z.gb);
+    const monthlyN = rows.filter((r) => r.cy === 'monthly').length, longN = rows.length - monthlyN;
+    out.innerHTML = rows.length ? `<p class="notice">预算内共有 <strong>${rows.length}</strong> 个档位组合（月付 ${monthlyN}，长周期 ${longN}），按“每 GB 月成本”从低到高排列。长周期需一次付清，最多 ¥${y}。</p>
+      <div class="table-wrap" style="margin-top:12px"><table><thead><tr><th>品牌</th><th>套餐</th><th>流量</th><th>周期</th><th class="num">总价</th><th class="num">折合月成本</th></tr></thead><tbody>${rows.slice(0, 40).map((r) => `<tr><td><a href="/brands/${r.id}/">${esc(r.b)}</a></td><td>${esc(r.plan)}</td><td>${esc(r.traffic)}</td><td>${CYCLE_LABELS[r.cy]}</td><td class="num">¥${r.price}</td><td class="num">¥${r.pm}</td></tr>`).join('')}</tbody></table></div>
+      <p class="small muted">价格为历史公开标价，未含优惠；以结算页为准。仅列前 40 条。</p>` : '<p class="notice warn">预算内没有满足流量要求的周期套餐。可以提高预算、降低流量需求，或考虑一次性流量包（见 <a href="/tools/calculator/">套餐计算器</a>）。</p>';
+  }
+  form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
+  run();
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ prefix: `[预算条件] 每月 ${val('#b-m')} 元，一次最多 ${val('#b-y')} 元，至少 ${val('#b-min')}GB/月。` });
+</script>

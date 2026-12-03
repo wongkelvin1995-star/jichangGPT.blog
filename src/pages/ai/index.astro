@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import { TOOLS } from '../../lib/site';
+import { PROVIDERS } from '../../lib/ai/providers';
+---
+<Base title="AI工具中心 - 机场GPT AI工具生态" description="机场GPT AI工具中心：AI机场推荐、品牌知识问答、套餐分析、多品牌对比、预算与流量顾问、客户端顾问、网络知识助手、选购报告与多模型对话，支持本地模式与多模型API。" crumbs={[{ name: 'AI工具', href: '/ai/' }]}>
+  <header class="hero"><span class="kicker">AI TOOLBOX</span><h1>AI 工具中心</h1>
+    <div class="summary-box">机场 GPT 的 AI 工具共用一个多模型接口（AIProviderAdapter），但每个工具有独立的任务配置、检索策略与输出格式。未配置 API 时，所有工具都能以本地资料查询模式运行。</div></header>
+  <section class="bento">{TOOLS.slice(0, 10).map((t, i) => <a class:list={['card', i === 0 ? 'w-8' : i === 9 ? 'w-4' : '']} href={t.path} style="color:inherit;display:block"><div style="font-size:30px">{t.icon}</div><h2 style="font-size:21px;margin:6px 0">{t.name}</h2><p class="muted small" style="margin:0">{t.desc}</p></a>)}</section>
+  <section class="section"><h2>多模型接入状态</h2>
+    <div class="grid grid-4">{PROVIDERS.map((p) => <div class="card"><h3 style="font-size:19px">{p.label}</h3><p class="small muted">{p.vendor} · 第{p.stage === 1 ? '一' : '二'}阶段接入</p><span class="tag off" data-model-state={p.id}>检测中…</span></div>)}</div>
+    <p class="small muted" style="margin-top:10px">状态来自服务端 /api/models；模型名称与密钥只保存在服务端环境变量中。本站不是这些服务商的官方平台。</p>
+  </section>
+  <script>
+    import { loadModels } from '../../scripts/chat';
+    loadModels().then((list) => document.querySelectorAll<HTMLElement>('[data-model-state]').forEach((el) => {
+      const p = list.find((x) => x.id === el.dataset.modelState);
+      el.textContent = p?.enabled ? '已启用' : '未启用';
+      el.className = `tag ${p?.enabled ? 'ok' : 'off'}`;
+    }));
+  </script>
+</Base>

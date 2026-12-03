@@ -1,0 +1,19 @@
+---
+import { brands, plansByBrand } from '../../lib/data';
+import { round2 } from '../../lib/calculators';
+interface Props { cycle: 'monthly' | 'yearly'; limit?: number }
+const { cycle, limit } = Astro.props;
+const rows = brands.map((b) => {
+  const ps = plansByBrand[b.id].filter((p) => p.trafficType === 'monthly' && p.prices[cycle] && !p.prices[cycle]!.from && p.prices[cycle]!.value < 600);
+  ps.sort((a, z) => a.prices[cycle]!.value - z.prices[cycle]!.value);
+  return { b, ps };
+}).filter((r) => r.ps.length).sort((a, z) => a.ps[0].prices[cycle]!.value - z.ps[0].prices[cycle]!.value);
+const shown = limit ? rows.slice(0, limit) : rows;
+---
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>品牌</th><th>最低档</th><th>流量</th><th class="num">{cycle === 'monthly' ? '月付' : '年付'}</th>{cycle === 'yearly' && <th class="num">折合每月</th>}<th class="num">档位数</th></tr></thead>
+    <tbody>{shown.map(({ b, ps }) => { const p = ps[0]; const v = p.prices[cycle]!.value; return <tr><td><a href={`/brands/${b.id}/`}>{b.name}</a></td><td>{p.name}</td><td>{p.trafficText}</td><td class="num">¥{v}</td>{cycle === 'yearly' && <td class="num">¥{round2(v / 12)}</td>}<td class="num">{ps.length}</td></tr>; })}</tbody>
+  </table>
+</div>
+<p class="small muted">按最低{cycle === 'monthly' ? '月付' : '年付'}标价升序；未折扣历史公开价格，部分为限时活动档，以结算页为准。不含定制档与一次性包。</p>

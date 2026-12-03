@@ -1,0 +1,23 @@
+---
+import InfoPage from '../../layouts/InfoPage.astro';
+import { DEFAULT_WEIGHTS } from '../../lib/recommendation/engine';
+const W: Record<string, string> = { budget: '预算匹配', traffic: '流量匹配', device: '设备兼容性', client: '客户端需求', cycle: '计费周期', completeness: '资料完整程度' };
+---
+<InfoPage title="AI推荐机制与资料来源 - 机场GPT推荐方法论" description="机场GPT AI推荐机制：四阶段需求匹配流程、硬性过滤规则、默认权重、评分公式、编辑推荐与AI匹配及第三方测试的区别、资料来源优先级与更新规则。" h1="推荐机制及 AI 资料来源" path="/methodology/" name="推荐机制" summary="本站有三类相互独立的信息：编辑推荐顺序、AI 需求匹配结果、第三方历史测试记录。本页公开需求匹配的全部规则。">
+  <h2>一、四阶段推荐流程</h2>
+  <ol><li><strong>收集需求</strong>：月/年预算、每月流量、设备、客户端、用途、计费周期、第三方订阅需求。</li>
+    <li><strong>硬性过滤</strong>：超出预算、流量不足、设备或客户端无资料证据、周期不符、价格为“起价/客服约定”的档位直接排除。兼容性没有足够证据时不视为满足（可手动允许参与，但会降分并标出）。</li>
+    <li><strong>需求匹配排序</strong>：按下表权重计算 0–100 匹配分。</li>
+    <li><strong>解释</strong>：输出套餐、价格、流量、匹配理由、未满足条件、使用限制、资料来源、详情入口与其他可比较方案。</li></ol>
+  <h2>二、默认权重</h2>
+  <div class="table-wrap"><table><thead><tr><th>匹配因素</th><th class="num">默认权重</th><th>计算方式</th></tr></thead><tbody>
+    {Object.entries(DEFAULT_WEIGHTS).map(([k, v]) => <tr><td>{W[k]}</td><td class="num">{v}%</td><td class="small">{({ budget: '价格占预算比例越低得分越高', traffic: '流量为需求 1–2 倍满分，过量逐步降分', device: '所需设备中“公开资料提及”的比例', client: '所需客户端中“公开资料提及”的比例', cycle: '符合周期偏好；不限时月付略优先', completeness: '40 项资料字段中有依据的比例' } as Record<string, string>)[k]}</td></tr>)}
+  </tbody></table></div>
+  <p>权重属于本站设计的需求匹配规则，<strong>不代表网络质量实测结果</strong>，用户可在推荐工具中自行调整。</p>
+  <h2>三、编辑推荐 ≠ AI 匹配 ≠ 测试结果</h2>
+  <ul><li>编辑推荐顺序（灵动云第一）由编辑固定，存在商业与运营关系，已在 <a href="/disclosure/">推广声明</a> 披露。</li><li>AI 匹配结果只看需求与资料，不会为了推广改动；灵动云不满足条件时不会出现在结果中。</li><li>第三方测试记录来自外部历史报告，标注来源与日期，不能当作实时或跨品牌同条件排名。</li></ul>
+  <h2>四、资料来源优先级</h2>
+  <p>最新明确的站长确认资料 ＞ 最新品牌 MD ＞ 历史品牌 MD ＞ 公开参考资料。区分品牌宣传、历史记录、独立测试与已确认信息；缺少依据的字段标为“资料不足”，不虚构。</p>
+  <h2>五、AI 回答校验</h2>
+  <p>模型输出中的品牌、价格、优惠码与链接会与白名单数据比对：不在资料中的金额与优惠码被标记为“未验证”，非白名单链接被移除，推广按钮只从白名单生成。详见 <a href="/ai-policy/">AI 服务说明</a>。</p>
+</InfoPage>

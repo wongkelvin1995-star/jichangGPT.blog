@@ -1,0 +1,15 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import BudgetTool from '../../../components/tools/BudgetTool.astro';
+const faq = [
+  { q: '月预算 20 元能选什么？', a: '可直接在上方输入 20 元，工具会列出所有折合月成本不超过 20 元且满足最低流量的周期档位，并按每 GB 成本排序。' },
+  { q: '为什么要设置“一次最多可付”？', a: '季付、半年付、年付需要一次付清。即使折合月成本在预算内，一次性支出也可能超出你愿意承担的范围。' },
+];
+---
+<ToolPage title="AI预算顾问 - 按月预算筛选机场与月均成本" description="AI预算顾问：输入每月预算、一次最多可付金额和最低流量，列出20家机场中预算内的全部周期档位并按每GB成本排序，AI可进一步解释月付与长周期的取舍。" h1="AI 预算顾问" summary="告诉我每月预算和一次最多愿付多少，工具立即列出预算内全部档位并按性价比排序。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '预算顾问', href: '/ai/budget-advisor/' }]} faq={faq} toolId="budget-advisor">
+  <BudgetTool />
+  <section class="section"><h2>AI 预算建议</h2>
+    <ChatPanel task="budget-advisor" persist={false} chips={['这个预算适合月付还是年付？', '预算内流量最大的是哪个？']} placeholder="例如：学生党每月 15 元以内怎么选？" />
+  </section>
+</ToolPage>

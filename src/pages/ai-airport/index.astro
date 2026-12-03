@@ -1,0 +1,125 @@
+---
+/**
+ * AI 工具机场推荐（主题支柱页）：面向搜索“用 ChatGPT / Claude / Gemini / AI 浏览器 用什么机场、需要什么条件”的用户。
+ * 数据全部来自统一数据源；“品牌列出的 AI 工具”是品牌说法，不是本站测试结论，也不宣称任何品牌“解锁/保证可用”。
+ */
+import Base from '../../layouts/Base.astro';
+import AffiliateButton from '../../components/brands/AffiliateButton.astro';
+import { brands, nodeTestByBrand, couponByBrand } from '../../lib/data';
+import { SITE } from '../../lib/site';
+import { STATUS_LABELS } from '../../lib/types';
+
+const title = 'AI工具机场怎么选：用ChatGPT、Claude等AI需要什么条件';
+const description = `使用 ChatGPT、Claude、Gemini、AI 编程工具和 AI 浏览器前要满足哪些条件，机场该怎么选：网络连接、账号资格、地区政策与设备客户端四项清单，附 ${brands.length} 家机场的 AI 相关资料、客户端、时段实测与价格对照。`;
+const top5 = brands.slice(0, 5);
+const mentions = (b: (typeof brands)[number], tool: string) => (b.aiTools ?? '').includes(tool);
+const countOf = (tool: string) => brands.filter((b) => mentions(b, tool)).length;
+
+const needs = [
+  { use: 'AI 文字对话（ChatGPT、Claude、Gemini）', focus: '连接稳定、不频繁断线；常用地区节点延迟低', traffic: '轻量：每月约 20–60 GB（含日常网页）' },
+  { use: '语音实时对话、视频通话类 AI', focus: '延迟和抖动更敏感，晚高峰表现要先试', traffic: '中等：按每天通话时长估算' },
+  { use: 'AI 编程（Copilot、Cursor 等）', focus: '长时间在线、代码仓库与依赖下载', traffic: '中到大：下载依赖与镜像会明显增加' },
+  { use: 'AI 绘图、视频生成', focus: '上传素材与下载成品，带宽比延迟更重要', traffic: '大：每月 150 GB 起规划' },
+  { use: 'AI 浏览器（智能体代你浏览网页）', focus: '同时打开大量网页、长时间运行任务；多设备', traffic: '中到大：比单纯对话多出整页浏览流量' },
+];
+
+const faqs = [
+  { q: '用 ChatGPT、Claude 一定要买机场吗？', a: '这些服务在部分地区无法直接连接，需要可用的国际网络连接；机场是提供代理网络订阅的服务商，只解决“网络连接”这一项。账号资格、付款方式与地区政策由 AI 服务商规定，需要另外满足。' },
+  { q: '哪家机场能保证 ChatGPT 或 Claude 可用？', a: '没有哪家能保证。AI 服务商会根据账号、地区和风控规则决定能否使用，网络连通不等于账号可用。本站表中“品牌列出的 AI 工具”是品牌自己的说法，本站没有做 AI 平台可用性测试。' },
+  { q: 'AI 浏览器对机场有什么额外要求？', a: 'AI 浏览器会在后台替你打开、读取大量网页并长时间执行任务，流量消耗和连接时长都比单纯对话高；建议选流量留有余量、客户端覆盖你所有设备的套餐，并先用月付验证晚高峰表现。' },
+  { q: '只用 AI 写作和问答，选多少流量的套餐？', a: '以文字为主时，本站把每月 30–60 GB（含日常网页）作为规划起点，这是规划假设，不是实测。可以用流量顾问按自己的习惯估算。' },
+  { q: '为什么推荐先买月付？', a: '同一家机场在不同时段、不同宽带下表现差别很大。先买月付或最小档，在你最常用的时段多用几天，确认稳定后再考虑年付。' },
+  { q: '编辑推荐顺序是怎么来的？', a: `编辑展示顺序由本站编辑设定，不是测速、销量或 AI 实测排名；灵动云为第一编辑推荐，并与本站存在运营关系。需求匹配请用 AI 推荐助手，它不会强制置顶任何品牌。` },
+];
+
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${SITE.url}/ai-airport/`, description, inLanguage: 'zh-CN', dateModified: SITE.updated },
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: 'AI 工具用户机场编辑推荐（编辑展示顺序，非测速排名）', itemListElement: top5.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, url: `${SITE.url}/brands/${b.id}/` })) },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} description={description} crumbs={[{ name: 'AI工具机场', href: '/ai-airport/' }]} jsonld={jsonld} modified={SITE.updated}>
+  <header class="hero">
+    <span class="kicker">AI TOOLS × NETWORK · 选购清单</span>
+    <h1>AI 工具机场怎么选：使用 AI 需要满足哪些条件</h1>
+    <div class="summary-box">
+      <strong>一句话：</strong>机场只解决“网络连接”；能不能正常用 AI 工具，还要同时满足<strong>账号资格</strong>、<strong>地区政策</strong>和<strong>设备客户端</strong>三项条件。选机场时看四件事：你常用时段的稳定性、客户端是否覆盖你的设备、流量够不够、预算。下面把 {brands.length} 家机场的 AI 相关资料放在一张表里，本站不宣称任何机场“解锁”或“保证可用”某个 AI 平台。
+    </div>
+  </header>
+
+  <section class="section" aria-labelledby="h-cond">
+    <h2 id="h-cond">使用 AI 工具前的 4 个条件</h2>
+    <div class="grid grid-4" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      <div class="card"><h3>① 网络连接</h3><p class="small">能稳定连到 AI 服务商的服务器。这是机场解决的部分：看线路类型、常用地区节点、你常用时段的表现。</p><a class="small" href="/speedtest/">看时段实测 →</a></div>
+      <div class="card"><h3>② 账号资格</h3><p class="small">注册方式、手机号、付款与订阅由 AI 服务商规定。网络通了不代表账号能用，本站不提供绕过限制的方法。</p><a class="small" href="/ai-platforms/">AI 平台知识 →</a></div>
+      <div class="card"><h3>③ 地区政策</h3><p class="small">各服务商的支持地区名单不同、会调整。以官方页面为准，并遵守当地法律法规与单位规定。</p><a class="small" href="/ai-platforms/chatgpt/">以 ChatGPT 为例 →</a></div>
+      <div class="card"><h3>④ 设备、客户端与流量</h3><p class="small">机场客户端要覆盖你的电脑和手机；AI 浏览器、编程、绘图比纯对话更费流量。</p><a class="small" href="/compatibility/">查客户端兼容 →</a></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="h-needs">
+    <h2 id="h-needs">不同 AI 用法对网络的要求</h2>
+    <div class="table-wrap">
+      <table>
+        <caption class="small muted" style="caption-side:bottom;padding:8px;text-align:left">流量为规划假设，不是实测；请用 <a href="/ai/traffic-advisor/">流量顾问</a> 按自己的习惯估算。</caption>
+        <thead><tr><th scope="col">用法</th><th scope="col">选机场时最该看</th><th scope="col">流量规划</th></tr></thead>
+        <tbody>{needs.map((n) => <tr><th scope="row">{n.use}</th><td class="small">{n.focus}</td><td class="small">{n.traffic}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p class="small">AI 浏览器（例如 OpenAI 的 ChatGPT Atlas、Perplexity 的 Comet、Microsoft Edge 的 Copilot 模式）会让 AI 代你打开和读取网页，详见 <a href="/ai-platforms/ai-browser/">AI 浏览器使用条件与网络需求</a>。</p>
+  </section>
+
+  <section class="section" aria-labelledby="h-table">
+    <h2 id="h-table">{brands.length} 家机场 AI 相关资料对照</h2>
+    <p class="small muted">按编辑展示顺序排列（不是测速或 AI 实测排名）。“品牌列出的 AI 工具”来自各品牌资料，属于品牌说法；资料中提到 ChatGPT 的有 {countOf('ChatGPT')} 家、Claude {countOf('Claude')} 家、Gemini {countOf('Gemini')} 家。价格为标价，以官网结算为准。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th scope="col">#</th><th scope="col">机场</th><th scope="col">品牌列出的 AI 工具</th><th scope="col">支持系统</th><th scope="col">Clash 类客户端</th><th scope="col">时段实测</th><th scope="col" class="num">最低月付</th><th scope="col">优惠码</th></tr></thead>
+        <tbody>
+          {brands.map((b) => { const nt = nodeTestByBrand[b.id]; const c = couponByBrand[b.id]; return (
+            <tr>
+              <td class="num">{String(b.order).padStart(2, '0')}</td>
+              <th scope="row"><a href={`/brands/${b.id}/`}>{b.name}</a></th>
+              <td class="small">{b.aiTools ?? '资料未列'}</td>
+              <td class="small">{b.systems ?? '资料未列'}</td>
+              <td class="small">{STATUS_LABELS[b.clients.clash.status]}</td>
+              <td class="small" style="white-space:nowrap">{nt ? (nt.pending ? `${nt.slotStart} 待补` : <a href={`/brands/${b.id}/#nodetest`}>{nt.slotStart}–{nt.slotEnd}</a>) : '—'}</td>
+              <td class="num">{b.minMonthly ? `¥${b.minMonthly.value}` : '—'}</td>
+              <td class="small mono">{c?.code} {c?.discount?.replace(/（.*）/, '')}</td>
+            </tr>
+          ); })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section prose" style="max-width:none" aria-labelledby="h-how">
+    <h2 id="h-how">按需求怎么挑（3 步）</h2>
+    <ol>
+      <li><strong>定预算和流量：</strong>用 <a href="/ai/traffic-advisor/">流量顾问</a> 估算每月用量，再用 <a href="/ai/recommend/">AI 推荐助手</a> 按预算、流量、设备做硬性过滤——没有合适套餐时它不会强行推荐。</li>
+      <li><strong>看你常用的时段和地区：</strong>晚上 8–11 点最拥堵；参考 <a href="/speedtest/">时段测速</a> 和品牌页的测试记录，注意延迟不等于下载速度。</li>
+      <li><strong>核对客户端和账号条件：</strong>在 <a href="/compatibility/">兼容性查询</a> 确认你的系统；AI 服务的账号与地区条件到 <a href="/ai-platforms/">AI 平台知识页</a> 查看官方入口。先买月付验证，再考虑年付。</li>
+    </ol>
+  </section>
+
+  <section class="section" aria-labelledby="h-top5">
+    <h2 id="h-top5">编辑推荐前 5 家</h2>
+    <p class="small muted">编辑展示顺序，不是测速或 AI 可用性排名；灵动云为第一编辑推荐，与本站存在运营关系（<a href="/disclosure/">披露说明</a>）。</p>
+    <div class="grid grid-4" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+      {top5.map((b) => (
+        <div class="card">
+          <h3 style="margin-top:0"><a href={`/brands/${b.id}/`}>{String(b.order).padStart(2, '0')} {b.name}</a></h3>
+          <p class="small">{b.positioning}</p>
+          <p class="small muted">品牌列出的 AI 工具：{b.aiTools ?? '资料未列'}</p>
+          <AffiliateButton brandId={b.id} label={`${b.name}注册入口`} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <section class="section prose" style="max-width:none" aria-labelledby="h-faq">
+    <h2 id="h-faq">常见问题</h2>
+    {faqs.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <p class="small muted">资料来源：站长提供的品牌资料库（核实 {SITE.dataVerified}）与站长时段实测；本站未对任何品牌做 AI 平台可用性测试。AI 服务的账号与地区条件以各服务商官方说明为准，请遵守服务条款及当地法律法规。</p>
+  </section>
+</Base>

@@ -1,0 +1,157 @@
+---
+/** Airport GPT Intelligent Recommendation Engine 前端：阶段一收集需求 → 阶段二/三本地计算 → 阶段四 AI/模板解释 */
+interface Props { mode?: 'recommend' | 'report' }
+const { mode = 'recommend' } = Astro.props;
+---
+<form class="card" data-tool="recommend" data-mode={mode} novalidate aria-label="选购需求">
+  <h2 style="font-size:22px">第一阶段 · 填写需求</h2>
+  <div class="form-grid">
+    <div class="field"><label for="r-mb">月度预算（元）</label><input id="r-mb" name="monthlyBudget" type="number" min="0" step="1" inputmode="decimal" value="30" /></div>
+    <div class="field"><label for="r-yb">年度预算（元，可选）</label><input id="r-yb" name="yearlyBudget" type="number" min="0" step="1" inputmode="decimal" placeholder="不填则按月预算×12" /></div>
+    <div class="field"><label for="r-gb">每月流量需求（GB）</label><input id="r-gb" name="trafficGB" type="number" min="0" step="10" inputmode="numeric" value="100" /><span class="small muted">不确定？用 <a href="/ai/traffic-advisor/">流量顾问</a> 估算</span></div>
+    <div class="field"><label for="r-cycle">计费周期偏好</label>
+      <select id="r-cycle" name="cycle"><option value="any">不限（含季/半年/年/多年）</option><option value="monthly">只看月付</option><option value="yearly">只看年付</option><option value="onetime">一次性流量包</option></select>
+    </div>
+  </div>
+  <fieldset style="border:0;padding:0;margin:14px 0 0"><legend class="small muted">使用设备（资料未提及时默认不视为支持）</legend>
+    <div class="checks">
+      <label><input type="checkbox" name="devices" value="windows" /> Windows</label>
+      <label><input type="checkbox" name="devices" value="macos" /> macOS</label>
+      <label><input type="checkbox" name="devices" value="android" /> Android</label>
+      <label><input type="checkbox" name="devices" value="ios" /> iOS</label>
+    </div>
+  </fieldset>
+  <fieldset style="border:0;padding:0;margin:12px 0 0"><legend class="small muted">客户端 / 第三方订阅需求</legend>
+    <div class="checks">
+      <label><input type="checkbox" name="clients" value="clash" /> Clash 类</label>
+      <label><input type="checkbox" name="clients" value="shadowrocket" /> Shadowrocket</label>
+      <label><input type="checkbox" name="clients" value="v2ray" /> V2Ray 类</label>
+      <label><input type="checkbox" name="allowUnconfirmed" value="1" /> 允许“资料未确认”的品牌参与（降低匹配分）</label>
+    </div>
+  </fieldset>
+  <fieldset style="border:0;padding:0;margin:12px 0 0"><legend class="small muted">用途（仅用于解释，不改变筛选）</legend>
+    <div class="checks">
+      <label><input type="checkbox" name="uses" value="AI办公" checked /> AI办公</label>
+      <label><input type="checkbox" name="uses" value="AI编程" /> AI编程</label>
+      <label><input type="checkbox" name="uses" value="AI绘图/创作" /> AI绘图/创作</label>
+      <label><input type="checkbox" name="uses" value="影音" /> 影音</label>
+    </div>
+  </fieldset>
+  <details style="margin-top:14px"><summary>调整匹配权重（默认 25/25/20/15/10/5）</summary>
+    <div class="form-grid" style="margin-top:10px">
+      {[['budget', '预算匹配', 25], ['traffic', '流量匹配', 25], ['device', '设备兼容性', 20], ['client', '客户端需求', 15], ['cycle', '计费周期', 10], ['completeness', '资料完整程度', 5]].map(([k, l, v]) => (
+        <div class="field"><label for={`w-${k}`}>{l}：<output data-wout={k}>{v}</output></label><input id={`w-${k}`} type="range" min="0" max="60" value={v} data-weight={k} style="width:100%" /></div>
+      ))}
+    </div>
+    <p class="small muted">权重是本站需求匹配规则，不代表网络质量实测结果。</p>
+  </details>
+  <div class="actions" style="margin-top:16px">
+    <button type="submit" class="btn btn-primary">{mode === 'report' ? '生成选购报告' : '开始匹配'}</button>
+    <button type="reset" class="btn btn-ghost">重置</button>
+  </div>
+  <p class="small muted" data-error role="alert"></p>
+</form>
+
+<section aria-live="polite" data-rec-out style="margin-top:20px"></section>
+
+<script>
+  import { loadKB, $, $$, esc } from '../../scripts/kb';
+  import { recommend, type RecommendInput, type Candidate } from '../../lib/recommendation/engine';
+  import { CYCLE_LABELS } from '../../lib/types';
+  import { store, uid } from '../../scripts/store';
+  import type { ChatRoot } from '../../scripts/chat';
+
+  const form = $<HTMLFormElement>('[data-tool="recommend"]')!;
+  const out = $('[data-rec-out]')!;
+  const mode = form.dataset.mode;
+  let lastInput: RecommendInput | null = null;
+
+  $$<HTMLInputElement>('[data-weight]', form).forEach((r) => r.addEventListener('input', () => { $(`[data-wout="${r.dataset.weight}"]`, form)!.textContent = r.value; }));
+
+  function readInput(): RecommendInput | string {
+    const fd = new FormData(form);
+    const n = (k: string) => { const v = String(fd.get(k) ?? '').trim(); return v === '' ? null : Number(v); };
+    const mb = n('monthlyBudget'), yb = n('yearlyBudget'), gb = n('trafficGB');
+    if (mb == null && yb == null) return '请至少填写月度或年度预算';
+    if ([mb, yb, gb].some((x) => x != null && (!Number.isFinite(x) || x < 0))) return '预算与流量必须是非负数字';
+    if ((gb ?? 0) > 100000) return '流量需求数值过大';
+    const weights: Record<string, number> = {};
+    $$<HTMLInputElement>('[data-weight]', form).forEach((r) => { weights[r.dataset.weight!] = Number(r.value); });
+    return {
+      monthlyBudget: mb, yearlyBudget: yb, trafficGB: gb ?? 0,
+      devices: fd.getAll('devices') as RecommendInput['devices'],
+      clients: fd.getAll('clients') as RecommendInput['clients'],
+      cycle: String(fd.get('cycle')) as RecommendInput['cycle'],
+      allowUnconfirmed: fd.get('allowUnconfirmed') === '1',
+      uses: fd.getAll('uses').map(String),
+      weights,
+      limit: 5,
+    };
+  }
+
+  const cand = (c: Candidate, i: number) => `
+    <article class="result-card">
+      <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap">
+        <h3 style="margin:0;font-size:20px">${i + 1}. ${esc(c.brandName)} · ${esc(c.plan.name)}</h3>
+        <div><span class="score">${c.score}</span><span class="small muted"> 匹配分</span></div>
+      </div>
+      <div class="bar" style="margin:8px 0"><span style="width:${Math.min(100, c.score)}%"></span></div>
+      <p style="margin:0 0 6px"><strong>${CYCLE_LABELS[c.cycle]} ¥${c.price}</strong>${c.perMonth != null ? `（折合 ¥${c.perMonth}/月）` : ''} · ${esc(c.plan.trafficText)}</p>
+      <div class="small"><strong>匹配理由：</strong>${c.reasons.map(esc).join('；')}</div>
+      ${c.unmet.length ? `<div class="small" style="color:var(--warn)"><strong>未满足条件：</strong>${c.unmet.map(esc).join('；')}</div>` : ''}
+      <div class="small muted"><strong>使用限制：</strong>${c.limits.map(esc).join('；')}</div>
+      <div class="small muted"><strong>资料来源：</strong>${esc(c.source.file)}（核实 ${esc(c.source.verifiedAt || '—')}）${c.coupon ? ` · 优惠码 <button type="button" class="coupon" data-copy="${esc(c.coupon.code)}">${esc(c.coupon.code)}</button> ${esc(c.coupon.discount)}` : ''}</div>
+      <div class="actions" style="margin-top:8px"><a class="btn btn-sm" href="/brands/${c.brandId}/">查看品牌详情</a><button type="button" class="btn btn-sm" data-compare-add="${c.brandId}">＋对比</button><span data-aff="${c.brandId}"></span></div>
+    </article>`;
+
+  function toReportMd(input: RecommendInput, r: ReturnType<typeof recommend>): string {
+    const lines = [`# 机场选购报告（${new Date().toLocaleDateString('zh-CN')}）`, '', '## 需求摘要',
+      `- 月度预算：${input.monthlyBudget ?? '—'} 元；年度预算：${input.yearlyBudget ?? '—'} 元`,
+      `- 每月流量：约 ${input.trafficGB} GB；周期偏好：${input.cycle === 'any' ? '不限' : CYCLE_LABELS[input.cycle as 'monthly']}`,
+      `- 设备：${input.devices.join('、') || '未指定'}；客户端：${input.clients.join('、') || '未指定'}；用途：${(input.uses || []).join('、') || '—'}`, '',
+      '## 候选方案', '', '| # | 品牌 | 套餐 | 周期价格 | 折合月成本 | 匹配分 |', '|---|---|---|---|---|---|',
+      ...r.results.map((c, i) => `| ${i + 1} | ${c.brandName} | ${c.plan.name}（${c.plan.trafficText}） | ${CYCLE_LABELS[c.cycle]} ¥${c.price} | ${c.perMonth != null ? '¥' + c.perMonth : '—'} | ${c.score} |`), '',
+      '## 成本测算', ...r.results.map((c) => `- ${c.brandName} ${c.plan.name}：${c.perMonth != null ? `一年约 ¥${Math.round(c.perMonth * 12 * 100) / 100}` : `一次性 ¥${c.price}`}${c.coupon?.discount.startsWith('8折') ? `；如优惠码适用，折后约 ¥${Math.round(c.price * 0.8 * 100) / 100}（以结算为准）` : ''}`), '',
+      '## 风险与核对清单', '- 价格为历史公开档案标价，下单前核对结算页', '- 确认客户端与设备支持、第三方订阅政策', '- 网络连接 ≠ AI 账号资格 ≠ 服务地区政策', '- 建议先短周期验证，再考虑长周期', '',
+      '## 资料来源', `本站品牌资料库（核实 ${r.results[0]?.source.verifiedAt ?? '—'}）；匹配规则见 /methodology/。`, '', `> ${r.notice}`];
+    return lines.join('\n');
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const err = $('[data-error]', form)!;
+    const input = readInput();
+    if (typeof input === 'string') { err.textContent = input; return; }
+    err.textContent = '';
+    out.innerHTML = '<p class="muted">正在计算…</p>';
+    const kb = await loadKB();
+    const r = recommend({ brands: kb.brands, plans: kb.plans, coupons: kb.coupons }, input);
+    lastInput = input;
+    const rejectedSummary = r.rejected.slice(0, 20).map((x) => `<li>${esc(x.brandName)}：${x.reasons.map(esc).join('；') || '无符合条件的套餐'}</li>`).join('');
+    out.innerHTML = `
+      <div class="section-head"><h2 style="font-size:24px">第二/三阶段 · 匹配结果</h2><span class="small muted">共评估 ${r.totalCandidates} 个套餐周期组合</span></div>
+      <p class="notice">${esc(r.notice)}</p>
+      <div class="grid" style="margin-top:14px">${r.results.map(cand).join('') || ''}</div>
+      ${r.alternatives.length ? `<h3 style="margin-top:22px">其他可比较方案</h3><div class="table-wrap"><table><thead><tr><th>品牌</th><th>套餐</th><th class="num">价格</th><th class="num">匹配分</th></tr></thead><tbody>${r.alternatives.map((c) => `<tr><td><a href="/brands/${c.brandId}/">${esc(c.brandName)}</a></td><td>${esc(c.plan.name)}（${esc(c.plan.trafficText)}）</td><td class="num">${CYCLE_LABELS[c.cycle]} ¥${c.price}</td><td class="num">${c.score}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      <details style="margin-top:16px"><summary>未入选品牌及原因（${r.rejected.length}）</summary><ul class="small muted">${rejectedSummary}</ul></details>
+      <div class="actions" style="margin-top:16px"><button type="button" class="btn btn-primary" data-save-report>保存为选购报告（本机）</button><a class="btn" href="/account/">查看工作台</a></div>`;
+    for (const el of out.querySelectorAll<HTMLElement>('[data-aff]')) {
+      const l = kb.links[el.dataset.aff!];
+      if (l) el.innerHTML = `<a class="btn btn-sm btn-sponsored" href="${esc(l.url)}" rel="sponsored nofollow noopener noreferrer" target="_blank"${l.warning ? ` title="⚠ ${esc(l.warning)}"` : ''}>注册入口 · 推广${l.warning ? ' ⚠ 待核实' : ''}</a>`;
+    }
+    const md = toReportMd(input, r);
+    out.querySelector('[data-save-report]')!.addEventListener('click', (ev) => {
+      store.saveReport({ id: uid(), title: `选购报告 · ${input.monthlyBudget ?? input.yearlyBudget}元 · ${input.trafficGB}GB`, markdown: md, created: Date.now() });
+      (ev.target as HTMLButtonElement).textContent = '已保存到本机工作台 ✓';
+    });
+    if (mode === 'report') {
+      const { renderMarkdown } = await import('../../lib/markdown');
+      out.insertAdjacentHTML('beforeend', `<article class="card prose" style="margin-top:20px;max-width:none"><div class="small muted">本地模板生成的报告（非大模型）</div>${renderMarkdown(md)}</article>`);
+    }
+    out.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // 供 AI 解释面板读取当前需求
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ recommendInput: lastInput ?? readInput(), prefix: '' });
+</script>

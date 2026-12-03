@@ -1,0 +1,12 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import RecommendTool from '../../../components/tools/RecommendTool.astro';
+---
+<ToolPage title="AI选购报告 - 机场选购分析报告生成" description="AI选购报告：填写预算、流量、设备与周期后，基于推荐引擎结果生成包含需求摘要、候选方案、成本测算、风险核对清单与资料来源的个人选购报告，只保存在本机浏览器。" h1="AI 选购报告" summary="一键生成包含需求摘要、候选方案、成本测算与核对清单的个人报告；报告只保存在你的浏览器，不公开、不被索引。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '选购报告', href: '/ai/reports/' }]} toolId="reports">
+  <RecommendTool mode="report" />
+  <section class="section"><h2>用 AI 模型生成完整报告（需站长启用 API）</h2>
+    <p class="muted">AI 报告基于同一份推荐引擎结果撰写，不会改变候选方案。本地模式下请使用上方的模板报告。</p>
+    <ChatPanel task="reports" persist={false} chips={['根据我的需求生成完整选购报告']} placeholder="补充你的特殊需求，然后生成报告" />
+  </section>
+</ToolPage>

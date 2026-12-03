@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import NodeTestCard from '../../components/brands/NodeTestCard.astro';
+import AffiliateButton from '../../components/brands/AffiliateButton.astro';
+import { nodeTests, nodeTestNote, getBrand, brands } from '../../lib/data';
+import { SITE } from '../../lib/site';
+
+const done = nodeTests.filter((t) => !t.pending);
+const pending = nodeTests.filter((t) => t.pending);
+const untested = brands.filter((b) => !nodeTests.some((t) => t.brandId === b.id));
+const title = '机场节点实测：7 个北京时间时段的延迟与适合人群';
+const description = `按北京时间 7 个时段整理的机场节点延迟实测（站长提供）：${done.map((t) => `${getBrand(t.brandId)!.name} ${t.slotStart}`).join('、')}，含响应率、各地区平均延迟与适合人群，延迟不等于下载速度。`;
+const faqs = [
+  { q: '这些时段测速能横向比较哪家更快吗？', a: '不能。每个品牌只在一个时段测试，测试日期、时段和网络环境都不同；凌晨低峰与晚间高峰的拥堵程度差别很大。它回答的是“这个品牌在这个时段表现如何、适合谁”，而不是排名。' },
+  { q: '客户端里显示的延迟（ms）代表什么？', a: '代表客户端到节点的连接延迟，数值越低连接响应越快。它不等于下载速度、不包含带宽吞吐测试，也不代表长期在线率。看视频、下载大文件还要看带宽。' },
+  { q: '响应率低于 100% 是什么意思？', a: '测试时有节点超时没有返回读数。平均延迟只统计有读数的节点，不含超时节点。单次超时不代表节点长期不可用，但如果你主要用某个地区（例如日本），应留意该地区的超时情况。' },
+  { q: '浪网为什么没有数据？', a: '浪网对应 22:00–23:00 时段，站长原图尚未上传，本页只保留该时段的使用建议，数据补齐后再更新。' },
+];
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url: `${SITE.url}/speedtest/`, description, inLanguage: 'zh-CN', dateModified: SITE.updated },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} description={description} crumbs={[{ name: '时段测速', href: '/speedtest/' }]} jsonld={jsonld} modified={SITE.updated}>
+  <header class="hero">
+    <span class="kicker">NODE TESTS · 北京时间 UTC+8</span>
+    <h1>机场节点实测（全时段）</h1>
+    <div class="summary-box">
+      <strong>一句话：</strong>站长把 {nodeTests.length} 家机场分别放在北京时间 {nodeTests.length} 个时段测试（中国测试，不含具体省市），记录节点数、响应率与各地区延迟，并据此给出“哪个时段用、适合谁”的建议。目前 {done.length} 个时段已有数据，{pending.length} 个待补原图。延迟不等于下载速度；不同时段不能横向排名。
+    </div>
+  </header>
+
+  <section class="section">
+    <h2>时段对照表</h2>
+    <div class="table-wrap">
+      <table>
+        <caption class="small muted" style="caption-side:bottom;padding:8px;text-align:left">{nodeTestNote}</caption>
+        <thead><tr><th scope="col">北京时间</th><th scope="col">机场</th><th scope="col">网络时段</th><th scope="col" class="num">节点 / 响应</th><th scope="col" class="num">响应率</th><th scope="col" class="num">平均延迟</th><th scope="col">建议主力时段</th></tr></thead>
+        <tbody>
+          {nodeTests.map((t) => { const b = getBrand(t.brandId)!; return (
+            <tr>
+              <td class="mono" style="white-space:nowrap">{t.slotStart}–{t.slotEnd}</td>
+              <th scope="row"><a href={`#slot-${b.id}`}>{b.name}</a></th>
+              <td class="small">{t.period}</td>
+              <td class="num">{t.pending ? '待补' : `${t.totalNodes} / ${t.responded}`}</td>
+              <td class="num">{t.pending ? '—' : `${t.responseRate}%`}</td>
+              <td class="num">{t.pending ? '—' : `${t.avgMs} ms`}</td>
+              <td class="small">{t.hours}</td>
+            </tr>
+          ); })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section prose" style="max-width:none">
+    <h2>怎么读这些数据</h2>
+    <ul>
+      <li><strong>先看你常用的时段。</strong>晚上 8–10 点是国际出口最拥堵的时段，白天或凌晨表现好不代表晚高峰同样好。</li>
+      <li><strong>再看你常用的地区。</strong>例如梯子云本次日本只有 1 个节点且超时，主要用日本节点的人要留意；飞猫云本次只测了 19 个精简节点。</li>
+      <li><strong>延迟只是一项指标。</strong>它不含带宽吞吐测试；4K 视频、大文件下载还取决于节点带宽、你的宽带和设备。</li>
+      <li><strong>先短周期验证。</strong>任何测试都只代表当次环境，建议先买月付或最小档，在自己的网络和时段多用几天。</li>
+    </ul>
+  </section>
+
+  {nodeTests.map((t) => (
+    <div class="section" style="padding-top:0">
+      <NodeTestCard test={t} showBrand headingLevel={2} />
+      <div class="actions" style="margin-top:-4px">
+        <a class="btn" href={`/brands/${t.brandId}/`}>{getBrand(t.brandId)!.name}完整资料</a>
+        <AffiliateButton brandId={t.brandId} label={`${getBrand(t.brandId)!.name}注册入口`} />
+      </div>
+    </div>
+  ))}
+
+  <section class="section prose" style="max-width:none">
+    <h2>尚无时段测速的品牌</h2>
+    <p>以下 {untested.length} 家暂未纳入时段节点实测，其中部分品牌页有品牌方提供的 MiaoKo 测速或其他检测记录：{untested.map((b, i) => <>{i > 0 && '、'}<a href={`/brands/${b.id}/#tests`}>{b.name}</a></>)}。</p>
+    <h2>常见问题</h2>
+    {faqs.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <p class="small muted">数据来源：站长提供的原套餐节点测试图整理（jichangjiedian.blog 出图），本站未独立复测，也不保证任何品牌在其他时段或你的网络环境下有相同表现。编辑展示顺序与测速无关，见 <a href="/methodology/">推荐方法</a> 与 <a href="/disclosure/">推广声明</a>（灵动云与本站存在运营关系）。</p>
+  </section>
+</Base>

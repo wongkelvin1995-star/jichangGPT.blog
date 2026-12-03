@@ -1,0 +1,42 @@
+---
+import BrandSelect from './BrandSelect.astro';
+---
+<div class="card" data-tool="pricing">
+  <div class="form-grid">
+    <BrandSelect id="pa-brand" label="选择要分析的品牌" />
+    <div class="field"><label for="pa-coupon">是否按已确认优惠码计算折后价</label><select id="pa-coupon"><option value="0">否（显示标价）</option><option value="1">是（仅折扣已确认的品牌）</option></select></div>
+  </div>
+  <div data-pa-out style="margin-top:16px"></div>
+</div>
+<script>
+  import { loadKB, $, esc, qs } from '../../scripts/kb';
+  import { CYCLE_LABELS, CYCLE_MONTHS, type Cycle } from '../../lib/types';
+  import { costPerGB, discounted, round2 } from '../../lib/calculators';
+  import type { ChatRoot } from '../../scripts/chat';
+  const sel = $<HTMLSelectElement>('#pa-brand')!;
+  const cp = $<HTMLSelectElement>('#pa-coupon')!;
+  const out = $('[data-pa-out]')!;
+  const q = qs('brand'); if (q) sel.value = q;
+  async function render() {
+    const kb = await loadKB();
+    const b = kb.brands.find((x) => x.id === sel.value)!;
+    const c = kb.coupons[b.id];
+    const useCoupon = cp.value === '1';
+    const rows: string[] = [];
+    for (const p of kb.plans[b.id] || []) {
+      for (const cy of Object.keys(p.prices) as Cycle[]) {
+        const v = p.prices[cy];
+        if (!v) continue;
+        const pm = cy === 'onetime' ? null : round2(v.value / CYCLE_MONTHS[cy as Exclude<Cycle, 'onetime'>]);
+        const gb = costPerGB(p, cy);
+        const d = useCoupon && !v.from ? discounted(v.value, c) : null;
+        rows.push(`<tr><td>${esc(p.name)}</td><td>${esc(p.trafficText)}</td><td>${CYCLE_LABELS[cy]}</td><td class="num">¥${v.value}${v.from ? '起' : ''}</td><td class="num">${pm != null ? '¥' + pm : '—'}</td><td class="num">${gb != null ? '¥' + gb : '—'}</td>${useCoupon ? `<td class="num">${d != null ? '¥' + d : '—'}</td>` : ''}</tr>`);
+      }
+    }
+    out.innerHTML = `<div class="table-wrap"><table><thead><tr><th>套餐</th><th>流量</th><th>周期</th><th class="num">标价</th><th class="num">折合月成本</th><th class="num">每GB成本</th>${useCoupon ? '<th class="num">折后价*</th>' : ''}</tr></thead><tbody>${rows.join('')}</tbody></table></div>
+      <p class="small muted">计算式：折合月成本 = 周期总价 ÷ 月数；每GB成本 = 月成本 ÷ 每月流量（一次性包 = 总价 ÷ 总量）。${useCoupon ? (c?.discountRate ? `*折后价 = 标价 × ${c.discountRate}（${esc(c.discount)}，适用套餐以结算为准）。` : '*该品牌折扣比例未确认，不计算折后价。') : ''} 来源：本站资料库（核实 ${esc(b.verifiedAt || '—')}）。</p>`;
+  }
+  sel.addEventListener('change', render); cp.addEventListener('change', render); render();
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ brandIds: [sel.value] });
+</script>

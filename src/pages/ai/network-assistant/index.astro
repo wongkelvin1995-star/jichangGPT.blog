@@ -1,0 +1,24 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+const terms = [
+  ['机场', '中文网络语境中对提供代理节点订阅服务的商家的俗称，通常按流量与周期收费。'],
+  ['IPLC / IEPL', '国际私有专线与以太网专线的说法；品牌宣传使用该词不代表本站验证过其物理线路。'],
+  ['BGP 中转', '通过多线路接入的中转服务器转发流量的方式，具体质量取决于实现与负载。'],
+  ['延迟与带宽', '延迟是往返时间（ms），带宽是单位时间可传输的数据量（Mbps）；低延迟不等于高带宽，不能互相换算。'],
+  ['协议', 'SS、VLESS、Trojan 等是客户端与服务器之间的传输协议，客户端需支持对应协议。'],
+  ['订阅链接', '客户端用来获取节点配置的私人链接，等同账号凭据，不应公开或交给任何 AI。'],
+  ['流量重置', '周期套餐通常每月重置可用额度；一次性包为总量，用完即止。'],
+  ['节点倍率', '部分服务对特定节点按倍数扣减流量；本站资料库多数品牌未记录倍率信息。'],
+];
+const faq = [
+  { q: '网络连接正常就能用 AI 平台吗？', a: '不一定。网络连接、AI 账号资格、服务商公布的支持地区与政策是三件不同的事，需要分别确认，并遵守服务商条款与当地法律法规。' },
+  { q: '延迟低就代表速度快吗？', a: '不代表。延迟反映响应时间，带宽决定传输量；第三方延迟记录不能换算成下载速度，也不代表当前表现。' },
+];
+---
+<ToolPage title="AI网络知识助手 - AI网络问答与机场术语解释" description="AI网络知识助手：解释机场、IPLC/IEPL、BGP中转、延迟与带宽、协议、订阅链接、流量重置等网络服务基础概念，帮助用户读懂套餐资料，保持中立科普。" h1="AI 网络知识助手" summary="用通俗语言解释网络服务选购中常见的术语与概念，帮助你读懂品牌资料；不提供违法或规避监管的操作指导。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '网络知识助手', href: '/ai/network-assistant/' }]} faq={faq} toolId="network-assistant">
+  <section class="grid grid-2" style="margin-bottom:20px">
+    {terms.map(([t, d]) => <article class="card"><h2 style="font-size:19px">{t}</h2><p class="muted" style="margin:0">{d}</p></article>)}
+  </section>
+  <ChatPanel task="network-assistant" chips={['IPLC 和 BGP 有什么区别？', '为什么订阅链接不能给别人？', '延迟和带宽是什么关系？']} placeholder="问一个网络概念…" />
+</ToolPage>

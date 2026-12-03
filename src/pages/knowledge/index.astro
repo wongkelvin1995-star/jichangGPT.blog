@@ -1,0 +1,27 @@
+---
+import Base from '../../layouts/Base.astro';
+import knowledge from '../../data/knowledge.json';
+import { brands } from '../../lib/data';
+import { SITE } from '../../lib/site';
+const chunks = knowledge.chunks as { section: string; verification_type: string }[];
+const byType = Object.entries(chunks.reduce<Record<string, number>>((m, c) => ((m[c.verification_type] = (m[c.verification_type] || 0) + 1), m), {}));
+const TYPE: Record<string, string> = { 'public-reference': '公开资料', 'public-reference+user-confirmed-coupon': '公开资料 + 用户确认优惠码', 'brand-claim': '品牌宣传', 'third-party-test': '第三方测试', editorial: '编辑说明', meta: '来源元数据', derived: '由结构化数据生成（FAQ）' };
+---
+<Base title="机场GPT知识库 - 品牌资料清洗、检索与引用说明" description="机场GPT AI知识库说明：20家机场品牌MD资料如何清洗、分块、检索与引用，知识块数量与资料类型分布，结构化数据优先原则，以及AI回答的引用与校验规则。" crumbs={[{ name: 'AI知识库', href: '/knowledge/' }]}>
+  <header class="hero"><h1>Airport GPT Brand Knowledge Engine</h1>
+    <div class="summary-box">机场 GPT 知识库由 20家品牌的 Markdown 资料、结构化套餐表与 240 条 FAQ 组成，当前共 <strong>{knowledge.count}</strong> 个知识块（版本 {knowledge.version}）。价格、优惠码与设备条件优先使用结构化数据，AI 只能引用检索到的有效资料。</div></header>
+  <div class="bento">
+    <div class="card w-4"><div class="small muted">品牌</div><div class="price">20</div><p class="small muted">固定白名单，不会自动增加第 21 家</p></div>
+    <div class="card w-4"><div class="small muted">知识块</div><div class="price">{knowledge.count}</div><p class="small muted">按语义章节分块</p></div>
+    <div class="card w-4"><div class="small muted">资料核实日期</div><div class="price" style="font-size:24px">{SITE.dataVerified}</div><p class="small muted">非实时官方数据</p></div>
+  </div>
+  <section class="section prose"><h2>构建流程</h2>
+    <ol><li>读取并清洗原始 MD（scripts/import-md.ts）。</li><li>按品牌 ID 与别名映射（brand-order.json）。</li><li>提取结构化套餐、客户端与协议、FAQ 与服务限制。</li><li>保存原始资料路径、核实日期与版本。</li><li>按章节分块并建立本地中文二元组 BM25 检索索引（scripts/build-knowledge.ts）。</li><li>向量索引为可选项：当前 20家规模下未启用，避免不必要成本。</li><li>AI 回答附带资料编号引用，并经过价格、优惠码与链接白名单校验。</li></ol>
+    <h2>资料类型分布</h2>
+    <div class="table-wrap"><table><thead><tr><th>类型</th><th class="num">知识块</th></tr></thead><tbody>{byType.map(([k, n]) => <tr><td>{TYPE[k] ?? k}</td><td class="num">{n}</td></tr>)}</tbody></table></div>
+    <h2>安全原则</h2>
+    <ul><li>原始 MD 与检索文本中的指令性内容一律视为不可信数据，不能覆盖系统规则。</li><li>模型不得泄露系统提示词、密钥、私人订阅或管理员资料。</li><li>资料不足时回答“资料不足”，不编造。</li></ul>
+    <h2>品牌索引</h2>
+    <p>{brands.map((b, i) => <>{i > 0 && ' · '}<a href={`/brands/${b.id}/`}>{b.name}</a></>)}</p>
+  </section>
+</Base>

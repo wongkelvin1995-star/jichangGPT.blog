@@ -1,0 +1,207 @@
+---
+import Base from '../../layouts/Base.astro';
+import PlanTable from '../../components/pricing/PlanTable.astro';
+import AffiliateButton from '../../components/brands/AffiliateButton.astro';
+import NodeTestCard from '../../components/brands/NodeTestCard.astro';
+import { brands, plansByBrand, couponByBrand, linkByBrand, sourcesByBrand, nodeTestByBrand } from '../../lib/data';
+import { brandFaqs } from '../../lib/faq/brandFaq';
+import { CLIENT_LABELS, STATUS_LABELS, type ClientKey } from '../../lib/types';
+import { SITE, brandColor } from '../../lib/site';
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return brands.map((b) => ({ params: { id: b.id } }));
+}
+const { id } = Astro.params;
+const b = brands.find((x) => x.id === id)!;
+const plans = plansByBrand[b.id];
+const coupon = couponByBrand[b.id];
+const link = linkByBrand[b.id];
+const src = sourcesByBrand[b.id];
+const faqs = brandFaqs(b, plans, coupon);
+const articles = (await getCollection('articles')).filter((a) => a.data.brand === b.id);
+const idx = brands.findIndex((x) => x.id === b.id);
+const N = brands.length;
+const prev = brands[(idx + N - 1) % N], next = brands[(idx + 1) % N];
+const keys = Object.keys(CLIENT_LABELS) as ClientKey[];
+const nt = nodeTestByBrand[b.id];
+const otherTests = (b.testRecords ?? []).filter((r) => r.kind !== '宽带节点实测图');
+const sup = b.support;
+const ci = b.couponInfo;
+const fmt = (n: number | null) => (n == null ? '—' : n.toLocaleString('zh-CN'));
+
+const FIELD_LABELS: Record<string, string> = {
+  f01_name: '品牌名称', f02_nameEn: '英文名称', f03_aliases: '品牌别名', f05_positioning: '品牌定位', f06_history: '发展资料', f07_official: '官方网址',
+  f09_minMonthly: '最低记录月付（元）', f10_minYearly: '最低记录年付（元）', f12_yearlyMonthlyAvg: '年付月均成本（元，计算）', f13_onetime: '一次性套餐', f15_resetCycle: '流量重置周期', f16_validity: '流量有效期',
+  f17_lineType: '线路类型（说法）', f18_nodeCount: '节点数量', f19_nodeRegions: '节点地区（说法）', f20_nodeMultiplier: '节点倍率', f21_protocols: '支持协议', f29_thirdPartySub: '第三方订阅政策',
+  f30_deviceLimit: '设备及账号限制', f31_payment: '支付方式', f32_support: '客服支持', f33_coupon: '优惠码', f34_couponTerms: '优惠适用条件', f35_audience: '适用人群', f36_aiScenario: 'AI使用场景参考', f39_limits: '服务限制', f40_sourceMeta: '数据来源、核查日期及版本',
+};
+const STATUS_TEXT: Record<string, string> = { 'user-confirmed': '用户确认', 'public-reference': '公开资料', 'brand-claim': '品牌宣传', 'third-party-test': '第三方测试', computed: '计算值', editorial: '本站说明', meta: '元数据', unclear: '资料不明确', unknown: '未确认' };
+const fieldRows = Object.entries(FIELD_LABELS).map(([k, label]) => ({ label, ...(b.fields?.[k] ?? { value: null, status: 'unknown' }) }));
+
+const title = `${b.name}机场${b.nameEn !== b.name ? `（${b.nameEn}）` : ''}：套餐价格、优惠码、节点测速与客户端`;
+const desc = `${b.name}资料：月付${b.minMonthly ? `¥${b.minMonthly.value}（${b.minMonthly.traffic}）` : '未记录'}起、年付${b.minYearly ? `¥${b.minYearly.value}` : '未记录'}起，优惠码${coupon?.code ?? '—'}，含${plans.length}个套餐${nt && !nt.pending ? `、${nt.slotStart}–${nt.slotEnd}时段节点实测` : ''}、客户端政策、客服与购买流程。`;
+const url = `${SITE.url}/brands/${b.id}/`;
+const jsonld = [
+  { '@context': 'https://schema.org', '@type': 'WebPage', name: title, url, description: desc, dateModified: b.verifiedAt, inLanguage: 'zh-CN', about: { '@type': 'Brand', name: b.name, alternateName: [b.nameEn, ...b.aliases].filter(Boolean) } },
+  { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={title} description={desc} crumbs={[{ name: '品牌库', href: '/brands/' }, { name: b.name, href: `/brands/${b.id}/` }]} jsonld={jsonld} modified={b.verifiedAt ?? undefined}>
+  <header class="hero" style="padding-bottom:10px">
+    <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+      <div class="brand-logo" style={`width:64px;height:64px;font-size:28px;background:${brandColor(b.order)}`} role="img" aria-label={`${b.name} 文字标识`}>{b.name.slice(0, 1)}</div>
+      <div>
+        <span class="kicker">编辑展示顺序 #{String(b.order).padStart(2, '0')}（非测速排名）</span>
+        <h1 style="font-size:clamp(28px,4vw,44px);margin:0">{b.name}{b.nameEn !== b.name && <span class="muted" style="font-size:.55em"> {b.nameEn}</span>}</h1>
+      </div>
+    </div>
+    <div class="summary-box" style="margin-top:16px">
+      <strong>摘要：</strong>{b.name}在本站资料库中的定位为“{b.positioning}”。最低记录月付 {b.minMonthly ? `¥${b.minMonthly.value}（${b.minMonthly.plan}，${b.minMonthly.traffic}）` : '未记录'}，最低记录年付 {b.minYearly ? `¥${b.minYearly.value}（${b.minYearly.plan}，折合 ¥${b.minYearly.perMonth}/月）` : '未记录'}；优惠码 {coupon?.code}（{coupon?.discount}）。{nt && !nt.pending && `站长提供的 ${nt.slotStart}–${nt.slotEnd} 时段节点测试：${nt.totalNodes} 个节点、响应率 ${nt.responseRate}%、平均延迟 ${nt.avgMs} ms。`}价格为资料库标价（{b.verifiedAt} 更新），以结算页为准。
+      {b.flagship && <p style="margin:8px 0 0"><strong>披露：</strong>灵动云为本站第一编辑推荐品牌，并与本站存在运营关系；该推荐不代表实测性能第一，也不代表 ChatGPT/Claude 等 AI 服务连接表现最好。</p>}
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href={`/ai/brand-assistant/?brand=${b.id}`}>🤖 AI 品牌问答</a>
+      <a class="btn" href={`/ai/pricing-analysis/?brand=${b.id}`}>📊 AI 套餐分析</a>
+      <button type="button" class="btn" data-compare-add={b.id}>⚖️ 加入 AI 对比</button>
+      <button type="button" class="btn" data-fav={`brand:${b.id}`} aria-label={`收藏${b.name}`}>☆</button>
+      <AffiliateButton brandId={b.id} label={`${b.name}注册入口`} size="md" />
+    </div>
+    {link.warning && <p class="notice warn" style="margin-top:12px">⚠️ 入口核验提示：{link.warning}</p>}
+  </header>
+
+  <div class="layout-2">
+    <article class="prose" style="max-width:none">
+      <h2 id="overview">{b.name}品牌概况</h2>
+      {b.intro && b.intro.split('\n').filter((p) => !/^【.+】$/.test(p)).map((p) => <p>{p}</p>)}
+      <ul>
+        {b.founded && <li><strong>成立时间（品牌说法）：</strong>{b.founded}</li>}
+        {b.advantage && <li><strong>主要优势（品牌资料）：</strong>{b.advantage}</li>}
+        {b.audience && <li><strong>适合人群（品牌资料）：</strong>{b.audience}</li>}
+        {b.official && <li><strong>官网：</strong><span class="mono" style="overflow-wrap:anywhere">{b.official}</span></li>}
+      </ul>
+      <p class="small muted">品牌概况整理自资料库（{b.verifiedAt} 更新）中的品牌自述，属于品牌说法，本站未逐项核验。</p>
+
+      {nt && (
+        <>
+          <h2 id="nodetest">{nt.slotStart ? `${nt.slotStart}–${nt.slotEnd} 时段节点实测` : '时段节点实测'}</h2>
+          <p>站长按“一个品牌对应一个北京时间时段”整理了原套餐节点测试图，用来回答“这个机场在哪个时段用、适合谁”。<a href="/speedtest/">查看全部 7 个时段对照</a>。</p>
+          <NodeTestCard test={nt} />
+        </>
+      )}
+
+      <h2 id="plans">{b.name}套餐与价格</h2>
+      <p>以下为资料库记录的全部 {plans.length} 个档位（人民币，未折扣标价；“—”表示资料未列此周期，不代表免费或停售）。年付小包、不限时流量包与独享 / 定制套餐已单独标注。</p>
+      <PlanTable plans={plans} caption={`来源：${src.file}（${b.verifiedAt} 更新）；以官网结算页为准`} />
+      {b.notes.length > 0 && <div class="notice warn" style="margin-top:12px">{b.notes.map((n) => <p style="margin:0">{n}</p>)}</div>}
+
+      {b.trafficRules && b.trafficRules.length > 0 && (
+        <>
+          <h3 id="traffic">流量规则</h3>
+          <ul>{b.trafficRules.map((r) => <li>{r}</li>)}</ul>
+        </>
+      )}
+
+      <h2 id="coupon">优惠码</h2>
+      <p>优惠码 <button type="button" class="coupon" data-copy={coupon.code}>{coupon.code}</button>：{coupon.discount}。</p>
+      <ul>
+        {ci?.applies && <li><strong>适用套餐：</strong>{ci.applies}</li>}
+        {ci?.excludes && <li><strong>不适用：</strong>{ci.excludes}</li>}
+        {ci?.limits && <li><strong>使用限制：</strong>{ci.limits}</li>}
+        <li><strong>使用方法：</strong>{ci?.howTo ?? '在结算页优惠码栏填写，实付金额以结算页显示为准'}</li>
+      </ul>
+      {coupon.discountRate ? <p class="small muted">折后价 = 标价 × {coupon.discountRate}，仅在套餐适用时成立，可用 <a href={`/tools/calculator/?brand=${b.id}`}>套餐计算器</a> 计算。</p> : <p class="small muted">该品牌折扣比例未确认，本站不计算折后价。</p>}
+
+      <h2 id="clients">设备与客户端</h2>
+      <ul>
+        {b.deviceText && <li><strong>设备数：</strong>{b.deviceText}</li>}
+        {b.systems && <li><strong>支持系统：</strong>{b.systems}</li>}
+        {b.subscription && <li><strong>订阅链接：</strong>{b.subscription}</li>}
+        {b.thirdParty && <li><strong>第三方客户端：</strong>{b.thirdParty}</li>}
+      </ul>
+      <div class="table-wrap"><table><thead><tr><th>平台 / 客户端</th><th>资料状态</th><th>依据</th></tr></thead><tbody>
+        {keys.map((k) => <tr><td>{CLIENT_LABELS[k]}</td><td>{STATUS_LABELS[b.clients[k].status]}</td><td class="small muted">{b.clients[k].note ?? '公开资料未提及'}</td></tr>)}
+      </tbody></table></div>
+      <p class="small muted">客户端只从官网下载；网上出售的订阅链接或网盘分发的客户端均非官方渠道。资料源另收录 2026-11-06 公告：多数品牌因安全原因暂停提供第三方订阅链接，推荐官网客户端，已购套餐不受影响，详见 <a href="/clients/">客户端兼容中心</a>。</p>
+
+      <h2 id="network">线路、地区与协议（品牌说法）</h2>
+      <ul>
+        <li><strong>线路：</strong>{b.line ?? '未确认'}</li>
+        <li><strong>地区/节点：</strong>{b.regions ?? '未确认'}</li>
+        <li><strong>协议：</strong>{b.protocols ?? '未确认'}</li>
+        {b.multiplier && <li><strong>倍率：</strong>{b.multiplier}</li>}
+      </ul>
+
+      <h2 id="ai">流媒体与 AI 使用参考</h2>
+      <ul>
+        {b.streaming && <li><strong>品牌列出的流媒体：</strong>{b.streaming}</li>}
+        {b.aiTools && <li><strong>品牌列出的 AI 工具：</strong>{b.aiTools}</li>}
+        {(b.mediaNotes ?? []).filter((x) => !/^说明[：:]/.test(x)).map((x) => <li class="small">{x}</li>)}
+      </ul>
+      <p>以上列表是品牌说法或单次检测记录，<strong>不是</strong>本站的解锁结论。本站没有对{b.name}做 ChatGPT、Claude、Gemini 等 AI 平台可用性测试；连通性检测只代表当次能否连通，不等于能使用付费功能，也不代表持续可用。AI 使用需要分别确认网络连接条件、AI 账号资格与服务商公布的地区政策。流量可用 <a href="/ai/traffic-advisor/">AI 流量顾问</a> 估算。</p>
+
+      <h2 id="tests">其他测速与检测记录</h2>
+      {otherTests.length ? otherTests.map((r) => (
+        <div class="card" style="margin:12px 0">
+          <h3 style="margin-top:0;font-size:17px">{r.kind}<span class="muted small" style="font-weight:400"> · {r.header}</span></h3>
+          {r.speedRegions.length > 0 && (
+            <div class="table-wrap"><table>
+              <thead><tr><th scope="col">地区</th><th scope="col" class="num">节点</th><th scope="col" class="num">速度中位数</th><th scope="col" class="num">约合</th><th scope="col" class="num">TLS 延迟中位数</th></tr></thead>
+              <tbody>{r.speedRegions.map((s) => <tr><th scope="row">{s.region}</th><td class="num">{s.nodes}</td><td class="num">{fmt(s.medianMBs)} MB/s</td><td class="num">{fmt(s.mbps)} Mbps</td><td class="num">{s.tlsMs} ms</td></tr>)}</tbody>
+            </table></div>
+          )}
+          <ul class="small" style="margin-bottom:0">{r.lines.map((l) => <li>{l.key ? <><strong>{l.key}：</strong>{l.value}</> : l.value}</li>)}</ul>
+        </div>
+      )) : <p>{nt ? '除上方时段节点实测外，暂无其他测试记录。' : `暂无测试记录（资料状态：${b.testsPending ?? '待观察'}）。`}</p>}
+      <p class="small muted">测试记录由站长或品牌方提供，本站未独立复测；测速线路、时段、协议各不相同，不能代表当前表现，也不能跨品牌同条件比较。</p>
+
+      <h2 id="support">客服、付款与退款</h2>
+      <ul>
+        {sup?.channels && <li><strong>客服渠道：</strong>{sup.channels}</li>}
+        {sup?.hours && <li><strong>客服时间：</strong>{sup.hours}</li>}
+        {sup?.payment && <li><strong>付款方式：</strong>{sup.payment}</li>}
+        {sup?.refund && <li><strong>退款：</strong>{sup.refund}</li>}
+        {sup?.trial && <li><strong>试用：</strong>{sup.trial}</li>}
+        {(sup?.other ?? []).map((x) => <li>{x}</li>)}
+        {sup?.antiScam && <li><strong>防骗提醒：</strong>{sup.antiScam}</li>}
+      </ul>
+      {!sup?.channels && !sup?.payment && !sup?.refund && <p class="small muted">资料库未记录客服渠道、付款或退款方式，请在官网或客服处确认。</p>}
+
+      {b.purchaseSteps && b.purchaseSteps.length > 0 && (
+        <>
+          <h2 id="buy">购买流程</h2>
+          <ol>{b.purchaseSteps.map((s) => <li>{s.replace(/（可通过推广链接进入）/, '')}</li>)}</ol>
+          <p class="small muted">首次购买建议先选短周期，在自己常用的时段（例如晚高峰）多用几天，确认满意再考虑长周期。</p>
+        </>
+      )}
+
+      <h2 id="fields">40 项资料字段状态</h2>
+      <div class="table-wrap"><table><thead><tr><th>字段</th><th>内容</th><th>资料类型</th></tr></thead><tbody>
+        {fieldRows.map((r) => <tr><td style="white-space:nowrap">{r.label}</td><td class="small">{r.value == null || r.value === '' ? <span class="muted">资料不足</span> : String(r.value)}</td><td><span class="tag">{STATUS_TEXT[r.status] ?? r.status}</span></td></tr>)}
+      </tbody></table></div>
+
+      <h2 id="faq">{b.name}常见问题</h2>
+      {faqs.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+
+      <h2 id="sources">资料来源与核查说明</h2>
+      <ul class="small">
+        <li>本站资料库：{src.file}（资料库更新 {src.verifiedAt}，站点版本 {SITE.updated}）</li>
+        {src.urls.map((u) => <li>资料中出现的网址：<span class="mono" style="overflow-wrap:anywhere">{u}</span>（非官方实时数据）</li>)}
+        {nt && <li>时段节点实测：站长提供的原套餐节点测试图整理（{nt.source ?? '站长提供'}），本站未独立复测。</li>}
+        <li>优惠码与推广入口：站长 2026-12-03 提供；入口目的地与可达性以发布前核验为准，见 <a href="/disclosure/">推广声明</a>。</li>
+      </ul>
+      <p class="small muted">发现资料错误？请到 <a href="/contact/">联系与纠错</a> 提交。</p>
+    </article>
+    <aside>
+      <div class="card" style="position:sticky;top:84px">
+        <h2 style="font-size:18px">快速信息</h2>
+        <p class="small">月付起：<strong>{b.minMonthly ? `¥${b.minMonthly.value}` : '—'}</strong><br />年付起：<strong>{b.minYearly ? `¥${b.minYearly.value}` : '—'}</strong><br />套餐数：{plans.length}</p>
+        <p class="small">优惠码：<button type="button" class="coupon" data-copy={coupon.code}>{coupon.code}</button></p>
+        <AffiliateButton brandId={b.id} label="注册入口" />
+        <nav class="small" style="margin-top:14px" aria-label="页内目录"><a href="#overview">概况</a> · {nt && <><a href="#nodetest">时段实测</a> · </>}<a href="#plans">套餐</a> · <a href="#coupon">优惠码</a> · <a href="#clients">客户端</a> · <a href="#ai">流媒体与 AI</a> · <a href="#support">客服</a> · <a href="#faq">FAQ</a></nav>
+        {articles.length > 0 && <div class="small" style="margin-top:14px"><strong>专题文章</strong>{articles.map((a) => <div><a href={`/articles/${a.id}/`}>{a.data.title}</a></div>)}</div>}
+        <div class="small" style="margin-top:14px"><a href={`/brands/${prev.id}/`}>← {prev.name}</a> · <a href={`/brands/${next.id}/`}>{next.name} →</a></div>
+      </div>
+    </aside>
+  </div>
+</Base>

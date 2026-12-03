@@ -1,0 +1,21 @@
+---
+import ToolPage from '../../../layouts/ToolPage.astro';
+import ChatPanel from '../../../components/ai/ChatPanel.astro';
+import BrandSelect from '../../../components/tools/BrandSelect.astro';
+const faq = [
+  { q: '品牌问答的资料来自哪里？', a: '来自本站 20家机场品牌资料库（核实日期 2026-12-01），包含套餐、优惠码、线路说法、客户端资料、第三方历史测试记录及资料来源。资料不足时助手会直接说明，不会编造。' },
+  { q: '回答会区分资料可信度吗？', a: '会。资料分为用户确认、公开参考、品牌宣传、第三方测试、未知等类型，回答中引用的资料片段会标注类型与核实日期。' },
+];
+---
+<ToolPage title="AI品牌知识问答 - 20家机场品牌资料问答" description="AI品牌知识问答：选择品牌后提问套餐价格、优惠码、客户端、第三方订阅与已知限制，回答基于20家机场品牌知识库检索结果并标注资料类型与核实日期。" h1="AI 品牌知识问答" summary="先选择品牌，再提问；回答只引用本站知识库中检索到的资料，并区分用户确认、公开资料、品牌宣传与第三方测试。" crumbs={[{ name: 'AI工具', href: '/ai/' }, { name: '品牌问答', href: '/ai/brand-assistant/' }]} faq={faq} toolId="brand-assistant">
+  <div class="card" style="margin-bottom:14px;max-width:420px"><BrandSelect id="ba-brand" label="当前提问品牌" /></div>
+  <ChatPanel task="brand-assistant" chips={['有哪些套餐和价格？', '优惠码是什么？适用吗？', '支持哪些客户端？', '有哪些测试记录？', '有哪些已知限制？']} placeholder="问问这个品牌的套餐、优惠码、客户端…" />
+</ToolPage>
+<script>
+  import { $, qs } from '../../../scripts/kb';
+  import type { ChatRoot } from '../../../scripts/chat';
+  const sel = $<HTMLSelectElement>('#ba-brand')!;
+  const b = qs('brand'); if (b) sel.value = b;
+  const chat = document.querySelector<ChatRoot>('[data-chat]');
+  if (chat) chat.agptExtra = () => ({ brandIds: [sel.value], prefix: `[品牌：${sel.selectedOptions[0].textContent?.split('·')[1]?.trim()}]` });
+</script>

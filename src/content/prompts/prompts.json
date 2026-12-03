@@ -1,0 +1,1641 @@
+{
+  "categories": [
+    {
+      "id": "office",
+      "name": "AI办公",
+      "description": "会议纪要、邮件、周报、方案与流程整理等日常办公场景的提示词。"
+    },
+    {
+      "id": "writing",
+      "name": "AI写作",
+      "description": "文章大纲、润色改写、标题、文案与长文结构优化的写作提示词。"
+    },
+    {
+      "id": "learning",
+      "name": "AI学习",
+      "description": "概念讲解、学习计划、错题分析与知识复盘等自学辅助提示词。"
+    },
+    {
+      "id": "coding",
+      "name": "AI编程",
+      "description": "代码解释、调试、重构、测试与技术文档编写的编程提示词。"
+    },
+    {
+      "id": "analysis",
+      "name": "AI资料分析",
+      "description": "长文摘要、数据解读、观点对比与资料核查等分析类提示词。"
+    },
+    {
+      "id": "translation",
+      "name": "AI翻译",
+      "description": "中英互译、术语统一、本地化与语气调整的翻译提示词。"
+    },
+    {
+      "id": "design",
+      "name": "AI创意设计",
+      "description": "绘图描述、品牌视觉、海报与界面构思等创意设计提示词。"
+    },
+    {
+      "id": "network",
+      "name": "AI网络知识与选购",
+      "description": "基于你粘贴的公开资料分析套餐价格、流量和设备需求，不涉及任何订阅链接或密钥。"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "office-01",
+      "category": "office",
+      "title": "会议纪要整理",
+      "description": "把零散的会议记录整理成结构化纪要。",
+      "template": "请把下面的会议记录整理成正式纪要，依次列出：会议主题、讨论要点、已形成的决定、待办事项（负责人与截止时间）。原文没有提到的信息请标注“未提及”，不要自行补充。\n会议主题：{{topic}}\n原始记录：{{notes}}",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "会议主题",
+          "placeholder": "例如：第三季度销售复盘"
+        },
+        {
+          "key": "notes",
+          "label": "原始记录",
+          "placeholder": "粘贴会议速记或录音转写文字"
+        }
+      ]
+    },
+    {
+      "id": "office-02",
+      "category": "office",
+      "title": "工作邮件起草",
+      "description": "根据要点快速写出得体的工作邮件。",
+      "template": "请以{{tone}}的语气给{{recipient}}写一封工作邮件，核心目的是：{{purpose}}。要求：主题行不超过 20 字；正文分段清晰，先说结论再说原因；结尾给出明确的下一步或回复期限；全文不超过 300 字。",
+      "variables": [
+        {
+          "key": "recipient",
+          "label": "收件人",
+          "placeholder": "例如：合作方项目经理"
+        },
+        {
+          "key": "purpose",
+          "label": "邮件目的",
+          "placeholder": "例如：申请将交付日期延后一周"
+        },
+        {
+          "key": "tone",
+          "label": "语气",
+          "placeholder": "例如：礼貌而坚定"
+        }
+      ]
+    },
+    {
+      "id": "office-03",
+      "category": "office",
+      "title": "周报生成",
+      "description": "把本周零散工作整理成清晰周报。",
+      "template": "我是{{role}}，下面是本周做过的事情（可能比较零散）：\n{{items}}\n请整理成周报，分为“本周完成”“进行中”“遇到的问题”“下周计划”四部分。每条尽量量化结果；无法量化的不要编造数字，直接如实描述。",
+      "variables": [
+        {
+          "key": "role",
+          "label": "岗位",
+          "placeholder": "例如：新媒体运营"
+        },
+        {
+          "key": "items",
+          "label": "本周工作",
+          "placeholder": "逐条粘贴本周做过的事情"
+        }
+      ]
+    },
+    {
+      "id": "office-04",
+      "category": "office",
+      "title": "任务优先级排序",
+      "description": "用重要紧急矩阵整理待办清单。",
+      "template": "下面是我手头的待办事项：\n{{tasks}}\n我本周可用的工作时间约 {{hours}} 小时。请用“重要/紧急”四象限对它们分类，给出建议的执行顺序和每项的预估耗时，并指出哪些事项可以委派、推迟或直接放弃，同时说明理由。",
+      "variables": [
+        {
+          "key": "tasks",
+          "label": "待办清单",
+          "placeholder": "每行一项待办"
+        },
+        {
+          "key": "hours",
+          "label": "可用时间",
+          "placeholder": "例如：30"
+        }
+      ]
+    },
+    {
+      "id": "office-05",
+      "category": "office",
+      "title": "方案提纲撰写",
+      "description": "快速搭建内部方案或提案的框架。",
+      "template": "请为“{{project}}”写一份内部方案提纲，目标读者是{{audience}}。提纲需包含：背景与问题、目标、实施步骤、所需资源、风险与应对、衡量指标。每一节给出 2–3 个要点提示，方便我后续补充真实数据。",
+      "variables": [
+        {
+          "key": "project",
+          "label": "方案名称",
+          "placeholder": "例如：客服知识库搭建"
+        },
+        {
+          "key": "audience",
+          "label": "目标读者",
+          "placeholder": "例如：部门负责人"
+        }
+      ]
+    },
+    {
+      "id": "office-06",
+      "category": "office",
+      "title": "表格公式助手",
+      "description": "描述需求，得到电子表格公式与说明。",
+      "template": "我在使用{{tool}}，表格结构如下：{{structure}}。我想实现：{{goal}}。请给出可以直接使用的公式，逐段解释公式含义，并提醒可能出错的情况（如空值、文本格式数字、引用范围变化）。",
+      "variables": [
+        {
+          "key": "tool",
+          "label": "表格软件",
+          "placeholder": "例如：Excel 或 WPS 表格"
+        },
+        {
+          "key": "structure",
+          "label": "表格结构",
+          "placeholder": "例如：A列日期，B列部门，C列金额"
+        },
+        {
+          "key": "goal",
+          "label": "想实现的效果",
+          "placeholder": "例如：按部门汇总本月金额"
+        }
+      ]
+    },
+    {
+      "id": "office-07",
+      "category": "office",
+      "title": "工作流程梳理",
+      "description": "把口头流程整理成标准操作步骤。",
+      "template": "请把下面描述的工作流程整理成标准操作流程（SOP）：\n{{process}}\n输出格式：步骤编号、执行人、具体操作、完成标准、注意事项。如果描述中存在不明确或缺失的环节，请在最后单独列出需要我确认的问题。",
+      "variables": [
+        {
+          "key": "process",
+          "label": "流程描述",
+          "placeholder": "用口语描述这项工作通常怎么做"
+        }
+      ]
+    },
+    {
+      "id": "office-08",
+      "category": "office",
+      "title": "汇报材料精简",
+      "description": "把冗长的汇报内容压缩成要点。",
+      "template": "下面是一段准备向{{audience}}汇报的内容：\n{{content}}\n请压缩成 5 条以内的要点，每条不超过 40 字，优先保留结论、数据和需要对方决策的事项，删去过程性描述。最后补一句话概括整体结论。",
+      "variables": [
+        {
+          "key": "audience",
+          "label": "汇报对象",
+          "placeholder": "例如：公司管理层"
+        },
+        {
+          "key": "content",
+          "label": "原始内容",
+          "placeholder": "粘贴需要精简的汇报文字"
+        }
+      ]
+    },
+    {
+      "id": "office-09",
+      "category": "office",
+      "title": "面试问题设计",
+      "description": "根据岗位要求设计结构化面试题。",
+      "template": "请为{{position}}岗位设计一套结构化面试题，重点考察：{{skills}}。共 8 题，包含行为面试题和情景题，每题附上考察点以及“优秀回答”和“需警惕回答”的特征，便于面试官打分。",
+      "variables": [
+        {
+          "key": "position",
+          "label": "岗位名称",
+          "placeholder": "例如：初级数据分析师"
+        },
+        {
+          "key": "skills",
+          "label": "考察能力",
+          "placeholder": "例如：SQL 基础、沟通能力、责任心"
+        }
+      ]
+    },
+    {
+      "id": "office-10",
+      "category": "office",
+      "title": "日程安排建议",
+      "description": "根据事项与约束生成一天的时间安排。",
+      "template": "我明天需要完成这些事情：{{tasks}}。固定安排有：{{fixed}}。请按时间段给出一份日程建议，把需要专注的任务放在精力较好的时段，预留缓冲时间和休息，并说明这样安排的理由。",
+      "variables": [
+        {
+          "key": "tasks",
+          "label": "待办事项",
+          "placeholder": "例如：写方案、回复邮件、准备周会"
+        },
+        {
+          "key": "fixed",
+          "label": "固定安排",
+          "placeholder": "例如：10:00-11:00 例会，15:00 客户电话"
+        }
+      ]
+    },
+    {
+      "id": "writing-01",
+      "category": "writing",
+      "title": "文章大纲生成",
+      "description": "围绕主题生成层次清楚的文章大纲。",
+      "template": "请为一篇主题为“{{topic}}”的文章设计大纲，目标读者是{{reader}}，预计篇幅 {{length}} 字。要求：给出 3 个备选标题；正文分 4–6 个二级小节，每节列出核心观点和可用的论据类型；开头用一句话直接回答读者最关心的问题。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "文章主题",
+          "placeholder": "例如：远程办公如何保持专注"
+        },
+        {
+          "key": "reader",
+          "label": "目标读者",
+          "placeholder": "例如：刚开始远程办公的职场人"
+        },
+        {
+          "key": "length",
+          "label": "篇幅",
+          "placeholder": "例如：1500"
+        }
+      ]
+    },
+    {
+      "id": "writing-02",
+      "category": "writing",
+      "title": "段落润色",
+      "description": "在不改变原意的前提下提升表达质量。",
+      "template": "请润色下面这段文字，保持原意和关键信息不变，使表达更{{style}}：\n{{text}}\n输出润色后的版本，再用列表说明你做了哪些主要修改以及原因，方便我判断是否采纳。",
+      "variables": [
+        {
+          "key": "style",
+          "label": "目标风格",
+          "placeholder": "例如：简洁有力"
+        },
+        {
+          "key": "text",
+          "label": "原文",
+          "placeholder": "粘贴需要润色的段落"
+        }
+      ]
+    },
+    {
+      "id": "writing-03",
+      "category": "writing",
+      "title": "标题优化",
+      "description": "为文章生成多个不同风格的标题。",
+      "template": "下面是一篇文章的核心内容：{{summary}}。请给出 10 个标题备选，分别覆盖“直接陈述型”“提问型”“数字清单型”“对比型”等风格，每个不超过 {{maxlen}} 字。不要使用夸大或误导性的说法，并标出你最推荐的 2 个及理由。",
+      "variables": [
+        {
+          "key": "summary",
+          "label": "文章概要",
+          "placeholder": "用两三句话概括文章内容"
+        },
+        {
+          "key": "maxlen",
+          "label": "字数上限",
+          "placeholder": "例如：25"
+        }
+      ]
+    },
+    {
+      "id": "writing-04",
+      "category": "writing",
+      "title": "开头段落写作",
+      "description": "写出能快速抓住读者的文章开头。",
+      "template": "请为主题“{{topic}}”写 3 个不同风格的开头段落，分别用：一个具体场景、一个反常识的事实、一个读者常见的困惑来切入。每段 80–120 字，结尾自然过渡到正文。如果引用事实，请提示我需要核实出处。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "文章主题",
+          "placeholder": "例如：为什么年轻人开始记账"
+        }
+      ]
+    },
+    {
+      "id": "writing-05",
+      "category": "writing",
+      "title": "长文结构诊断",
+      "description": "检查文章逻辑和结构问题。",
+      "template": "请以编辑的视角审阅下面这篇文章：\n{{article}}\n从论点是否清晰、段落顺序是否合理、论据是否充分、是否有重复或跑题四个方面给出诊断，按严重程度排序列出问题，并为每个问题给出具体修改建议，不要直接重写全文。",
+      "variables": [
+        {
+          "key": "article",
+          "label": "文章全文",
+          "placeholder": "粘贴需要诊断的文章"
+        }
+      ]
+    },
+    {
+      "id": "writing-06",
+      "category": "writing",
+      "title": "产品文案撰写",
+      "description": "根据卖点生成不夸大的产品介绍文案。",
+      "template": "请为{{product}}写一段产品介绍文案，目标用户是{{user}}，核心卖点：{{points}}。要求：口语化、具体，不使用“最好”“第一”“100%”等绝对化用语；不添加我没有提供的功能或数据；长度约 200 字。",
+      "variables": [
+        {
+          "key": "product",
+          "label": "产品名称",
+          "placeholder": "例如：一款便携咖啡杯"
+        },
+        {
+          "key": "user",
+          "label": "目标用户",
+          "placeholder": "例如：通勤上班族"
+        },
+        {
+          "key": "points",
+          "label": "核心卖点",
+          "placeholder": "例如：保温 6 小时、单手开盖、可放车载杯架"
+        }
+      ]
+    },
+    {
+      "id": "writing-07",
+      "category": "writing",
+      "title": "风格改写",
+      "description": "把同一段内容改写成不同语体。",
+      "template": "请把下面的内容改写成适合{{platform}}发布的版本：\n{{text}}\n要求符合该平台的常见阅读习惯（篇幅、段落长度、语气），保留全部事实信息，不新增数据或案例。改写后再给出一个适合该平台的简短标题。",
+      "variables": [
+        {
+          "key": "platform",
+          "label": "发布平台",
+          "placeholder": "例如：微信公众号、小红书、知乎"
+        },
+        {
+          "key": "text",
+          "label": "原始内容",
+          "placeholder": "粘贴需要改写的内容"
+        }
+      ]
+    },
+    {
+      "id": "writing-08",
+      "category": "writing",
+      "title": "写作素材整理",
+      "description": "把零散笔记整理成可用的写作素材库。",
+      "template": "下面是我为写“{{topic}}”收集的零散笔记：\n{{notes}}\n请把它们按观点、案例、数据、引语分类整理，合并重复内容，标出哪些信息缺少来源需要核实，并建议文章可以从哪 2–3 个角度展开。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "写作主题",
+          "placeholder": "例如：城市骑行文化"
+        },
+        {
+          "key": "notes",
+          "label": "零散笔记",
+          "placeholder": "粘贴收集到的笔记"
+        }
+      ]
+    },
+    {
+      "id": "writing-09",
+      "category": "writing",
+      "title": "故事情节构思",
+      "description": "为短篇故事生成情节框架。",
+      "template": "请为一个{{genre}}类型的短篇故事构思情节，主角设定是：{{hero}}，篇幅约 {{length}} 字。请给出起因、发展、转折、高潮、结局五个阶段的情节要点，并设计一个能呼应开头的结尾细节。",
+      "variables": [
+        {
+          "key": "genre",
+          "label": "故事类型",
+          "placeholder": "例如：温情科幻"
+        },
+        {
+          "key": "hero",
+          "label": "主角设定",
+          "placeholder": "例如：一名即将退役的维修机器人"
+        },
+        {
+          "key": "length",
+          "label": "篇幅",
+          "placeholder": "例如：5000"
+        }
+      ]
+    },
+    {
+      "id": "writing-10",
+      "category": "writing",
+      "title": "演讲稿撰写",
+      "description": "为特定场合写一份自然流畅的演讲稿。",
+      "template": "请为我写一份在{{occasion}}上的演讲稿，时长约 {{minutes}} 分钟，我想传达的核心信息是：{{message}}。语言口语化、适合朗读，句子不宜过长；开头有吸引注意的引入，结尾有简短有力的收束，并在适合停顿的地方标注“（停顿）”。",
+      "variables": [
+        {
+          "key": "occasion",
+          "label": "场合",
+          "placeholder": "例如：团队年终总结会"
+        },
+        {
+          "key": "minutes",
+          "label": "时长（分钟）",
+          "placeholder": "例如：5"
+        },
+        {
+          "key": "message",
+          "label": "核心信息",
+          "placeholder": "例如：感谢大家并明确明年的三个重点"
+        }
+      ]
+    },
+    {
+      "id": "learning-01",
+      "category": "learning",
+      "title": "概念通俗讲解",
+      "description": "用通俗语言和类比解释陌生概念。",
+      "template": "请向一位{{level}}的学习者解释“{{concept}}”。要求：先用一句话给出定义，再用一个生活化的类比说明，接着举 2 个具体例子，最后指出初学者最容易误解的地方。避免堆砌术语，必须使用的术语请顺带解释。",
+      "variables": [
+        {
+          "key": "concept",
+          "label": "概念",
+          "placeholder": "例如：边际成本"
+        },
+        {
+          "key": "level",
+          "label": "学习者水平",
+          "placeholder": "例如：高中生"
+        }
+      ]
+    },
+    {
+      "id": "learning-02",
+      "category": "learning",
+      "title": "学习计划制定",
+      "description": "根据目标和时间生成可执行的学习计划。",
+      "template": "我想在 {{weeks}} 周内学会{{subject}}，目前基础是：{{base}}，每天可投入约 1 小时。请制定按周划分的学习计划，每周写明学习目标、具体任务和检验方式，并安排复习周。不要推荐具体付费课程。",
+      "variables": [
+        {
+          "key": "subject",
+          "label": "学习内容",
+          "placeholder": "例如：Python 数据处理"
+        },
+        {
+          "key": "weeks",
+          "label": "周数",
+          "placeholder": "例如：8"
+        },
+        {
+          "key": "base",
+          "label": "当前基础",
+          "placeholder": "例如：会一点 Excel，没写过代码"
+        }
+      ]
+    },
+    {
+      "id": "learning-03",
+      "category": "learning",
+      "title": "错题分析",
+      "description": "分析错题原因并给出巩固方法。",
+      "template": "这是我做错的一道题：\n{{question}}\n我的答案是：{{answer}}\n请先给出正确的解题思路，再分析我可能错在哪个环节（概念理解、审题、计算还是方法选择），最后出 2 道同类型的练习题帮我巩固，答案放在最后。",
+      "variables": [
+        {
+          "key": "question",
+          "label": "题目",
+          "placeholder": "粘贴题目原文"
+        },
+        {
+          "key": "answer",
+          "label": "我的答案",
+          "placeholder": "写下你的作答过程或答案"
+        }
+      ]
+    },
+    {
+      "id": "learning-04",
+      "category": "learning",
+      "title": "苏格拉底式提问",
+      "description": "通过追问引导自己理解知识点。",
+      "template": "请用苏格拉底式提问的方法带我理解“{{topic}}”。每次只提一个问题，等我回答后，根据我的回答指出对错并追问下一个问题，逐步引导我自己得出结论。整个过程不要一次性给出完整答案，大约进行 {{rounds}} 轮。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "学习主题",
+          "placeholder": "例如：为什么会有四季"
+        },
+        {
+          "key": "rounds",
+          "label": "轮数",
+          "placeholder": "例如：6"
+        }
+      ]
+    },
+    {
+      "id": "learning-05",
+      "category": "learning",
+      "title": "读书笔记整理",
+      "description": "把读书摘录整理成结构化笔记。",
+      "template": "我正在读《{{book}}》，下面是我的摘录和想法：\n{{notes}}\n请帮我整理成读书笔记：核心观点、关键论据、我的疑问、可以应用到生活或工作中的行动点。请区分哪些是书中观点、哪些是我的想法，不要补充书中没有的内容。",
+      "variables": [
+        {
+          "key": "book",
+          "label": "书名",
+          "placeholder": "例如：深度工作"
+        },
+        {
+          "key": "notes",
+          "label": "摘录与想法",
+          "placeholder": "粘贴你的读书摘录"
+        }
+      ]
+    },
+    {
+      "id": "learning-06",
+      "category": "learning",
+      "title": "知识点自测题",
+      "description": "根据学习内容生成自测题。",
+      "template": "请根据下面的学习内容出一套自测题：\n{{content}}\n包含 5 道选择题、3 道判断题和 2 道简答题，难度为{{difficulty}}。题目只考查材料中出现的知识，答案和解析统一放在最后，方便我先作答再对照。",
+      "variables": [
+        {
+          "key": "content",
+          "label": "学习内容",
+          "placeholder": "粘贴课程笔记或教材段落"
+        },
+        {
+          "key": "difficulty",
+          "label": "难度",
+          "placeholder": "例如：中等"
+        }
+      ]
+    },
+    {
+      "id": "learning-07",
+      "category": "learning",
+      "title": "费曼复述检查",
+      "description": "检查自己的复述是否真正理解。",
+      "template": "我刚学完“{{topic}}”，下面是我用自己的话写的解释：\n{{explain}}\n请像老师一样检查：哪些地方说得准确，哪些地方模糊或有错误，遗漏了哪些关键点。请指出问题后给我提示，让我再改写一次，而不是直接替我写好。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "知识点",
+          "placeholder": "例如：供需关系"
+        },
+        {
+          "key": "explain",
+          "label": "我的解释",
+          "placeholder": "用自己的话写下你的理解"
+        }
+      ]
+    },
+    {
+      "id": "learning-08",
+      "category": "learning",
+      "title": "外语口语陪练",
+      "description": "设定场景进行外语对话练习。",
+      "template": "请用{{language}}和我进行一场情景对话练习，场景是：{{scene}}。你扮演对方角色，每次只说一到两句话，等我回复。如果我的表达有语法错误或不自然，请在你的回复后用中文简短指出并给出更地道的说法。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "练习语言",
+          "placeholder": "例如：英语"
+        },
+        {
+          "key": "scene",
+          "label": "对话场景",
+          "placeholder": "例如：在酒店前台办理入住"
+        }
+      ]
+    },
+    {
+      "id": "learning-09",
+      "category": "learning",
+      "title": "考试复习提纲",
+      "description": "把课程资料浓缩成考前复习提纲。",
+      "template": "下面是{{course}}这门课的章节目录和重点笔记：\n{{material}}\n距离考试还有 {{days}} 天。请整理成考前复习提纲：按章节列出必须掌握的概念和公式，标注常见考法，并给出每天的复习分配建议。",
+      "variables": [
+        {
+          "key": "course",
+          "label": "课程名称",
+          "placeholder": "例如：大学物理"
+        },
+        {
+          "key": "material",
+          "label": "资料",
+          "placeholder": "粘贴目录和重点笔记"
+        },
+        {
+          "key": "days",
+          "label": "剩余天数",
+          "placeholder": "例如：10"
+        }
+      ]
+    },
+    {
+      "id": "learning-10",
+      "category": "learning",
+      "title": "知识关联梳理",
+      "description": "把新知识与已有知识建立联系。",
+      "template": "我已经掌握了{{known}}，现在正在学习{{newtopic}}。请帮我梳理两者之间的联系：哪些思想是相通的，哪些地方容易混淆，学习新内容时可以借用哪些已有经验。请用对照表的形式呈现主要异同。",
+      "variables": [
+        {
+          "key": "known",
+          "label": "已掌握知识",
+          "placeholder": "例如：Excel 数据透视表"
+        },
+        {
+          "key": "newtopic",
+          "label": "新学内容",
+          "placeholder": "例如：SQL 分组查询"
+        }
+      ]
+    },
+    {
+      "id": "coding-01",
+      "category": "coding",
+      "title": "代码逐段解释",
+      "description": "读懂一段陌生代码的作用与逻辑。",
+      "template": "请解释下面这段{{language}}代码：\n{{code}}\n先用两三句话概括它整体在做什么，再逐段说明关键逻辑，指出用到的重要语法或库函数，最后列出可能存在的隐患（如边界条件、性能、异常处理）。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "编程语言",
+          "placeholder": "例如：JavaScript"
+        },
+        {
+          "key": "code",
+          "label": "代码",
+          "placeholder": "粘贴需要解释的代码"
+        }
+      ]
+    },
+    {
+      "id": "coding-02",
+      "category": "coding",
+      "title": "报错排查",
+      "description": "根据报错信息定位并修复问题。",
+      "template": "我在运行{{language}}程序时遇到报错：\n{{error}}\n相关代码如下：\n{{code}}\n请分析最可能的原因（按可能性排序），给出对应的修复方法和修改后的代码，并说明如何验证问题已经解决。粘贴内容中如有密钥或令牌，请提醒我先删除。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "编程语言",
+          "placeholder": "例如：Python"
+        },
+        {
+          "key": "error",
+          "label": "报错信息",
+          "placeholder": "粘贴完整报错，注意删除密钥等敏感信息"
+        },
+        {
+          "key": "code",
+          "label": "相关代码",
+          "placeholder": "粘贴出错位置附近的代码"
+        }
+      ]
+    },
+    {
+      "id": "coding-03",
+      "category": "coding",
+      "title": "代码重构建议",
+      "description": "在不改变行为的前提下改进代码质量。",
+      "template": "请审查并重构下面的代码，目标是提高{{goal}}，同时保证外部行为不变：\n{{code}}\n先列出发现的问题，再给出重构后的完整代码，最后说明每一处改动的理由。如果某些改动有风险，请单独标注。",
+      "variables": [
+        {
+          "key": "goal",
+          "label": "重构目标",
+          "placeholder": "例如：可读性和可测试性"
+        },
+        {
+          "key": "code",
+          "label": "代码",
+          "placeholder": "粘贴需要重构的代码"
+        }
+      ]
+    },
+    {
+      "id": "coding-04",
+      "category": "coding",
+      "title": "单元测试编写",
+      "description": "为函数补充覆盖边界情况的测试。",
+      "template": "请使用{{framework}}为下面的函数编写单元测试：\n{{code}}\n覆盖正常输入、边界值、异常输入三类情况，每个测试用例名称要能说明测试意图。如果函数本身有难以测试的设计，请顺便给出改进建议。",
+      "variables": [
+        {
+          "key": "framework",
+          "label": "测试框架",
+          "placeholder": "例如：Jest、pytest"
+        },
+        {
+          "key": "code",
+          "label": "函数代码",
+          "placeholder": "粘贴需要测试的函数"
+        }
+      ]
+    },
+    {
+      "id": "coding-05",
+      "category": "coding",
+      "title": "正则表达式生成",
+      "description": "描述匹配规则，生成并解释正则。",
+      "template": "请写一个正则表达式，用于在{{language}}中匹配：{{rule}}。请给出表达式本身，逐部分解释含义，并提供 3 个应该匹配和 3 个不应该匹配的示例字符串，说明该表达式的已知局限。",
+      "variables": [
+        {
+          "key": "rule",
+          "label": "匹配规则",
+          "placeholder": "例如：中国大陆 11 位手机号"
+        },
+        {
+          "key": "language",
+          "label": "使用环境",
+          "placeholder": "例如：JavaScript"
+        }
+      ]
+    },
+    {
+      "id": "coding-06",
+      "category": "coding",
+      "title": "SQL 查询编写",
+      "description": "根据表结构和需求写出 SQL。",
+      "template": "数据库是{{db}}，相关表结构如下：\n{{schema}}\n我想查询：{{need}}。请写出 SQL 语句，解释每个子句的作用，并提示可能影响性能的地方以及建议添加的索引。",
+      "variables": [
+        {
+          "key": "db",
+          "label": "数据库类型",
+          "placeholder": "例如：MySQL 8"
+        },
+        {
+          "key": "schema",
+          "label": "表结构",
+          "placeholder": "粘贴建表语句或字段说明"
+        },
+        {
+          "key": "need",
+          "label": "查询需求",
+          "placeholder": "例如：统计每个用户最近 30 天的订单数"
+        }
+      ]
+    },
+    {
+      "id": "coding-07",
+      "category": "coding",
+      "title": "技术方案对比",
+      "description": "对比两种技术选型的利弊。",
+      "template": "我在做{{project}}，正在{{optionA}}和{{optionB}}之间做选择。请从学习成本、性能、生态与社区、长期维护、适用场景几个维度做对比表，结合我的项目特点给出倾向性建议，并说明在什么情况下应该选另一个。",
+      "variables": [
+        {
+          "key": "project",
+          "label": "项目描述",
+          "placeholder": "例如：个人博客，静态为主"
+        },
+        {
+          "key": "optionA",
+          "label": "方案 A",
+          "placeholder": "例如：Astro"
+        },
+        {
+          "key": "optionB",
+          "label": "方案 B",
+          "placeholder": "例如：Next.js"
+        }
+      ]
+    },
+    {
+      "id": "coding-08",
+      "category": "coding",
+      "title": "代码注释补全",
+      "description": "为代码补充清晰的注释与文档。",
+      "template": "请为下面的代码补充注释，风格遵循{{style}}：\n{{code}}\n为每个函数写明用途、参数、返回值和可能抛出的异常；只在逻辑不直观的地方添加行内注释，不要逐行注释显而易见的代码。不修改任何代码逻辑。",
+      "variables": [
+        {
+          "key": "style",
+          "label": "注释规范",
+          "placeholder": "例如：JSDoc"
+        },
+        {
+          "key": "code",
+          "label": "代码",
+          "placeholder": "粘贴需要补注释的代码"
+        }
+      ]
+    },
+    {
+      "id": "coding-09",
+      "category": "coding",
+      "title": "README 编写",
+      "description": "为项目生成结构完整的说明文档。",
+      "template": "请为我的项目写一份 README。项目名称：{{name}}，用途：{{purpose}}，技术栈：{{stack}}。包含：简介、功能列表、安装步骤、使用示例、配置说明、常见问题和许可证占位。示例中的密钥一律用占位符代替。",
+      "variables": [
+        {
+          "key": "name",
+          "label": "项目名称",
+          "placeholder": "例如：todo-cli"
+        },
+        {
+          "key": "purpose",
+          "label": "项目用途",
+          "placeholder": "例如：命令行待办管理工具"
+        },
+        {
+          "key": "stack",
+          "label": "技术栈",
+          "placeholder": "例如：Node.js + TypeScript"
+        }
+      ]
+    },
+    {
+      "id": "coding-10",
+      "category": "coding",
+      "title": "代码审查清单",
+      "description": "提交前按清单自查代码。",
+      "template": "请扮演严格的代码审查者，审查下面这次改动：\n{{diff}}\n改动目的：{{purpose}}。请按“必须修改”“建议修改”“可以忽略”三级列出问题，重点关注逻辑错误、安全隐患（如硬编码密钥、注入风险）和可维护性。",
+      "variables": [
+        {
+          "key": "diff",
+          "label": "改动内容",
+          "placeholder": "粘贴 diff 或修改后的代码"
+        },
+        {
+          "key": "purpose",
+          "label": "改动目的",
+          "placeholder": "例如：增加用户导出功能"
+        }
+      ]
+    },
+    {
+      "id": "analysis-01",
+      "category": "analysis",
+      "title": "长文摘要",
+      "description": "把长篇资料压缩成多层次摘要。",
+      "template": "请为下面的资料写摘要：\n{{text}}\n输出三层：一句话结论；不超过 5 条的要点；以及值得深入阅读的段落提示。摘要只基于原文内容，不加入外部信息；原文中有争议或证据不足的地方请单独标出。",
+      "variables": [
+        {
+          "key": "text",
+          "label": "资料原文",
+          "placeholder": "粘贴文章或报告内容"
+        }
+      ]
+    },
+    {
+      "id": "analysis-02",
+      "category": "analysis",
+      "title": "数据表解读",
+      "description": "从粘贴的数据中找出趋势与异常。",
+      "template": "下面是一份关于{{subject}}的数据：\n{{data}}\n请找出主要趋势、明显异常值和值得关注的对比关系，并给出可能的解释（明确标注为推测）。所有计算请写出过程，不要使用数据中没有的数字。",
+      "variables": [
+        {
+          "key": "subject",
+          "label": "数据主题",
+          "placeholder": "例如：门店月度销售额"
+        },
+        {
+          "key": "data",
+          "label": "数据",
+          "placeholder": "粘贴表格数据"
+        }
+      ]
+    },
+    {
+      "id": "analysis-03",
+      "category": "analysis",
+      "title": "观点对比分析",
+      "description": "对比多份资料的观点异同。",
+      "template": "下面是关于“{{topic}}”的两份资料：\n资料一：{{a}}\n资料二：{{b}}\n请用表格对比两者的核心观点、论据、立场和局限，指出它们一致和冲突的地方，并说明我还需要补充哪些信息才能做出判断。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "议题",
+          "placeholder": "例如：四天工作制的利弊"
+        },
+        {
+          "key": "a",
+          "label": "资料一",
+          "placeholder": "粘贴第一份资料"
+        },
+        {
+          "key": "b",
+          "label": "资料二",
+          "placeholder": "粘贴第二份资料"
+        }
+      ]
+    },
+    {
+      "id": "analysis-04",
+      "category": "analysis",
+      "title": "信息可信度核查",
+      "description": "评估一段说法的可信度与核查路径。",
+      "template": "请帮我评估下面这段说法的可信度：\n{{claim}}\n来源是：{{source}}。请指出其中哪些是可核实的事实陈述、哪些是观点或推测，列出需要核查的关键点和建议查找的一手资料类型。你不确定的内容请直接说不确定。",
+      "variables": [
+        {
+          "key": "claim",
+          "label": "待核查说法",
+          "placeholder": "粘贴需要核查的内容"
+        },
+        {
+          "key": "source",
+          "label": "信息来源",
+          "placeholder": "例如：某社交平台转发"
+        }
+      ]
+    },
+    {
+      "id": "analysis-05",
+      "category": "analysis",
+      "title": "调研问卷设计",
+      "description": "围绕研究目标设计问卷。",
+      "template": "我想调研{{target}}对{{topic}}的看法，请设计一份 10–15 题的问卷，包含筛选题、单选、多选、量表和 1–2 道开放题。避免诱导性提问，题目顺序由浅入深，并说明每道题想获得什么信息。",
+      "variables": [
+        {
+          "key": "target",
+          "label": "调研对象",
+          "placeholder": "例如：大学生"
+        },
+        {
+          "key": "topic",
+          "label": "调研主题",
+          "placeholder": "例如：二手交易平台"
+        }
+      ]
+    },
+    {
+      "id": "analysis-06",
+      "category": "analysis",
+      "title": "SWOT 分析",
+      "description": "基于提供的资料做 SWOT 分析。",
+      "template": "请根据下面关于{{subject}}的资料做 SWOT 分析：\n{{info}}\n每一项列 3–5 条，每条注明依据来自资料中的哪部分；资料中没有依据的推断请标注“推测”。最后给出 2 条基于分析的行动建议。",
+      "variables": [
+        {
+          "key": "subject",
+          "label": "分析对象",
+          "placeholder": "例如：一家社区咖啡店"
+        },
+        {
+          "key": "info",
+          "label": "背景资料",
+          "placeholder": "粘贴相关信息"
+        }
+      ]
+    },
+    {
+      "id": "analysis-07",
+      "category": "analysis",
+      "title": "访谈记录提炼",
+      "description": "从用户访谈中提炼洞察。",
+      "template": "下面是{{count}}位用户的访谈记录：\n{{records}}\n请提炼共性痛点、差异化需求和有代表性的原话（保留原文），按出现频次排序。区分用户明确说出的需求和你推断出的潜在需求。",
+      "variables": [
+        {
+          "key": "count",
+          "label": "访谈人数",
+          "placeholder": "例如：5"
+        },
+        {
+          "key": "records",
+          "label": "访谈记录",
+          "placeholder": "粘贴访谈文字"
+        }
+      ]
+    },
+    {
+      "id": "analysis-08",
+      "category": "analysis",
+      "title": "报告结论检查",
+      "description": "检查报告结论是否有数据支撑。",
+      "template": "请检查下面这份报告的结论是否站得住：\n{{report}}\n逐条列出报告中的结论，判断每条是否有对应数据支撑、推理是否存在跳跃（如把相关当成因果、样本过小），并给出更稳妥的表述方式。",
+      "variables": [
+        {
+          "key": "report",
+          "label": "报告内容",
+          "placeholder": "粘贴报告正文"
+        }
+      ]
+    },
+    {
+      "id": "analysis-09",
+      "category": "analysis",
+      "title": "决策矩阵构建",
+      "description": "用加权打分辅助多选项决策。",
+      "template": "我需要在以下选项中做决定：{{options}}。我关心的因素及重要程度是：{{criteria}}。请构建加权决策矩阵，说明每项打分的依据；对于我没提供信息的项目请标注“待补充”而不是随意打分，最后给出排序与敏感性提示。",
+      "variables": [
+        {
+          "key": "options",
+          "label": "备选项",
+          "placeholder": "例如：A 城市、B 城市、C 城市"
+        },
+        {
+          "key": "criteria",
+          "label": "因素与权重",
+          "placeholder": "例如：房租 40%，通勤 30%，就业机会 30%"
+        }
+      ]
+    },
+    {
+      "id": "analysis-10",
+      "category": "analysis",
+      "title": "资料时间线梳理",
+      "description": "把事件资料整理成时间线。",
+      "template": "请根据下面的资料，整理“{{topic}}”的事件时间线：\n{{material}}\n按时间顺序列出日期、事件、相关方和资料出处位置；资料中日期不明确的请标注“时间不详”，不要自行推断具体日期。",
+      "variables": [
+        {
+          "key": "topic",
+          "label": "主题",
+          "placeholder": "例如：某开源项目的版本演进"
+        },
+        {
+          "key": "material",
+          "label": "资料",
+          "placeholder": "粘贴相关新闻或记录"
+        }
+      ]
+    },
+    {
+      "id": "translation-01",
+      "category": "translation",
+      "title": "准确中译英",
+      "description": "把中文内容翻译成自然的英文。",
+      "template": "请把下面的中文翻译成英文，使用场景是{{scene}}：\n{{text}}\n要求意思准确、表达符合英语母语者习惯，不逐字硬译。专有名词保留原文或给出通用译法；对存在多种译法的词语，在译文后用列表说明你的选择。",
+      "variables": [
+        {
+          "key": "scene",
+          "label": "使用场景",
+          "placeholder": "例如：产品官网介绍"
+        },
+        {
+          "key": "text",
+          "label": "中文原文",
+          "placeholder": "粘贴需要翻译的内容"
+        }
+      ]
+    },
+    {
+      "id": "translation-02",
+      "category": "translation",
+      "title": "英文资料中译",
+      "description": "把英文资料翻译成通顺中文。",
+      "template": "请把下面的英文资料翻译成简体中文，读者是{{reader}}：\n{{text}}\n译文要通顺自然，长句可以拆分；首次出现的专业术语用“中文（英文原词）”的形式标注；原文含义模糊的地方请加译注说明。",
+      "variables": [
+        {
+          "key": "reader",
+          "label": "读者",
+          "placeholder": "例如：没有专业背景的普通读者"
+        },
+        {
+          "key": "text",
+          "label": "英文原文",
+          "placeholder": "粘贴需要翻译的内容"
+        }
+      ]
+    },
+    {
+      "id": "translation-03",
+      "category": "translation",
+      "title": "术语表统一",
+      "description": "为长文档建立统一术语对照表。",
+      "template": "下面是一份{{field}}领域的文档片段：\n{{text}}\n请提取其中的专业术语，生成{{pair}}术语对照表，包含术语、建议译法、备选译法和使用说明。同一概念只保留一个推荐译法，以便后续翻译保持统一。",
+      "variables": [
+        {
+          "key": "field",
+          "label": "专业领域",
+          "placeholder": "例如：医疗器械"
+        },
+        {
+          "key": "text",
+          "label": "文档片段",
+          "placeholder": "粘贴文档内容"
+        },
+        {
+          "key": "pair",
+          "label": "语言对",
+          "placeholder": "例如：英中"
+        }
+      ]
+    },
+    {
+      "id": "translation-04",
+      "category": "translation",
+      "title": "译文质量审校",
+      "description": "对照原文检查译文问题。",
+      "template": "请对照原文审校译文：\n原文：{{source}}\n译文：{{target}}\n按“错译”“漏译”“表达不自然”“术语不一致”四类列出问题，给出每处的修改建议，并为译文整体质量打一个简短评语。",
+      "variables": [
+        {
+          "key": "source",
+          "label": "原文",
+          "placeholder": "粘贴原文"
+        },
+        {
+          "key": "target",
+          "label": "译文",
+          "placeholder": "粘贴现有译文"
+        }
+      ]
+    },
+    {
+      "id": "translation-05",
+      "category": "translation",
+      "title": "本地化改写",
+      "description": "让译文符合目标市场的表达习惯。",
+      "template": "下面是一段面向{{market}}用户的内容：\n{{text}}\n请做本地化改写，而不只是翻译：调整度量单位、日期格式、举例和表达习惯，使其更贴近当地读者。请列出你做的本地化调整，涉及法律或政策表述时提醒我自行核实。",
+      "variables": [
+        {
+          "key": "market",
+          "label": "目标市场",
+          "placeholder": "例如：日本"
+        },
+        {
+          "key": "text",
+          "label": "原始内容",
+          "placeholder": "粘贴需要本地化的内容"
+        }
+      ]
+    },
+    {
+      "id": "translation-06",
+      "category": "translation",
+      "title": "邮件双语回复",
+      "description": "读懂外文邮件并起草回复。",
+      "template": "这是我收到的一封{{language}}邮件：\n{{email}}\n请先用中文概括邮件要点和对方的诉求，然后根据我的意思“{{reply}}”用{{language}}起草一封得体的回复，并附上回复的中文对照。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "邮件语言",
+          "placeholder": "例如：英语"
+        },
+        {
+          "key": "email",
+          "label": "邮件原文",
+          "placeholder": "粘贴收到的邮件"
+        },
+        {
+          "key": "reply",
+          "label": "我的回复要点",
+          "placeholder": "例如：同意报价，但希望下月交货"
+        }
+      ]
+    },
+    {
+      "id": "translation-07",
+      "category": "translation",
+      "title": "语气风格转换",
+      "description": "在保持意思的前提下调整译文语气。",
+      "template": "请把下面这段{{language}}文字改写成{{tone}}的语气，意思保持不变：\n{{text}}\n给出改写后的版本，并用中文说明调整了哪些用词或句式，帮助我理解不同语气在这门语言中的表达差异。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "语言",
+          "placeholder": "例如：英语"
+        },
+        {
+          "key": "tone",
+          "label": "目标语气",
+          "placeholder": "例如：正式商务"
+        },
+        {
+          "key": "text",
+          "label": "原文",
+          "placeholder": "粘贴需要改写的文字"
+        }
+      ]
+    },
+    {
+      "id": "translation-08",
+      "category": "translation",
+      "title": "字幕翻译",
+      "description": "翻译视频字幕并控制长度。",
+      "template": "请把下面的字幕翻译成{{target}}，每行字幕翻译后不超过 {{maxchars}} 个字符，以便观众能读完：\n{{subtitles}}\n保留原有的时间轴编号，口语化表达，必要时可以意译压缩，但不要改变原意。",
+      "variables": [
+        {
+          "key": "target",
+          "label": "目标语言",
+          "placeholder": "例如：简体中文"
+        },
+        {
+          "key": "maxchars",
+          "label": "每行字数上限",
+          "placeholder": "例如：18"
+        },
+        {
+          "key": "subtitles",
+          "label": "字幕内容",
+          "placeholder": "粘贴带编号的字幕"
+        }
+      ]
+    },
+    {
+      "id": "translation-09",
+      "category": "translation",
+      "title": "合同条款理解",
+      "description": "翻译并解释外文条款含义。",
+      "template": "请把下面的{{language}}合同条款翻译成中文，并用通俗的话解释它的实际含义和可能对我产生的影响：\n{{clause}}\n请注明这只是语言层面的理解，涉及权利义务的判断需要咨询专业律师。",
+      "variables": [
+        {
+          "key": "language",
+          "label": "条款语言",
+          "placeholder": "例如：英语"
+        },
+        {
+          "key": "clause",
+          "label": "条款原文",
+          "placeholder": "粘贴需要理解的条款"
+        }
+      ]
+    },
+    {
+      "id": "translation-10",
+      "category": "translation",
+      "title": "多语言短文案",
+      "description": "把一句文案改写成多种语言版本。",
+      "template": "请把这句文案翻译成{{languages}}：“{{slogan}}”。使用场景是{{scene}}。每种语言给出 2 个版本（直译和意译），并用中文说明意译版本的创作思路，以及是否存在文化上需要注意的地方。",
+      "variables": [
+        {
+          "key": "slogan",
+          "label": "原始文案",
+          "placeholder": "例如：让每一次出发都更轻松"
+        },
+        {
+          "key": "languages",
+          "label": "目标语言",
+          "placeholder": "例如：英语、日语、韩语"
+        },
+        {
+          "key": "scene",
+          "label": "使用场景",
+          "placeholder": "例如：旅行箱包装"
+        }
+      ]
+    },
+    {
+      "id": "design-01",
+      "category": "design",
+      "title": "绘图描述生成",
+      "description": "把模糊想法转成详细的画面描述。",
+      "template": "我想生成一张图片，大致想法是：{{idea}}。请把它扩展成一段详细的画面描述，包含主体、环境、构图、光线、色彩、风格和画幅比例 {{ratio}}，再给出一个中文版和一个英文版，方便在不同绘图工具中使用。",
+      "variables": [
+        {
+          "key": "idea",
+          "label": "画面想法",
+          "placeholder": "例如：雨夜里一家亮着灯的旧书店"
+        },
+        {
+          "key": "ratio",
+          "label": "画幅比例",
+          "placeholder": "例如：16:9"
+        }
+      ]
+    },
+    {
+      "id": "design-02",
+      "category": "design",
+      "title": "品牌配色方案",
+      "description": "根据品牌调性推荐配色。",
+      "template": "请为一个{{industry}}品牌设计配色方案，品牌关键词是：{{keywords}}。给出主色、辅助色、强调色和中性色共 5–6 个颜色的十六进制值，说明每个颜色的用途和情绪联想，并检查主要文字与背景的对比度是否便于阅读。",
+      "variables": [
+        {
+          "key": "industry",
+          "label": "行业",
+          "placeholder": "例如：儿童教育"
+        },
+        {
+          "key": "keywords",
+          "label": "品牌关键词",
+          "placeholder": "例如：温暖、好奇、可信赖"
+        }
+      ]
+    },
+    {
+      "id": "design-03",
+      "category": "design",
+      "title": "海报文案与版式",
+      "description": "为活动海报规划文案层级与版式。",
+      "template": "我要为“{{event}}”设计一张{{size}}海报，必须包含的信息有：{{info}}。请规划信息层级（主标题、副标题、正文、行动号召），给出 2 种版式布局思路，并说明视觉焦点应放在哪里。",
+      "variables": [
+        {
+          "key": "event",
+          "label": "活动名称",
+          "placeholder": "例如：周末社区读书会"
+        },
+        {
+          "key": "size",
+          "label": "海报尺寸",
+          "placeholder": "例如：竖版 A3"
+        },
+        {
+          "key": "info",
+          "label": "必备信息",
+          "placeholder": "例如：时间、地点、报名方式"
+        }
+      ]
+    },
+    {
+      "id": "design-04",
+      "category": "design",
+      "title": "Logo 创意构思",
+      "description": "为品牌提供多个 Logo 方向。",
+      "template": "请为名为“{{brand}}”的品牌提供 4 个 Logo 创意方向，品牌定位是：{{position}}。每个方向说明图形元素、字体风格、配色建议和背后的寓意，并指出在小尺寸（如应用图标）下可能遇到的识别问题。",
+      "variables": [
+        {
+          "key": "brand",
+          "label": "品牌名称",
+          "placeholder": "例如：青禾"
+        },
+        {
+          "key": "position",
+          "label": "品牌定位",
+          "placeholder": "例如：有机农产品电商"
+        }
+      ]
+    },
+    {
+      "id": "design-05",
+      "category": "design",
+      "title": "界面布局建议",
+      "description": "为页面或应用界面提出布局方案。",
+      "template": "我要设计一个{{page}}页面，主要用户是{{user}}，最重要的操作是{{action}}。请给出桌面端和手机端的布局建议，按从上到下列出模块，说明信息优先级的理由，并指出常见的可用性陷阱。",
+      "variables": [
+        {
+          "key": "page",
+          "label": "页面类型",
+          "placeholder": "例如：在线课程详情页"
+        },
+        {
+          "key": "user",
+          "label": "主要用户",
+          "placeholder": "例如：上班族"
+        },
+        {
+          "key": "action",
+          "label": "核心操作",
+          "placeholder": "例如：报名试听"
+        }
+      ]
+    },
+    {
+      "id": "design-06",
+      "category": "design",
+      "title": "插画风格定义",
+      "description": "为系列插画制定统一风格规范。",
+      "template": "我要为{{project}}制作一套系列插画，希望整体风格是{{style}}。请写一份风格规范，包括线条、色彩、人物比例、背景处理、纹理和禁用元素，让不同的插画师或工具生成的作品保持统一。",
+      "variables": [
+        {
+          "key": "project",
+          "label": "项目",
+          "placeholder": "例如：健康科普公众号"
+        },
+        {
+          "key": "style",
+          "label": "期望风格",
+          "placeholder": "例如：扁平、柔和、略带手绘感"
+        }
+      ]
+    },
+    {
+      "id": "design-07",
+      "category": "design",
+      "title": "短视频分镜",
+      "description": "把创意拆解成短视频分镜脚本。",
+      "template": "请把这个创意拆成一个约 {{seconds}} 秒的短视频分镜：{{idea}}。以表格列出镜号、时长、画面内容、镜头运动、字幕或旁白、音效建议。开头 3 秒要能迅速抓住注意力。",
+      "variables": [
+        {
+          "key": "idea",
+          "label": "视频创意",
+          "placeholder": "例如：展示一杯手冲咖啡从豆子到成品的过程"
+        },
+        {
+          "key": "seconds",
+          "label": "总时长（秒）",
+          "placeholder": "例如：30"
+        }
+      ]
+    },
+    {
+      "id": "design-08",
+      "category": "design",
+      "title": "包装设计构思",
+      "description": "为产品包装提供设计方向。",
+      "template": "请为{{product}}构思包装设计，目标人群是{{audience}}，售卖渠道为{{channel}}。从包装结构、主视觉、信息排布、材质与环保考虑给出 2 个方案，并说明在货架或商品图中如何更容易被注意到。",
+      "variables": [
+        {
+          "key": "product",
+          "label": "产品",
+          "placeholder": "例如：手工茶叶礼盒"
+        },
+        {
+          "key": "audience",
+          "label": "目标人群",
+          "placeholder": "例如：送礼的年轻人"
+        },
+        {
+          "key": "channel",
+          "label": "售卖渠道",
+          "placeholder": "例如：线上电商"
+        }
+      ]
+    },
+    {
+      "id": "design-09",
+      "category": "design",
+      "title": "设计反馈整理",
+      "description": "把零散的修改意见整理成可执行清单。",
+      "template": "下面是大家对设计稿“{{name}}”的反馈意见：\n{{feedback}}\n请整理成可执行的修改清单：合并重复意见，标出相互矛盾的意见并给出取舍建议，按优先级排序，每条写清楚“改什么、改成什么样”。",
+      "variables": [
+        {
+          "key": "name",
+          "label": "设计稿名称",
+          "placeholder": "例如：首页改版 v2"
+        },
+        {
+          "key": "feedback",
+          "label": "反馈意见",
+          "placeholder": "粘贴收集到的意见"
+        }
+      ]
+    },
+    {
+      "id": "design-10",
+      "category": "design",
+      "title": "图标系统规划",
+      "description": "规划一套风格统一的图标。",
+      "template": "我需要为{{product}}设计一套图标，包含这些功能：{{features}}。请为每个功能建议图标的隐喻和图形，统一规定线宽、圆角、网格尺寸和填充方式，并指出哪些图标容易产生歧义、需要配合文字标签。",
+      "variables": [
+        {
+          "key": "product",
+          "label": "产品",
+          "placeholder": "例如：记账应用"
+        },
+        {
+          "key": "features",
+          "label": "功能列表",
+          "placeholder": "例如：收入、支出、预算、报表、设置"
+        }
+      ]
+    },
+    {
+      "id": "network-01",
+      "category": "network",
+      "title": "套餐性价比计算",
+      "description": "根据你粘贴的套餐数据计算单位流量成本。",
+      "template": "下面是我从官方页面整理的几个套餐信息（价格、流量、周期）：\n{{plans}}\n请只用这些数据计算每个套餐的月均价格和每 GB 单价，用表格对比。不要编造或补充任何价格；数据缺失的项目请标注“资料未提供”。",
+      "variables": [
+        {
+          "key": "plans",
+          "label": "套餐数据",
+          "placeholder": "粘贴套餐名称、价格、流量和周期，不要粘贴订阅链接"
+        }
+      ]
+    },
+    {
+      "id": "network-02",
+      "category": "network",
+      "title": "月度流量估算",
+      "description": "根据使用习惯估算每月所需流量。",
+      "template": "请帮我估算每月大概需要多少流量。我的使用情况：{{usage}}，主要设备：{{devices}}。请分项列出估算思路和假设（如视频清晰度、每天时长），给出一个保守值和一个宽松值，并提醒估算仅供参考。",
+      "variables": [
+        {
+          "key": "usage",
+          "label": "使用习惯",
+          "placeholder": "例如：每天用 AI 对话 2 小时，偶尔看 1080p 视频"
+        },
+        {
+          "key": "devices",
+          "label": "设备",
+          "placeholder": "例如：一台笔记本、一部手机"
+        }
+      ]
+    },
+    {
+      "id": "network-03",
+      "category": "network",
+      "title": "月付年付对比",
+      "description": "比较月付与年付的总成本与风险。",
+      "template": "某个套餐的资料如下：{{plan}}。我预计使用 {{months}} 个月。请只根据这些数字比较月付、季付、年付（资料里有的周期）的总花费，并说明长周期付费的风险，例如需求变化和服务变动。资料里没有的价格不要推测。",
+      "variables": [
+        {
+          "key": "plan",
+          "label": "套餐资料",
+          "placeholder": "粘贴各计费周期的价格，不要粘贴订阅链接"
+        },
+        {
+          "key": "months",
+          "label": "预计使用月数",
+          "placeholder": "例如：12"
+        }
+      ]
+    },
+    {
+      "id": "network-04",
+      "category": "network",
+      "title": "预算内方案筛选",
+      "description": "在预算范围内筛选符合需求的套餐。",
+      "template": "我的月预算是 {{budget}} 元，需求是：{{needs}}。下面是我整理的候选套餐资料：\n{{plans}}\n请先排除超预算或不满足需求的选项并说明原因，再对剩余选项排序。只使用我提供的数据，不确定的信息标注“需自行核实”。",
+      "variables": [
+        {
+          "key": "budget",
+          "label": "月预算（元）",
+          "placeholder": "例如：30"
+        },
+        {
+          "key": "needs",
+          "label": "需求",
+          "placeholder": "例如：每月至少 200GB，支持手机和电脑"
+        },
+        {
+          "key": "plans",
+          "label": "候选套餐资料",
+          "placeholder": "粘贴套餐信息，不要粘贴订阅链接或密码"
+        }
+      ]
+    },
+    {
+      "id": "network-05",
+      "category": "network",
+      "title": "多设备客户端核对",
+      "description": "核对自己的设备与资料中的客户端是否匹配。",
+      "template": "我的设备有：{{devices}}。下面是某服务公开资料中列出的支持客户端：{{clients}}。请逐一核对每台设备是否在资料中有对应客户端，没有明确依据的写“资料未提及”，不要凭经验推断为支持。",
+      "variables": [
+        {
+          "key": "devices",
+          "label": "我的设备",
+          "placeholder": "例如：Windows 笔记本、iPhone、安卓平板"
+        },
+        {
+          "key": "clients",
+          "label": "资料中的客户端",
+          "placeholder": "粘贴公开资料里的客户端列表"
+        }
+      ]
+    },
+    {
+      "id": "network-06",
+      "category": "network",
+      "title": "优惠前后价格计算",
+      "description": "根据你提供的折扣计算实付价格。",
+      "template": "套餐标价如下：{{prices}}。我拿到的优惠信息是：{{discount}}。请计算使用优惠后的价格和节省金额，写出计算过程。如果优惠条件（如适用周期、是否首单）资料中没写清楚，请提醒我以结算页面显示为准，不要假设。",
+      "variables": [
+        {
+          "key": "prices",
+          "label": "套餐标价",
+          "placeholder": "例如：月付 20 元，年付 200 元"
+        },
+        {
+          "key": "discount",
+          "label": "优惠信息",
+          "placeholder": "例如：优惠码 8 折"
+        }
+      ]
+    },
+    {
+      "id": "network-07",
+      "category": "network",
+      "title": "网络与账号概念区分",
+      "description": "理清网络连接、账号资格和地区政策的区别。",
+      "template": "我在使用{{service}}时遇到的情况是：{{situation}}。请帮我区分这可能属于网络连接问题、账号状态问题，还是服务商的地区政策问题，并说明各自应该查看哪些官方说明。请提醒我遵守服务商条款和当地法律法规，不要提供绕过限制的方法。",
+      "variables": [
+        {
+          "key": "service",
+          "label": "AI 服务",
+          "placeholder": "例如：某 AI 对话产品"
+        },
+        {
+          "key": "situation",
+          "label": "遇到的情况",
+          "placeholder": "例如：页面能打开但提示账号不可用"
+        }
+      ]
+    },
+    {
+      "id": "network-08",
+      "category": "network",
+      "title": "流量用量复盘",
+      "description": "根据历史用量判断套餐是否合适。",
+      "template": "这是我过去几个月的流量使用记录：{{records}}，当前套餐每月流量为 {{quota}}。请计算平均值和峰值，判断当前套餐是偏大、合适还是不足，并给出调整建议。只基于我提供的数字分析。",
+      "variables": [
+        {
+          "key": "records",
+          "label": "历史用量",
+          "placeholder": "例如：9月 120GB，10月 160GB，11月 140GB"
+        },
+        {
+          "key": "quota",
+          "label": "当前套餐流量",
+          "placeholder": "例如：200GB"
+        }
+      ]
+    },
+    {
+      "id": "network-09",
+      "category": "network",
+      "title": "选购问题清单",
+      "description": "购买前整理需要核实的问题。",
+      "template": "我准备选购一个网络服务套餐，主要用途是{{purpose}}，预算约 {{budget}} 元/月。请帮我列一份购买前需要自己去官方页面核实的问题清单，例如计费周期、流量重置规则、客户端支持、退款说明，并解释每个问题为什么重要。",
+      "variables": [
+        {
+          "key": "purpose",
+          "label": "主要用途",
+          "placeholder": "例如：AI 办公和资料查询"
+        },
+        {
+          "key": "budget",
+          "label": "月预算（元）",
+          "placeholder": "例如：25"
+        }
+      ]
+    },
+    {
+      "id": "network-10",
+      "category": "network",
+      "title": "安全使用自查",
+      "description": "检查自己的使用习惯是否存在安全隐患。",
+      "template": "请根据我描述的使用习惯做一次安全自查：{{habits}}。重点看是否存在共享账号、在公共场合泄露配置、把订阅链接或 API 密钥发给他人或粘贴到聊天工具等风险，给出改进建议。请不要让我提供任何链接、密码或密钥。",
+      "variables": [
+        {
+          "key": "habits",
+          "label": "使用习惯",
+          "placeholder": "例如：和室友共用一个账号，常在群里发配置截图"
+        }
+      ]
+    }
+  ]
+}
