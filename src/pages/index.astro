@@ -12,6 +12,7 @@ import { PROVIDERS } from '../lib/ai/providers';
 import { CLIENT_LABELS, STATUS_LABELS, type ClientKey } from '../lib/types';
 import { getCollection } from 'astro:content';
 import general from '../data/faq-general.json';
+import brandFaq from '../data/faq-brands.json';
 import promptsData from '../content/prompts/prompts.json';
 
 const ld = brands[0];
@@ -20,7 +21,10 @@ const articles = (await getCollection('articles')).sort((a, b) => b.data.number 
 const platforms = (await getCollection('platforms')).sort((a, b) => a.data.order - b.data.order);
 const guides = (await getCollection('guides')).sort((a, b) => a.data.order - b.data.order);
 const pf = (id: string) => platforms.find((p) => p.id === id)!;
-const faqs = (general as { q: string; a: string }[]).slice(0, 8);
+const faqs = general as { id: string; category: string; q: string; a: string }[];
+const faqCats = [...new Set(faqs.map((x) => x.category))];
+const bfaqs = brandFaq as { id: string; brandId: string; q: string; a: string }[];
+const faqTotal = faqs.length + bfaqs.length;
 const prompts = (promptsData as { prompts: { id: string; title: string; description: string; category: string }[] }).prompts.filter((_, i) => i % 10 === 0);
 const keys: ClientKey[] = ['windows', 'macos', 'android', 'ios'];
 const title = 'AI机场推荐 2027：20家机场套餐、实测与智能选购 - 机场 GPT';
@@ -183,14 +187,27 @@ const jsonld = [
 
   <!-- 32 最新原创文章 -->
   <section class="section" aria-labelledby="h-art">
-    <div class="section-head"><h2 id="h-art">最新原创文章</h2><a href="/articles/">全部 50 篇 →</a></div>
+    <div class="section-head"><h2 id="h-art">最新原创文章</h2><a href="/articles/">全部 {articles.length} 篇 →</a></div>
     <div class="grid grid-3">{articles.slice(0, 6).map((a) => <a class="card" href={`/articles/${a.id}/`} style="color:inherit"><span class="small muted">{a.data.publishedAt}</span><h3 style="font-size:18px;margin:6px 0">{a.data.title}</h3><p class="small muted" style="margin:0">{a.data.summary.slice(0, 64)}…</p></a>)}</div>
   </section>
 
   <!-- 33 AI 技术知识 FAQ -->
   <section class="section" aria-labelledby="h-faq">
-    <div class="section-head"><h2 id="h-faq">AI 技术知识 FAQ</h2><a href="/faq/">240 条 FAQ →</a></div>
-    {faqs.map((f) => <details class="faq-item"><summary>{f.q}</summary><p>{f.a}</p></details>)}
+    <div class="section-head"><h2 id="h-faq">AI 技术知识 FAQ（全部 {faqTotal} 条）</h2><a href="/faq/">FAQ 中心 →</a></div>
+    <p class="small muted">{faqs.length} 条通用问答 + {brands.length} 家品牌各 10 条（{bfaqs.length} 条），全部展开；点问题可收起。品牌 FAQ 由结构化资料生成，资料不足时如实写“未确认”。</p>
+    <div class="chips" style="margin-bottom:8px">{faqCats.map((c, i) => <a class="chip" href={`#home-faq-c${i}`}>{c}</a>)}<a class="chip" href="#home-faq-brands">品牌 FAQ</a></div>
+    {faqCats.map((c, i) => (
+      <div id={`home-faq-c${i}`} class="home-faq-group"><h3>{c}</h3>
+        {faqs.filter((x) => x.category === c).map((f) => <details class="faq-item" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </div>
+    ))}
+    <div id="home-faq-brands" class="home-faq-group"><h3>{brands.length} 家品牌 FAQ</h3>
+      {brands.map((b) => (
+        <div class="home-faq-brand"><h4><a href={`/brands/${b.id}/#faq`}>{b.name}</a></h4>
+          {bfaqs.filter((x) => x.brandId === b.id).map((f) => <details class="faq-item" open><summary>{f.q}</summary><p>{f.a}</p></details>)}
+        </div>
+      ))}
+    </div>
   </section>
 
   <!-- 34 品牌资料更新日志 / 35 推荐机制及 AI 资料来源 -->
